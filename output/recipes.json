@@ -370086,5 +370086,1538 @@
         "돼지고기를 얇게 자르고 반으로 자른 삶은 계란, 흰머리 파와 함께 담는다. 마무리에 3의 국물을 돌린다."
       ]
     }
+  },
+  {
+    "id": "f0a6c1d8",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=20850",
+    "source_site": "Mizkan",
+    "title_ja": "ピーラーで簡単！ひらひらリボンのなます",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "大根",
+        "amount": "１／１０本（１２０ｇ）",
+        "name_translated": {
+          "en": "Japanese white radish",
+          "zh_tw": "日本白蘿蔔",
+          "zh_cn": "日本白萝卜",
+          "vi": "Củ cải trắng Nhật Bản",
+          "hi": "जापानी सफेद मूली",
+          "ru": "Японская белая редька",
+          "th": "หัวไชเท้าขาวญี่ปุ่น",
+          "id": "lobak putih jepang",
+          "ms": "lobak putih jepun",
+          "ko": "무"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A4%A7%E6%A0%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A4%A7%E6%A0%B9/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "１／５本（３０ｇ）",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "ミツカン　カンタン酢",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Kantan Vinegar",
+          "zh_tw": "味滋康甘丹醋",
+          "zh_cn": "味滋康甘丹醋",
+          "vi": "Giấm Mizkan Kantan",
+          "hi": "मिज़कान कंटन सिरका",
+          "ru": "Мизкан Кантанский уксус",
+          "th": "น้ำส้มสายชูมิซกัน กันตัน",
+          "id": "Cuka Mizkan Kantan",
+          "ms": "Cuka Mizkan Kantan",
+          "ko": "미츠칸 칸탄초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "または",
+        "amount": "適量",
+        "name_translated": {
+          "en": "or",
+          "zh_tw": "或者",
+          "zh_cn": "或者",
+          "vi": "hoặc",
+          "hi": "या",
+          "ru": "или",
+          "th": "หรือ",
+          "id": "atau",
+          "ms": "atau",
+          "ko": "또는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BE%E3%81%9F%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BE%E3%81%9F%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "ミツカン　カンタン純米酢",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Easy Junmai Vinegar",
+          "zh_tw": "滋康簡易純米醋",
+          "zh_cn": "味滋康简易纯米醋",
+          "vi": "Giấm Mizkan Easy Junmai",
+          "hi": "मिज़कान आसान जुनमई सिरका",
+          "ru": "Мизкан Легкий уксус Джунмай",
+          "th": "มิซกัน อีซี่ จุนไม น้ำส้มสายชู",
+          "id": "Cuka Mizkan Easy Junmai",
+          "ms": "Mizkan Cuka Junmai Mudah",
+          "ko": "미츠칸 간단 순미 식초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E7%B4%94%E7%B1%B3%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E7%B4%94%E7%B1%B3%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "柚子こしょう",
+        "amount": "適宜（小さじ１／４程度）",
+        "name_translated": {
+          "en": "Yuzu pepper",
+          "zh_tw": "柚子辣椒",
+          "zh_cn": "柚子辣椒",
+          "vi": "ớt Yuzu",
+          "hi": "युज़ु काली मिर्च",
+          "ru": "перец юдзу",
+          "th": "พริกไทยยูสุ",
+          "id": "Lada Yuzu",
+          "ms": "Lada Yuzu",
+          "ko": "유자 코쇼"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9F%9A%E5%AD%90%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9F%9A%E5%AD%90%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "と「カンタン酢」または「カンタン純米酢」を入れ、軽くもみこむ。空気を抜いてジッパーをしめ、冷蔵庫で３０分ほど漬け、味をなじませる（お好みで柚子こしょうを入れる場合はここで加える）。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "サーモンと大根のなます",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Salmon and radish namasu",
+          "zh_tw": "鮭魚和蘿蔔生菜",
+          "zh_cn": "三文鱼和萝卜生菜",
+          "vi": "Namasu cá hồi và củ cải",
+          "hi": "सामन और मूली नामसु",
+          "ru": "Намасу с лососем и редисом",
+          "th": "ปลาแซลมอนและหัวไชเท้านามาสุ",
+          "id": "Namasu salmon dan lobak",
+          "ms": "Salmon dan lobak namasu",
+          "ko": "연어와 무"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3%E3%81%A8%E5%A4%A7%E6%A0%B9%E3%81%AE%E3%81%AA%E3%81%BE%E3%81%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3%E3%81%A8%E5%A4%A7%E6%A0%B9%E3%81%AE%E3%81%AA%E3%81%BE%E3%81%99/?tag="
+      },
+      {
+        "name_ja": "「カンタン酢」で作る大根とにんじんの紅白なます",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Red and white radish and carrot namasu made with “simple vinegar”",
+          "zh_tw": "用“簡單醋”製作的紅白蘿蔔和胡蘿蔔生菜",
+          "zh_cn": "用“简单醋”制作的红白萝卜和胡萝卜生菜",
+          "vi": "Namasu củ cải đỏ và trắng và cà rốt được làm bằng giấm đơn giản",
+          "hi": "लाल और सफेद मूली और गाजर नामासु \"साधारण सिरके\" से बनाया गया",
+          "ru": "Красная и белая редька и морковь намасу, приготовленные с «простым уксусом»",
+          "th": "หัวไชเท้าสีแดงและสีขาวและแครอทนามาสุที่ทำจาก “น้ำส้มสายชูธรรมดา”",
+          "id": "Namasu lobak merah putih dan wortel dibuat dengan “cuka sederhana”",
+          "ms": "Namasu lobak merah dan putih dan lobak merah dibuat dengan \"cuka ringkas\"",
+          "ko": "\"간단 식초\"로 만드는 무와 당근의 홍백입니다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%8C%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2%E3%80%8D%E3%81%A7%E4%BD%9C%E3%82%8B%E5%A4%A7%E6%A0%B9%E3%81%A8%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%81%AE%E7%B4%85%E7%99%BD%E3%81%AA%E3%81%BE%E3%81%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%8C%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2%E3%80%8D%E3%81%A7%E4%BD%9C%E3%82%8B%E5%A4%A7%E6%A0%B9%E3%81%A8%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%81%AE%E7%B4%85%E7%99%BD%E3%81%AA%E3%81%BE%E3%81%99/?tag="
+      },
+      {
+        "name_ja": "紅白なます",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Kohaku Namasu",
+          "zh_tw": "小白生須",
+          "zh_cn": "小白生须",
+          "vi": "Kohaku Namasu",
+          "hi": "कोहाकु नामसु",
+          "ru": "Кохаку Намасу",
+          "th": "โคฮาคุ นามาสุ",
+          "id": "Kohaku Namasu",
+          "ms": "Kohaku Namasu",
+          "ko": "홍백"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B4%85%E7%99%BD%E3%81%AA%E3%81%BE%E3%81%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B4%85%E7%99%BD%E3%81%AA%E3%81%BE%E3%81%99/?tag="
+      }
+    ],
+    "steps_ja": [
+      "大根、にんじんはピーラーで薄切りにする。",
+      "ジッパー付き保存袋に１と「カンタン酢」または「カンタン純米酢」を入れ、軽くもみこむ。空気を抜いてジッパーをしめ、冷蔵庫で３０分ほど漬け、味をなじませる（お好みで柚子こしょうを入れる場合はここで加える）。",
+      "サーモンと大根のなます",
+      "「カンタン酢」で作る大根とにんじんの紅白なます",
+      "紅白なます"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Easy with a peeler! Fluttery Ribbon Namasu",
+      "zh_tw": "用削皮器就可以轻松搞定！飄動絲帶生鬚",
+      "zh_cn": "用削皮器就可以轻松搞定！飘动丝带生须",
+      "vi": "Dễ dàng với một cái gọt vỏ! Ruy băng Namasu",
+      "hi": "एक छिलके के साथ आसान! फड़फड़ाता हुआ रिबन नामासु",
+      "ru": "Легко с помощью овощечистки! Развевающаяся лента Намасу",
+      "th": "ง่ายด้วยเครื่องปอก! ริบบิ้นนามาสุพลิ้วไหว",
+      "id": "Mudah dengan pengupas! Namasu Pita Berkibar",
+      "ms": "Mudah dengan pengupas! Ribbon Berkibar Namasu",
+      "ko": "필러로 간단! 히라히라 리본"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Thinly slice the daikon and carrots with a peeler.",
+        "Put 1 and ``Kantan Vinegar'' or ``Kantan Junmai Vinegar'' into a zippered storage bag, and mix them in lightly. Remove the air, close the zipper, and marinate in the refrigerator for about 30 minutes to let the flavors meld (if you want to add yuzu pepper, add it now).",
+        "Salmon and radish namasu",
+        "Red and white radish and carrot namasu made with “simple vinegar”",
+        "Kohaku Namasu"
+      ],
+      "zh_tw": [
+        "用削皮器將白蘿蔔和胡蘿蔔切成薄片。",
+        "將1和「寒丹醋」或「寒丹純米醋」放入有拉鍊的收納袋中，輕輕混合。排除空氣，拉上拉鍊，放入冰箱醃製約30分鐘，讓味道融合（如果你想加柚子辣椒，現在就加）。",
+        "鮭魚和蘿蔔生菜",
+        "用“簡單醋”製作的紅白蘿蔔和胡蘿蔔生菜",
+        "小白生須"
+      ],
+      "zh_cn": [
+        "用削皮器将白萝卜和胡萝卜切成薄片。",
+        "将1和“寒丹醋”或“寒丹纯米醋”放入带拉链的储物袋中，轻轻混合。排除空气，拉上拉链，放入冰箱腌制约30分钟，让味道融合（如果你想加柚子辣椒，现在就加）。",
+        "三文鱼和萝卜生菜",
+        "用“简单醋”制作的红白萝卜和胡萝卜生菜",
+        "小白生须"
+      ],
+      "vi": [
+        "Cắt mỏng củ cải và cà rốt bằng dụng cụ gọt vỏ.",
+        "Cho 1 và ``Giấm Kantan'' hoặc ``Giấm Kantan Junmai'' vào túi bảo quản có khóa kéo và trộn nhẹ. Loại bỏ không khí, đóng dây kéo và ướp trong tủ lạnh khoảng 30 phút để hương vị hòa quyện (nếu bạn muốn thêm hạt tiêu yuzu, hãy thêm ngay bây giờ).",
+        "Namasu cá hồi và củ cải",
+        "Namasu củ cải đỏ và trắng và cà rốt được làm bằng giấm đơn giản",
+        "Kohaku Namasu"
+      ],
+      "hi": [
+        "डेकोन और गाजर को छिलके वाली मशीन से पतले-पतले काट लें।",
+        "1 और ``कांतन सिरका'' या ``कांतन जुनमई सिरका'' को एक ज़िप वाले स्टोरेज बैग में डालें, और उन्हें हल्के से मिलाएं। हवा हटा दें, ज़िपर बंद कर दें, और स्वाद को घुलने देने के लिए लगभग 30 मिनट के लिए रेफ्रिजरेटर में मैरीनेट करें (यदि आप युज़ू काली मिर्च डालना चाहते हैं, तो इसे अभी डालें)।",
+        "सामन और मूली नामसु",
+        "लाल और सफेद मूली और गाजर नामासु \"साधारण सिरके\" से बनाया गया",
+        "कोहाकु नामसु"
+      ],
+      "ru": [
+        "Тонко нарежьте дайкон и морковь с помощью овощечистки.",
+        "Положите 1 порцию и «Уксус Кантан» или «Уксус Кантан Джунмай» в сумку для хранения на молнии и слегка перемешайте. Удалите воздух, закройте молнию и маринуйте в холодильнике около 30 минут, чтобы ароматы смешались (если вы хотите добавить перец юзу, добавьте его сейчас).",
+        "Намасу с лососем и редисом",
+        "Красная и белая редька и морковь намасу, приготовленные с «простым уксусом»",
+        "Кохаку Намасу"
+      ],
+      "th": [
+        "หั่นหัวไชเท้าและแครอทเป็นชิ้นบางๆ ด้วยที่ปอก",
+        "ใส่ 1 และ ``น้ำส้มสายชูกันตัน'' หรือ ``น้ำส้มสายชูกันตัน จุนไม'' ลงในถุงซิปล็อค แล้วผสมให้เข้ากันเล็กน้อย ไล่ลมออก ปิดซิป แล้วหมักในตู้เย็นประมาณ 30 นาทีเพื่อให้รสชาติเข้ากัน (หากต้องการเพิ่มพริกไทยยูสุ ให้เติมตอนนี้)",
+        "ปลาแซลมอนและหัวไชเท้านามาสุ",
+        "หัวไชเท้าสีแดงและสีขาวและแครอทนามาสุที่ทำจาก “น้ำส้มสายชูธรรมดา”",
+        "โคฮาคุ นามาสุ"
+      ],
+      "id": [
+        "Iris tipis daikon dan wortel dengan alat pengupas.",
+        "Masukkan 1 dan ``Cuka Kantan'' atau ``Cuka Kantan Junmai'' ke dalam kantong penyimpanan berritsleting, lalu aduk rata. Keluarkan udaranya, tutup resletingnya, dan marinasi di lemari es selama kurang lebih 30 menit agar bumbu meresap (jika ingin menambahkan lada yuzu, tambahkan sekarang).",
+        "Namasu salmon dan lobak",
+        "Namasu lobak merah putih dan wortel dibuat dengan “cuka sederhana”",
+        "Kohaku Namasu"
+      ],
+      "ms": [
+        "Hiris nipis daikon dan lobak merah dengan pengupas.",
+        "Masukkan 1 dan ``Cuka Kantan'' atau ``Cuka Kantan Junmai'' ke dalam beg penyimpanan berzip, dan gaulkan sedikit. Keluarkan udara, tutup zip, dan perap di dalam peti sejuk selama kira-kira 30 minit untuk membiarkan rasa sebati (jika anda ingin menambah lada yuzu, tambahkannya sekarang).",
+        "Salmon dan lobak namasu",
+        "Namasu lobak merah dan putih dan lobak merah dibuat dengan \"cuka ringkas\"",
+        "Kohaku Namasu"
+      ],
+      "ko": [
+        "무, 당근은 필러로 얇게 썬다.",
+        "지퍼가 달린 보존봉투에 1과 '간단식초' 또는 '간단순미식초'를 넣고 가볍게 섞는다. 공기를 빼고 지퍼를 하고, 냉장고로 30분 정도 담그고, 맛을 친숙하게 한다(좋아하는 유자 후추를 넣는 경우는 여기에서 더한다).",
+        "연어와 무",
+        "\"간단 식초\"로 만드는 무와 당근의 홍백입니다.",
+        "홍백"
+      ]
+    }
+  },
+  {
+    "id": "638fcc5a",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=4441",
+    "source_site": "Mizkan",
+    "title_ja": "ブリしゃぶ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "ぶり　（刺身用）",
+        "amount": "２００ｇ",
+        "name_translated": {
+          "en": "Yellowtail (for sashimi)",
+          "zh_tw": "鰤魚（生魚片用）",
+          "zh_cn": "鰤鱼（生鱼片用）",
+          "vi": "Cá đuôi vàng (cho sashimi)",
+          "hi": "पीली पूंछ (सशिमी के लिए)",
+          "ru": "Желтохвост (для сашими)",
+          "th": "ปลาหางเหลือง (สำหรับซาชิมิ)",
+          "id": "Ekor Kuning (untuk sashimi)",
+          "ms": "Yellowtail (untuk sashimi)",
+          "ko": "브리　(회용)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%B6%E3%82%8A%E3%80%80%EF%BC%88%E5%88%BA%E8%BA%AB%E7%94%A8%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%B6%E3%82%8A%E3%80%80%EF%BC%88%E5%88%BA%E8%BA%AB%E7%94%A8%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "大根",
+        "amount": "１／４本",
+        "name_translated": {
+          "en": "Japanese white radish",
+          "zh_tw": "日本白蘿蔔",
+          "zh_cn": "日本白萝卜",
+          "vi": "Củ cải trắng Nhật Bản",
+          "hi": "जापानी सफेद मूली",
+          "ru": "Японская белая редька",
+          "th": "หัวไชเท้าขาวญี่ปุ่น",
+          "id": "lobak putih jepang",
+          "ms": "lobak putih jepun",
+          "ko": "무"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A4%A7%E6%A0%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A4%A7%E6%A0%B9/?tag="
+      },
+      {
+        "name_ja": "水菜",
+        "amount": "１袋",
+        "name_translated": {
+          "en": "Mizuna",
+          "zh_tw": "水菜",
+          "zh_cn": "水菜",
+          "vi": "mizuna",
+          "hi": "मिज़ुना",
+          "ru": "Мизуна",
+          "th": "มิซูน่า",
+          "id": "Mizuna",
+          "ms": "Mizuna",
+          "ko": "수채"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "１／４個",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "長ねぎ",
+        "amount": "１本",
+        "name_translated": {
+          "en": "green onion",
+          "zh_tw": "蔥",
+          "zh_cn": "葱",
+          "vi": "hành lá",
+          "hi": "हरी प्याज",
+          "ru": "зеленый лук",
+          "th": "หัวหอมสีเขียว",
+          "id": "bawang hijau",
+          "ms": "bawang hijau",
+          "ko": "장파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%95%B7%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%95%B7%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "１／３本",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "昆布だし",
+        "amount": "１Ｌ",
+        "name_translated": {
+          "en": "Kelp soup stock",
+          "zh_tw": "海帶高湯",
+          "zh_cn": "海带高汤",
+          "vi": "Nước súp tảo bẹ",
+          "hi": "केल्प सूप स्टॉक",
+          "ru": "Бульон для супа из ламинарии",
+          "th": "น้ำสต๊อกสาหร่ายทะเล",
+          "id": "Kaldu sup rumput laut",
+          "ms": "Stok sup kelp",
+          "ko": "다시마"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%98%86%E5%B8%83%E3%81%A0%E3%81%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%98%86%E5%B8%83%E3%81%A0%E3%81%97/?tag="
+      },
+      {
+        "name_ja": "大根おろし",
+        "amount": "１／３本分",
+        "name_translated": {
+          "en": "Grated radish",
+          "zh_tw": "蘿蔔絲",
+          "zh_cn": "萝卜丝",
+          "vi": "củ cải bào",
+          "hi": "कसा हुआ मूली",
+          "ru": "Тертая редька",
+          "th": "หัวไชเท้าขูด",
+          "id": "lobak parut",
+          "ms": "Lobak parut",
+          "ko": "무강"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A4%A7%E6%A0%B9%E3%81%8A%E3%82%8D%E3%81%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A4%A7%E6%A0%B9%E3%81%8A%E3%82%8D%E3%81%97/?tag="
+      },
+      {
+        "name_ja": "小ねぎ　（小口切り）",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Onion (cut into small pieces)",
+          "zh_tw": "洋蔥（切小塊）",
+          "zh_cn": "洋葱（切小块）",
+          "vi": "Hành tây (cắt thành miếng nhỏ)",
+          "hi": "प्याज (छोटे टुकड़ों में कटा हुआ)",
+          "ru": "Лук (нарезать небольшими кусочками)",
+          "th": "หัวหอม (หั่นเป็นชิ้นเล็กๆ)",
+          "id": "Bawang bombay (potong kecil-kecil)",
+          "ms": "Bawang besar (potong kecil)",
+          "ko": "작은 양파 (작은 컷)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%B0%8F%E3%81%AD%E3%81%8E%E3%80%80%EF%BC%88%E5%B0%8F%E5%8F%A3%E5%88%87%E3%82%8A%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%B0%8F%E3%81%AD%E3%81%8E%E3%80%80%EF%BC%88%E5%B0%8F%E5%8F%A3%E5%88%87%E3%82%8A%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "ミツカン　かおりの蔵　丸搾りゆず",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Mizkan Kaori no Kura whole squeezed yuzu",
+          "zh_tw": "味滋館香織之藏整顆榨柚子",
+          "zh_cn": "味滋馆香织之藏整粒榨柚子",
+          "vi": "Mizkan Kaori no Kura ép toàn bộ yuzu",
+          "hi": "मिज़कान काओरी नो कुरा पूरा निचोड़ा हुआ युज़ू",
+          "ru": "Мизкан Каори но Кура целиком выжатый юзу",
+          "th": "Mizkan Kaori no Kura บีบยูสุทั้งตัว",
+          "id": "Mizkan Kaori no Kura meremas yuzu utuh",
+          "ms": "Mizkan Kaori no Kura seluruh perah yuzu",
+          "ko": "미츠칸 카오리의 창고 마루 짜기 유자"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%81%8B%E3%81%8A%E3%82%8A%E3%81%AE%E8%94%B5%E3%80%80%E4%B8%B8%E6%90%BE%E3%82%8A%E3%82%86%E3%81%9A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%81%8B%E3%81%8A%E3%82%8A%E3%81%AE%E8%94%B5%E3%80%80%E4%B8%B8%E6%90%BE%E3%82%8A%E3%82%86%E3%81%9A/?tag="
+      },
+      {
+        "name_ja": "または",
+        "amount": "適量",
+        "name_translated": {
+          "en": "or",
+          "zh_tw": "或者",
+          "zh_cn": "或者",
+          "vi": "hoặc",
+          "hi": "या",
+          "ru": "или",
+          "th": "หรือ",
+          "id": "atau",
+          "ms": "atau",
+          "ko": "또는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BE%E3%81%9F%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BE%E3%81%9F%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽん",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Mizkan Ajipon",
+          "zh_tw": "味滋康味精",
+          "zh_cn": "味滋康味精",
+          "vi": "Mizkan Ajipon",
+          "hi": "मिज़कान अजिपोन",
+          "ru": "Мизкан Аджипон",
+          "th": "มิซกัน อาจิปอน",
+          "id": "Mizkan Ajipon",
+          "ms": "Mizkan Ajipon",
+          "ko": "미츠칸 미폰"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。その他の野菜は食べやすい大きさに切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋に昆布だしを入れ、中火で熱し沸騰させる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "沸騰したら、野菜を加え、ぶりの刺身をサッとくぐらせる。器に大根おろし、小ねぎを入れ、「かおりの蔵　丸搾りゆず」または「味ぽん」につける。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "大根、にんじんはピーラーで薄切りにする。その他の野菜は食べやすい大きさに切る。",
+      "鍋に昆布だしを入れ、中火で熱し沸騰させる。",
+      "沸騰したら、野菜を加え、ぶりの刺身をサッとくぐらせる。器に大根おろし、小ねぎを入れ、「かおりの蔵　丸搾りゆず」または「味ぽん」につける。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Yellowtail shabu",
+      "zh_tw": "鰤魚涮鍋",
+      "zh_cn": "鰤鱼涮锅",
+      "vi": "Shabu đuôi vàng",
+      "hi": "पीली पूंछ वाला शाबू",
+      "ru": "Желтохвост сябу",
+      "th": "ชาบูหางเหลือง",
+      "id": "Shabu ekor kuning",
+      "ms": "shabu ekor kuning",
+      "ko": "브리 샤브"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Thinly slice the daikon and carrots with a peeler. Cut other vegetables into bite-sized pieces.",
+        "Put the kelp stock into a pot, heat over medium heat, and bring to a boil.",
+        "When it boils, add the vegetables and quickly dip the yellowtail sashimi into it. Put grated daikon radish and small onion in a bowl, and add to ``Kaori no Kura Maru Shibori Yuzu'' or ``Ajipon.''"
+      ],
+      "zh_tw": [
+        "用削皮器將白蘿蔔和胡蘿蔔切成薄片。將其他蔬菜切成一口大小的塊狀。",
+        "將海帶高湯放入鍋中，以中火加熱，煮沸。",
+        "沸騰したら、野菜を加え、ぶりの刺身をサッとくぐらせる。器に大根おろし、小ねぎを入れ、「かおりの蔵　丸搾りゆず」または「味ぽん」につける。"
+      ],
+      "zh_cn": [
+        "用削皮器将白萝卜和胡萝卜切成薄片。将其他蔬菜切成一口大小的块。",
+        "将海带高汤放入锅中，用中火加热，煮沸。",
+        "煮沸后，加入蔬菜，然后将鰤鱼生鱼片快速浸入其中。将磨碎的萝卜和小洋葱放入碗中，加入“Kaori no Kura Maru Shibori Yuzu”或“Ajipon”。"
+      ],
+      "vi": [
+        "Cắt mỏng củ cải và cà rốt bằng dụng cụ gọt vỏ. Cắt các loại rau khác thành miếng vừa ăn.",
+        "Cho nước dùng tảo bẹ vào nồi, đun trên lửa vừa và đun sôi.",
+        "Khi nước sôi, cho rau vào và nhúng nhanh sashimi cá đuôi vàng vào. Cho củ cải daikon bào sợi và hành tây nhỏ vào tô rồi thêm vào ``Kaori no Kura Maru Shibori Yuzu'' hoặc ``Ajipon.''"
+      ],
+      "hi": [
+        "डेकोन और गाजर को छिलके वाली मशीन से पतले-पतले काट लें। अन्य सब्जियों को छोटे टुकड़ों में काट लें.",
+        "केल्प स्टॉक को एक बर्तन में डालें, मध्यम आंच पर गर्म करें और उबाल लें।",
+        "जब यह उबल जाए तो इसमें सब्जियां डालें और तुरंत पीली पूंछ वाली साशिमी को इसमें डुबा दें। एक कटोरे में कद्दूकस की हुई डेकोन मूली और छोटा प्याज डालें, और ``काओरी नो कुरा मारू शिबोरी युज़ु'' या ``अजिपोन'' में मिलाएँ।"
+      ],
+      "ru": [
+        "Тонко нарежьте дайкон и морковь с помощью овощечистки. Остальные овощи нарежьте небольшими кусочками.",
+        "Положите бульон из водорослей в кастрюлю, нагрейте на среднем огне и доведите до кипения.",
+        "Когда он закипит, добавьте овощи и быстро окуните в него сашими из желтохвоста. Положите тертый редис дайкон и небольшую луковицу в миску и добавьте в «Каори но Кура Мару Сибори Юдзу» или «Аджипон»."
+      ],
+      "th": [
+        "หั่นหัวไชเท้าและแครอทเป็นชิ้นบางๆ ด้วยที่ปอก หั่นผักอื่นๆ เป็นชิ้นขนาดพอดีคำ",
+        "ใส่น้ำสต๊อกสาหร่ายทะเลลงในหม้อ ตั้งไฟให้ร้อนปานกลาง แล้วนำไปต้ม",
+        "เมื่อเดือด ให้ใส่ผักและจุ่มซาซิมิปลาหางเหลืองลงไปอย่างรวดเร็ว ใส่หัวไชเท้าขูดและหัวหอมเล็กลงในชาม แล้วเติม ``Kaori no Kura Maru Shibori Yuzu'' หรือ ``Ajipon''"
+      ],
+      "id": [
+        "Iris tipis daikon dan wortel dengan alat pengupas. Potong sayuran lainnya menjadi potongan-potongan kecil.",
+        "Masukkan kaldu rumput laut ke dalam panci, panaskan dengan api sedang, dan didihkan.",
+        "Jika sudah mendidih, masukkan sayuran dan segera celupkan sashimi ekor kuning ke dalamnya. Masukkan parutan lobak daikon dan bawang bombay kecil ke dalam mangkuk, lalu tambahkan ke ``Kaori no Kura Maru Shibori Yuzu'' atau ``Ajipon.''"
+      ],
+      "ms": [
+        "Hiris nipis daikon dan lobak merah dengan pengupas. Potong sayur-sayuran lain menjadi kepingan bersaiz gigitan.",
+        "Masukkan stok kelp ke dalam periuk, panaskan dengan api sederhana, dan biarkan mendidih.",
+        "Apabila mendidih, masukkan sayur dan cepat-cepat celupkan sashimi ekor kuning ke dalamnya. Masukkan lobak daikon parut dan bawang kecil ke dalam mangkuk, dan tambah pada ``Kaori no Kura Maru Shibori Yuzu'' atau ``Ajipon.''"
+      ],
+      "ko": [
+        "무, 당근은 필러로 얇게 썬다. 다른 야채는 먹기 쉬운 크기로 자른다.",
+        "냄비에 다시마 국물을 넣고 중불로 뜨겁게 끓인다.",
+        "끓으면 야채를 넣고 물고기 생선회를 푹 빠뜨린다. 그릇에 무를 내리고, 양파를 넣고 \"카오리의 창고 마루 짜기 유자\"또는 \"아이폰\"에 붙인다."
+      ]
+    }
+  },
+  {
+    "id": "65506d61",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=23723",
+    "source_site": "Mizkan",
+    "title_ja": "クリスマスにおすすめ！簡単ほたてのカルパッチョ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "ほたて貝　（刺身用）",
+        "amount": "（冷凍）１００ｇ",
+        "name_translated": {
+          "en": "Scallops (for sashimi)",
+          "zh_tw": "扇貝（生魚片用）",
+          "zh_cn": "扇贝（生鱼片用）",
+          "vi": "Sò điệp (để làm sashimi)",
+          "hi": "स्कैलप्स (सशिमी के लिए)",
+          "ru": "Гребешки (для сашими)",
+          "th": "หอยเชลล์ (สำหรับซาซิมิ)",
+          "id": "Kerang (untuk sashimi)",
+          "ms": "Kerang (untuk sashimi)",
+          "ko": "호타테 조개 (회 사시미)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BB%E3%81%9F%E3%81%A6%E8%B2%9D%E3%80%80%EF%BC%88%E5%88%BA%E8%BA%AB%E7%94%A8%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BB%E3%81%9F%E3%81%A6%E8%B2%9D%E3%80%80%EF%BC%88%E5%88%BA%E8%BA%AB%E7%94%A8%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽん",
+        "amount": "大さじ１",
+        "name_translated": {
+          "en": "Mizkan Ajipon",
+          "zh_tw": "味滋康味精",
+          "zh_cn": "味滋康味精",
+          "vi": "Mizkan Ajipon",
+          "hi": "मिज़कान अजिपोन",
+          "ru": "Мизкан Аджипон",
+          "th": "มิซกัน อาจิปอน",
+          "id": "Mizkan Ajipon",
+          "ms": "Mizkan Ajipon",
+          "ko": "미츠칸 미폰"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "オリーブオイル",
+        "amount": "大さじ１／２",
+        "name_translated": {
+          "en": "olive oil",
+          "zh_tw": "橄欖油",
+          "zh_cn": "橄榄油",
+          "vi": "dầu ô liu",
+          "hi": "जैतून का तेल",
+          "ru": "оливковое масло",
+          "th": "น้ำมันมะกอก",
+          "id": "minyak zaitun",
+          "ms": "minyak zaitun",
+          "ko": "올리브 오일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB/?tag="
+      },
+      {
+        "name_ja": "おろしにんにく",
+        "amount": "２ｃｍ",
+        "name_translated": {
+          "en": "grated garlic",
+          "zh_tw": "磨碎的大蒜",
+          "zh_cn": "磨碎的大蒜",
+          "vi": "tỏi nghiền",
+          "hi": "कसा हुआ लहसुन",
+          "ru": "тертый чеснок",
+          "th": "กระเทียมขูด",
+          "id": "bawang putih parut",
+          "ms": "bawang putih parut",
+          "ko": "마늘 마늘"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8A%E3%82%8D%E3%81%97%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8A%E3%82%8D%E3%81%97%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F/?tag="
+      },
+      {
+        "name_ja": "ベビーリーフ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "baby leaf",
+          "zh_tw": "嬰兒葉",
+          "zh_cn": "婴儿叶",
+          "vi": "lá bé",
+          "hi": "शिशु पत्ता",
+          "ru": "детский листок",
+          "th": "ใบไม้ของทารก",
+          "id": "daun bayi",
+          "ms": "daun bayi",
+          "ko": "아기 잎"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%99%E3%83%93%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%99%E3%83%93%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95/?tag="
+      },
+      {
+        "name_ja": "ミニトマト",
+        "amount": "４個",
+        "name_translated": {
+          "en": "cherry tomatoes",
+          "zh_tw": "櫻桃番茄",
+          "zh_cn": "樱桃番茄",
+          "vi": "cà chua bi",
+          "hi": "चैरी टमाटर",
+          "ru": "помидоры черри",
+          "th": "มะเขือเทศเชอร์รี่",
+          "id": "tomat ceri",
+          "ms": "tomato ceri",
+          "ko": "미니 토마토"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "■ほたての解凍方法",
+        "amount": "適量",
+        "name_translated": {
+          "en": "■How to defrost scallops",
+          "zh_tw": "■扇貝的解凍方法",
+          "zh_cn": "■扇贝的解冻方法",
+          "vi": "■Cách rã đông sò điệp",
+          "hi": "■स्कैलप को डीफ्रॉस्ट कैसे करें",
+          "ru": "■Как разморозить гребешки",
+          "th": "■วิธีละลายน้ำแข็งหอยเชลล์",
+          "id": "■Cara mencairkan kerang",
+          "ms": "■Cara mencairkan kerang",
+          "ko": "■호타테의 해동 방법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E2%96%A0%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%AE%E8%A7%A3%E5%87%8D%E6%96%B9%E6%B3%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E2%96%A0%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%AE%E8%A7%A3%E5%87%8D%E6%96%B9%E6%B3%95/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "ボウルに氷と水、１：１の割合で作った氷水を作る。ジッパー付き保存袋などの密閉できる袋にほたてを入れる。氷水にほたてを３０分ほどつける。袋からほたてを取り出し、ペーパータオルで水けをしっかりふき取る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "■カルパッチョの作り方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "■How to make carpaccio",
+          "zh_tw": "■生牛肉片的製作方法",
+          "zh_cn": "■生牛肉片的制作方法",
+          "vi": "■Cách làm cá chép",
+          "hi": "■कार्पैसिओ कैसे बनाएं",
+          "ru": "■Как приготовить карпаччо",
+          "th": "■วิธีทำคาร์ปาชโช",
+          "id": "■Cara membuat carpaccio",
+          "ms": "■Cara membuat carpaccio",
+          "ko": "■카르파치오 만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E2%96%A0%E3%82%AB%E3%83%AB%E3%83%91%E3%83%83%E3%83%81%E3%83%A7%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E2%96%A0%E3%82%AB%E3%83%AB%E3%83%91%E3%83%83%E3%83%81%E3%83%A7%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "ほたては５ｍｍ厚さにスライスする。器にベビーリーフをしき、ほたてを左右交互に盛りつける。ミニトマト２個分は４等分に切り、４等分に切ったミニトマトを７つ、ほたての周りに飾る。ほたての上部にミニトマトを２個おき、その間に４等分に切ったミニトマトを１つ並べ、りぼんの形を作る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "によく混ぜた<Ａ>をかける。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "ホタテと海老のミルフィーユ寿司",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Scallop and shrimp mille-feuille sushi",
+          "zh_tw": "扇貝蝦千層壽司",
+          "zh_cn": "扇贝虾千层寿司",
+          "vi": "Sushi mille-feuille tôm và sò điệp",
+          "hi": "स्कैलप और झींगा मिल-फ्यूइल सुशी",
+          "ru": "Суши мильфей с гребешком и креветками",
+          "th": "ซูชิหอยเชลล์และกุ้งมิลล์เฟย",
+          "id": "Sushi mille-feuille kerang dan udang",
+          "ms": "Sushi kerang dan mille-feuille udang",
+          "ko": "가리비와 새우 밀피유 스시"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%82%BF%E3%83%86%E3%81%A8%E6%B5%B7%E8%80%81%E3%81%AE%E3%83%9F%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%A6%E5%AF%BF%E5%8F%B8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9B%E3%82%BF%E3%83%86%E3%81%A8%E6%B5%B7%E8%80%81%E3%81%AE%E3%83%9F%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%83%A6%E5%AF%BF%E5%8F%B8/?tag="
+      },
+      {
+        "name_ja": "サッとあえるだけ！ホタテと貝割れ菜のおかずマリネ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Just meet quickly! Marinated scallops and shellfish as a side dish",
+          "zh_tw": "就快點見面吧！醃扇貝和貝類當配菜",
+          "zh_cn": "就快点见面吧！腌制扇贝和贝类作为配菜",
+          "vi": "Chỉ cần gặp nhanh thôi! Sò điệp ướp và động vật có vỏ làm món ăn kèm",
+          "hi": "बस जल्दी से मिलो! साइड डिश के रूप में मैरीनेटेड स्कैलप्प्स और शेलफिश",
+          "ru": "Просто встречайтесь скорее! Маринованные гребешки и моллюски в качестве гарнира",
+          "th": "เดี๋ยวเจอกันด่วน! หอยเชลล์หมักและหอยเป็นกับข้าว",
+          "id": "Cepat bertemu! Kerang dan kerang diasinkan sebagai lauk",
+          "ms": "Jumpa saja cepat! Kerang dan kerang yang diperap sebagai ulam",
+          "ko": "빨리 굳을 뿐! 가리비와 조개 균열 반찬 마리네"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%83%E3%81%A8%E3%81%82%E3%81%88%E3%82%8B%E3%81%A0%E3%81%91%EF%BC%81%E3%83%9B%E3%82%BF%E3%83%86%E3%81%A8%E8%B2%9D%E5%89%B2%E3%82%8C%E8%8F%9C%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%9A%E3%83%9E%E3%83%AA%E3%83%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%83%E3%81%A8%E3%81%82%E3%81%88%E3%82%8B%E3%81%A0%E3%81%91%EF%BC%81%E3%83%9B%E3%82%BF%E3%83%86%E3%81%A8%E8%B2%9D%E5%89%B2%E3%82%8C%E8%8F%9C%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%9A%E3%83%9E%E3%83%AA%E3%83%8D/?tag="
+      },
+      {
+        "name_ja": "ごま油香るねぎたっぷりほたて",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Scallops with sesame oil and lots of green onions",
+          "zh_tw": "扇貝配芝麻油和大量的蔥",
+          "zh_cn": "扇贝配芝麻油和大量的葱",
+          "vi": "Sò điệp sốt mè và nhiều hành lá",
+          "hi": "तिल के तेल और ढेर सारे हरे प्याज के साथ स्कैलप्स",
+          "ru": "Морские гребешки с кунжутным маслом и большим количеством зеленого лука",
+          "th": "หอยเชลล์กับน้ำมันงาและหัวหอมสีเขียวมากมาย",
+          "id": "Kerang dengan minyak wijen dan banyak daun bawang",
+          "ms": "Kerang dengan minyak bijan dan banyak bawang hijau",
+          "ko": "참기름 향기파 듬뿍 호타테"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%94%E3%81%BE%E6%B2%B9%E9%A6%99%E3%82%8B%E3%81%AD%E3%81%8E%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A%E3%81%BB%E3%81%9F%E3%81%A6&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%94%E3%81%BE%E6%B2%B9%E9%A6%99%E3%82%8B%E3%81%AD%E3%81%8E%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A%E3%81%BB%E3%81%9F%E3%81%A6/?tag="
+      }
+    ],
+    "steps_ja": [
+      "■ほたての解凍方法",
+      "ボウルに氷と水、１：１の割合で作った氷水を作る。ジッパー付き保存袋などの密閉できる袋にほたてを入れる。氷水にほたてを３０分ほどつける。袋からほたてを取り出し、ペーパータオルで水けをしっかりふき取る。",
+      "■カルパッチョの作り方",
+      "ほたては５ｍｍ厚さにスライスする。器にベビーリーフをしき、ほたてを左右交互に盛りつける。ミニトマト２個分は４等分に切り、４等分に切ったミニトマトを７つ、ほたての周りに飾る。ほたての上部にミニトマトを２個おき、その間に４等分に切ったミニトマトを１つ並べ、りぼんの形を作る。",
+      "によく混ぜた<Ａ>をかける。",
+      "ホタテと海老のミルフィーユ寿司",
+      "サッとあえるだけ！ホタテと貝割れ菜のおかずマリネ",
+      "ごま油香るねぎたっぷりほたて"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Recommended for Christmas! Easy scallop carpaccio",
+      "zh_tw": "推薦聖誕節！簡易扇貝生牛肉片",
+      "zh_cn": "推荐圣诞节！简易扇贝生牛肉片",
+      "vi": "Đề xuất cho Giáng sinh! Carpaccio sò điệp dễ dàng",
+      "hi": "क्रिसमस के लिए अनुशंसित! आसान स्कैलप कार्पैसीओ",
+      "ru": "Рекомендуется к Рождеству! Легкое карпаччо из гребешка",
+      "th": "แนะนำสำหรับคริสต์มาส! คาร์ปาชโชหอยเชลล์ง่าย",
+      "id": "Direkomendasikan untuk Natal! Carpaccio kerang yang mudah",
+      "ms": "Disyorkan untuk Krismas! Carpaccio kerang mudah",
+      "ko": "크리스마스에 추천! 간편한 갈라진 카르파치오"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "■How to defrost scallops",
+        "Make ice water in a bowl using a 1:1 ratio of ice and water. Place the scallops in a resealable bag, such as a resealable storage bag. Soak the scallops in ice water for about 30 minutes. Remove the scallops from the bag and pat dry with paper towel.",
+        "■How to make carpaccio",
+        "Slice the scallops into 5mm thick pieces. Spread the baby leaves in a bowl and arrange the scallops alternately on the left and right sides. Cut the two cherry tomatoes into quarters, and decorate the scallops with seven cherry tomatoes cut into quarters. Place two cherry tomatoes on top of the scallops, and arrange one cherry tomato cut into quarters between them to form a ribbon shape.",
+        "Add <A> mixed well.",
+        "Scallop and shrimp mille-feuille sushi",
+        "Just meet quickly! Marinated scallops and shellfish as a side dish",
+        "Scallops with sesame oil and lots of green onions"
+      ],
+      "zh_tw": [
+        "■扇貝的解凍方法",
+        "按照 1:1 的比例，在碗中製作冰水。將扇貝放入可重新密封的袋子中，例如可重新密封的儲物袋。將扇貝放入冰水中浸泡約30分鐘。從袋子中取出扇貝並用紙巾拍乾。",
+        "■生牛肉片的製作方法",
+        "ほたては５ｍｍ厚さにスライスする。器にベビーリーフをしき、ほたてを左右交互に盛りつける。ミニトマト２個分は４等分に切り、４等分に切ったミニトマトを７つ、ほたての周りに飾る。ほたての上部にミニトマトを２個おき、その間に４等分に切ったミニトマトを１つ並べ、りぼんの形を作る。",
+        "加入<A>混合均勻。",
+        "扇貝蝦千層壽司",
+        "就快點見面吧！醃扇貝和貝類當配菜",
+        "扇貝配芝麻油和大量的蔥"
+      ],
+      "zh_cn": [
+        "■扇贝的解冻方法",
+        "按照 1:1 的比例，在碗中制作冰水。将扇贝放入可重新密封的袋子中，例如可重新密封的储物袋。将扇贝放入冰水中浸泡约30分钟。从袋子中取出扇贝并用纸巾拍干。",
+        "■生牛肉片的制作方法",
+        "将扇贝切成5毫米厚的片。将嫩叶铺在碗中，将扇贝左右交替排列。将两个樱桃番茄切成四份，然后用七个切成四份的樱桃番茄装饰扇贝。将两个樱桃番茄放在扇贝上，然后将一个切成四等份的樱桃番茄放在它们之间，形成丝带形状。",
+        "添加<A>混合均匀。",
+        "扇贝虾千层寿司",
+        "就快点见面吧！腌制扇贝和贝类作为配菜",
+        "扇贝配芝麻油和大量的葱"
+      ],
+      "vi": [
+        "■Cách rã đông sò điệp",
+        "Pha nước đá vào bát theo tỷ lệ 1:1 giữa đá và nước. Đặt sò điệp vào túi có thể khóa lại, chẳng hạn như túi bảo quản có thể khóa lại. Ngâm sò điệp trong nước đá khoảng 30 phút. Lấy sò điệp ra khỏi túi và lau khô bằng khăn giấy.",
+        "■Cách làm cá chép",
+        "Cắt sò thành từng miếng dày 5 mm. Trải lá baby vào tô và sắp xếp sò điệp xen kẽ bên trái và bên phải. Cắt hai quả cà chua bi thành bốn phần và trang trí sò điệp bằng bảy quả cà chua bi cắt làm tư. Đặt hai quả cà chua bi lên trên sò điệp và xếp một quả cà chua bi cắt làm tư vào giữa chúng để tạo thành hình dải ruy băng.",
+        "Thêm <A> trộn đều.",
+        "Sushi mille-feuille tôm và sò điệp",
+        "Chỉ cần gặp nhanh thôi! Sò điệp ướp và động vật có vỏ làm món ăn kèm",
+        "Sò điệp sốt mè và nhiều hành lá"
+      ],
+      "hi": [
+        "■स्कैलप को डीफ्रॉस्ट कैसे करें",
+        "बर्फ और पानी के 1:1 अनुपात का उपयोग करके एक कटोरे में बर्फ का पानी बनाएं। स्कैलप्स को एक पुनः सील करने योग्य बैग में रखें, जैसे कि एक पुनः सील करने योग्य भंडारण बैग। स्कैलप्स को लगभग 30 मिनट के लिए बर्फ के पानी में भिगोएँ। स्कैलप्स को बैग से निकालें और कागज़ के तौलिये से थपथपा कर सुखा लें।",
+        "■कार्पैसिओ कैसे बनाएं",
+        "स्कैलप्स को 5 मिमी मोटे टुकड़ों में काटें। बेबी पत्तियों को एक कटोरे में फैलाएं और स्कैलप्स को बाईं और दाईं ओर बारी-बारी से व्यवस्थित करें। दो चेरी टमाटरों को चौथाई भाग में काटें, और स्कैलप्स को चार टुकड़ों में कटे हुए सात चेरी टमाटरों से सजाएँ। स्कैलप्स के ऊपर दो चेरी टमाटर रखें, और एक रिबन आकार बनाने के लिए उनके बीच एक चेरी टमाटर को चौथाई भाग में काटें।",
+        "<A> डालकर अच्छी तरह मिला लें.",
+        "स्कैलप और झींगा मिल-फ्यूइल सुशी",
+        "बस जल्दी से मिलो! साइड डिश के रूप में मैरीनेटेड स्कैलप्प्स और शेलफिश",
+        "तिल के तेल और ढेर सारे हरे प्याज के साथ स्कैलप्स"
+      ],
+      "ru": [
+        "■Как разморозить гребешки",
+        "Приготовьте ледяную воду в миске, используя соотношение льда и воды 1:1. Поместите гребешки в закрывающийся пакет, например, в закрывающийся пакет для хранения. Замочить гребешки в ледяной воде примерно на 30 минут. Достаньте гребешки из пакета и обсушите бумажным полотенцем.",
+        "■Как приготовить карпаччо",
+        "Нарезаем гребешки на кусочки толщиной 5 мм. Разложите молодые листочки в миске и разложите гребешки поочередно с левой и с правой стороны. Два помидора черри разрежьте на четвертинки и украсьте гребешки семью разрезанными на четвертинки помидорами черри. Положите два помидора черри поверх гребешков, а между ними разложите один помидор черри, разрезанный на четвертинки, в форме ленты.",
+        "Добавьте <A> и хорошо перемешайте.",
+        "Суши мильфей с гребешком и креветками",
+        "Просто встречайтесь скорее! Маринованные гребешки и моллюски в качестве гарнира",
+        "Морские гребешки с кунжутным маслом и большим количеством зеленого лука"
+      ],
+      "th": [
+        "■วิธีละลายน้ำแข็งหอยเชลล์",
+        "ทำน้ำน้ำแข็งในชามโดยใช้อัตราส่วนน้ำแข็งและน้ำ 1:1 ใส่หอยเชลล์ลงในถุงที่ปิดผนึกได้ เช่น ถุงเก็บที่ปิดผนึกได้ แช่หอยเชลล์ในน้ำเย็นประมาณ 30 นาที นำหอยเชลล์ออกจากถุงแล้วซับให้แห้งด้วยผ้ากระดาษ",
+        "■วิธีทำคาร์ปาชโช",
+        "หั่นหอยเชลล์เป็นชิ้นหนา 5 มม. กางใบอ่อนลงในชาม แล้วจัดเรียงหอยเชลล์สลับกันทางซ้ายและขวา หั่นมะเขือเทศเชอรี่ 2 ลูกออกเป็นสี่ส่วน และตกแต่งหอยเชลล์ด้วยมะเขือเทศเชอร์รี่ 7 มะเขือเทศหั่นเป็นสี่ส่วน วางมะเขือเทศเชอรี่ 2 ลูกไว้บนหอยเชลล์ และจัดเรียงมะเขือเทศเชอรี่ 1 ลูกที่หั่นเป็นสี่ส่วนระหว่างมะเขือเทศเชอร์รี่ทั้งสองเพื่อสร้างเป็นริบบิ้น",
+        "เติม <A> ผสมให้เข้ากัน",
+        "ซูชิหอยเชลล์และกุ้งมิลล์เฟย",
+        "เดี๋ยวเจอกันด่วน! หอยเชลล์หมักและหอยเป็นกับข้าว",
+        "หอยเชลล์กับน้ำมันงาและหัวหอมสีเขียวมากมาย"
+      ],
+      "id": [
+        "■Cara mencairkan kerang",
+        "Buatlah air es dalam mangkuk dengan perbandingan es dan air 1:1. Tempatkan kerang di dalam kantong yang bisa ditutup kembali, seperti kantong penyimpanan yang bisa ditutup kembali. Rendam kerang dalam air es selama kurang lebih 30 menit. Keluarkan kerang dari kantong dan keringkan dengan handuk kertas.",
+        "■Cara membuat carpaccio",
+        "Iris kerang menjadi potongan setebal 5 mm. Sebarkan daun bayi dalam mangkuk dan susun kerang secara bergantian di sisi kiri dan kanan. Potong dua tomat ceri menjadi empat bagian, dan hiasi kerang dengan tujuh tomat ceri yang dipotong menjadi empat bagian. Letakkan dua buah tomat ceri di atas kerang, dan susun satu buah tomat ceri yang dipotong menjadi empat bagian di antaranya untuk membentuk bentuk pita.",
+        "Tambahkan <A> aduk rata.",
+        "Sushi mille-feuille kerang dan udang",
+        "Cepat bertemu! Kerang dan kerang diasinkan sebagai lauk",
+        "Kerang dengan minyak wijen dan banyak daun bawang"
+      ],
+      "ms": [
+        "■Cara mencairkan kerang",
+        "Buat air ais dalam mangkuk menggunakan nisbah 1:1 ais dan air. Letakkan kerang dalam beg yang boleh ditutup semula, seperti beg penyimpanan yang boleh ditutup semula. Rendam kerang dalam air batu selama kira-kira 30 minit. Keluarkan kerang dari beg dan keringkan dengan tuala kertas.",
+        "■Cara membuat carpaccio",
+        "Potong kerang menjadi kepingan setebal 5mm. Ratakan daun bayi dalam mangkuk dan susun kerang secara berselang-seli di sebelah kiri dan kanan. Potong dua tomato ceri menjadi empat, dan hiaskan kerang dengan tujuh tomato ceri yang dipotong menjadi empat. Letakkan dua tomato ceri di atas kerang, dan susun satu tomato ceri yang dipotong menjadi empat di antara mereka untuk membentuk bentuk reben.",
+        "Tambah <A> gaul rata.",
+        "Sushi kerang dan mille-feuille udang",
+        "Jumpa saja cepat! Kerang dan kerang yang diperap sebagai ulam",
+        "Kerang dengan minyak bijan dan banyak bawang hijau"
+      ],
+      "ko": [
+        "■호타테의 해동 방법",
+        "그릇에 얼음과 물, 1:1의 비율로 만든 얼음물을 만든다. 지퍼 부착 보존 봉투 등의 밀폐 가능한 봉투에 호타테를 넣는다. 얼음물에 호타테를 30분 정도 붙인다. 가방에서 호타테를 꺼내 종이 타월로 물기를 확실히 닦아낸다.",
+        "■카르파치오 만드는 법",
+        "호타테는 5mm 두께로 슬라이스한다. 그릇에 아기 리프를 하고, 호타테를 좌우 교대로 담는다. 미니 토마토 2개분은 4등분으로 자르고, 4등분으로 자른 미니토마토를 7개, 딱딱한 주위에 장식한다. 호타테의 상부에 미니 토마토를 2개 두고, 그 사이에 4등분으로 자른 미니 토마토를 1개 늘어놓고, 리본의 형태를 만든다.",
+        "에 잘 섞은 <A>를 뿌린다.",
+        "가리비와 새우 밀피유 스시",
+        "빨리 굳을 뿐! 가리비와 조개 균열 반찬 마리네",
+        "참기름 향기파 듬뿍 호타테"
+      ]
+    }
+  },
+  {
+    "id": "6342e119",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=23717",
+    "source_site": "Mizkan",
+    "title_ja": "クリスマスリースサラダ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "ベビーリーフ",
+        "amount": "１袋（４０ｇ）",
+        "name_translated": {
+          "en": "baby leaf",
+          "zh_tw": "嬰兒葉",
+          "zh_cn": "婴儿叶",
+          "vi": "lá bé",
+          "hi": "शिशु पत्ता",
+          "ru": "детский листок",
+          "th": "ใบไม้ของทารก",
+          "id": "daun bayi",
+          "ms": "daun bayi",
+          "ko": "아기 잎"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%99%E3%83%93%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%99%E3%83%93%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95/?tag="
+      },
+      {
+        "name_ja": "ミニトマト",
+        "amount": "小６個",
+        "name_translated": {
+          "en": "cherry tomatoes",
+          "zh_tw": "櫻桃番茄",
+          "zh_cn": "樱桃番茄",
+          "vi": "cà chua bi",
+          "hi": "चैरी टमाटर",
+          "ru": "помидоры черри",
+          "th": "มะเขือเทศเชอร์รี่",
+          "id": "tomat ceri",
+          "ms": "tomato ceri",
+          "ko": "미니 토마토"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "生ハム",
+        "amount": "６枚",
+        "name_translated": {
+          "en": "raw ham",
+          "zh_tw": "生火腿",
+          "zh_cn": "生火腿",
+          "vi": "giăm bông sống",
+          "hi": "कच्चा हैम",
+          "ru": "сырая ветчина",
+          "th": "แฮมดิบ",
+          "id": "ham mentah",
+          "ms": "ham mentah",
+          "ko": "원시 햄"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%94%9F%E3%83%8F%E3%83%A0&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%94%9F%E3%83%8F%E3%83%A0/?tag="
+      },
+      {
+        "name_ja": "モッツァレラチーズ（小粒）",
+        "amount": "６個",
+        "name_translated": {
+          "en": "Mozzarella cheese (small pieces)",
+          "zh_tw": "馬蘇里拉起司（小塊）",
+          "zh_cn": "马苏里拉奶酪（小块）",
+          "vi": "Phô mai Mozzarella (miếng nhỏ)",
+          "hi": "मोज़ारेला चीज़ (छोटे टुकड़े)",
+          "ru": "сыр моцарелла (небольшие кусочки)",
+          "th": "มอสซาเรลล่าชีส (ชิ้นเล็ก)",
+          "id": "Keju mozzarella (potongan kecil)",
+          "ms": "Keju Mozzarella (potongan kecil)",
+          "ko": "모짜렐라 치즈(소립)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%83%E3%83%84%E3%82%A1%E3%83%AC%E3%83%A9%E3%83%81%E3%83%BC%E3%82%BA%EF%BC%88%E5%B0%8F%E7%B2%92%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%A2%E3%83%83%E3%83%84%E3%82%A1%E3%83%AC%E3%83%A9%E3%83%81%E3%83%BC%E3%82%BA%EF%BC%88%E5%B0%8F%E7%B2%92%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "ミツカン　カンタン酢",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Mizkan Kantan Vinegar",
+          "zh_tw": "味滋康甘丹醋",
+          "zh_cn": "味滋康甘丹醋",
+          "vi": "Giấm Mizkan Kantan",
+          "hi": "मिज़कान कंटन सिरका",
+          "ru": "Мизкан Кантанский уксус",
+          "th": "น้ำส้มสายชูมิซกัน กันตัน",
+          "id": "Cuka Mizkan Kantan",
+          "ms": "Cuka Mizkan Kantan",
+          "ko": "미츠칸 칸탄초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "オリーブオイル",
+        "amount": "適量",
+        "name_translated": {
+          "en": "olive oil",
+          "zh_tw": "橄欖油",
+          "zh_cn": "橄榄油",
+          "vi": "dầu ô liu",
+          "hi": "जैतून का तेल",
+          "ru": "оливковое масло",
+          "th": "น้ำมันมะกอก",
+          "id": "minyak zaitun",
+          "ms": "minyak zaitun",
+          "ko": "올리브 오일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB/?tag="
+      },
+      {
+        "name_ja": "粉チーズ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "powdered cheese",
+          "zh_tw": "乾酪粉",
+          "zh_cn": "干酪粉",
+          "vi": "phô mai bột",
+          "hi": "पीसा हुआ पनीर",
+          "ru": "тертый сыр",
+          "th": "ผงชีส",
+          "id": "keju bubuk",
+          "ms": "keju tepung",
+          "ko": "분말 치즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%89%E3%83%81%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%89%E3%83%81%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "粗挽き黒こしょう",
+        "amount": "適量",
+        "name_translated": {
+          "en": "coarsely ground black pepper",
+          "zh_tw": "粗磨黑胡椒",
+          "zh_cn": "粗磨黑胡椒",
+          "vi": "hạt tiêu đen xay thô",
+          "hi": "दरदरी पिसी हुई काली मिर्च",
+          "ru": "черный перец грубого помола",
+          "th": "พริกไทยดำบดหยาบ",
+          "id": "lada hitam yang digiling kasar",
+          "ms": "lada hitam yang dikisar kasar",
+          "ko": "거친 까만 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "＜生ハムでリボンを作る＞",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "生ハム１枚を広げ、中央部分をぎゅっとつまんでへこませる。もう１枚の生ハムを縦に折りたたみ細長くし、つまんだ部分に巻き付ける。",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Spread out one piece of prosciutto and pinch the center tightly to make an indentation. Fold another piece of prosciutto lengthwise to make it long and thin, and wrap it around the pinched part.",
+          "zh_tw": "將一片火腿展開，緊緊捏住中心，形成凹痕。將另一片火腿縱向折疊，使其又長又薄，然後將其包裹在捏緊的部分上。",
+          "zh_cn": "将一片火腿展开，紧紧捏住中心，形成凹痕。将另一片火腿纵向折叠，使其又长又薄，然后将其包裹在捏紧的部分上。",
+          "vi": "Trải một miếng prosciutto ra và kẹp chặt vào giữa để tạo vết lõm. Gấp một miếng prosciutto khác theo chiều dọc để dài và mỏng rồi quấn quanh phần bị kẹp.",
+          "hi": "प्रोसियुट्टो का एक टुकड़ा फैलाएं और बीच में एक गड्ढा बनाने के लिए उसे कसकर दबाएं। प्रोसियुट्टो के एक और टुकड़े को लंबाई में मोड़कर उसे लंबा और पतला बना लें और उसे दबाए हुए हिस्से के चारों ओर लपेट दें।",
+          "ru": "Разложите один кусок прошутто и плотно зажмите центр, чтобы сделать углубление. Сложите еще один кусок прошутто вдоль, чтобы сделать его длинным и тонким, и оберните им защемленную часть.",
+          "th": "กาง prosciutto ชิ้นหนึ่งออกแล้วบีบตรงกลางให้แน่นเพื่อทำการเยื้อง พับ prosciutto อีกชิ้นตามยาวเพื่อให้ยาวและบาง แล้วพันรอบส่วนที่บีบไว้",
+          "id": "Sebarkan satu potong prosciutto dan cubit bagian tengahnya rapat-rapat untuk membuat lekukan. Lipat sepotong prosciutto lagi secara memanjang agar panjang dan tipis, lalu lingkarkan di sekitar bagian yang terjepit.",
+          "ms": "Sebarkan sekeping prosciutto dan cubit bahagian tengahnya dengan ketat untuk membuat lekukan. Lipat sekeping lagi prosciutto memanjang untuk menjadikannya panjang dan nipis, dan bungkusnya di bahagian yang dicubit.",
+          "ko": "생햄 1장을 펼치고 중앙 부분을 꽉 집어 넣어 붓는다. 또 한 장의 생햄을 세로로 꺾어 가늘게 하고, 꼬인 부분에 감는다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%94%9F%E3%83%8F%E3%83%A0%EF%BC%91%E6%9E%9A%E3%82%92%E5%BA%83%E3%81%92%E3%80%81%E4%B8%AD%E5%A4%AE%E9%83%A8%E5%88%86%E3%82%92%E3%81%8E%E3%82%85%E3%81%A3%E3%81%A8%E3%81%A4%E3%81%BE%E3%82%93%E3%81%A7%E3%81%B8%E3%81%93%E3%81%BE%E3%81%9B%E3%82%8B%E3%80%82%E3%82%82%E3%81%86%EF%BC%91%E6%9E%9A%E3%81%AE%E7%94%9F%E3%83%8F%E3%83%A0%E3%82%92%E7%B8%A6%E3%81%AB%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E7%B4%B0%E9%95%B7%E3%81%8F%E3%81%97%E3%80%81%E3%81%A4%E3%81%BE%E3%82%93%E3%81%A0%E9%83%A8%E5%88%86%E3%81%AB%E5%B7%BB%E3%81%8D%E4%BB%98%E3%81%91%E3%82%8B%E3%80%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%94%9F%E3%83%8F%E3%83%A0%EF%BC%91%E6%9E%9A%E3%82%92%E5%BA%83%E3%81%92%E3%80%81%E4%B8%AD%E5%A4%AE%E9%83%A8%E5%88%86%E3%82%92%E3%81%8E%E3%82%85%E3%81%A3%E3%81%A8%E3%81%A4%E3%81%BE%E3%82%93%E3%81%A7%E3%81%B8%E3%81%93%E3%81%BE%E3%81%9B%E3%82%8B%E3%80%82%E3%82%82%E3%81%86%EF%BC%91%E6%9E%9A%E3%81%AE%E7%94%9F%E3%83%8F%E3%83%A0%E3%82%92%E7%B8%A6%E3%81%AB%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E7%B4%B0%E9%95%B7%E3%81%8F%E3%81%97%E3%80%81%E3%81%A4%E3%81%BE%E3%82%93%E3%81%A0%E9%83%A8%E5%88%86%E3%81%AB%E5%B7%BB%E3%81%8D%E4%BB%98%E3%81%91%E3%82%8B%E3%80%82/?tag="
+      },
+      {
+        "name_ja": "＜生ハムで花を作る＞",
+        "amount": "適量",
+        "name_translated": {
+          "en": "<Make flowers with raw ham>",
+          "zh_tw": "〈用生火腿做花>",
+          "zh_cn": "<用生火腿做花>",
+          "vi": "<Làm hoa từ giăm bông sống>",
+          "hi": "<कच्चे हैम से फूल बनाएं>",
+          "ru": "<Сделать цветы из сырой ветчины>",
+          "th": "<ทำดอกไม้ด้วยแฮมดิบ>",
+          "id": "<Membuat bunga dengan ham mentah>",
+          "ms": "<Buat bunga dengan ham mentah>",
+          "ko": "<생 햄으로 꽃 만들기>"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%9C%E7%94%9F%E3%83%8F%E3%83%A0%E3%81%A7%E8%8A%B1%E3%82%92%E4%BD%9C%E3%82%8B%EF%BC%9E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%9C%E7%94%9F%E3%83%8F%E3%83%A0%E3%81%A7%E8%8A%B1%E3%82%92%E4%BD%9C%E3%82%8B%EF%BC%9E/?tag="
+      },
+      {
+        "name_ja": "生ハムは半分に折り、端からくるくる丸め、花のような形にする（緩めに巻くと自然な形になります）。これを４個作る。",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Fold the prosciutto in half and roll it up from the end to create a flower-like shape (roll it loosely for a more natural shape). Make 4 of these.",
+          "zh_tw": "將火腿對折，然後從末端捲起，形成花朵形狀（鬆散地捲起以獲得更自然的形狀）。做 4 個。",
+          "zh_cn": "将火腿对折，然后从末端卷起，形成花朵形状（松散地卷起以获得更自然的形状）。做 4 个。",
+          "vi": "Gấp miếng prosciutto làm đôi và cuộn từ đầu lên để tạo hình bông hoa (cuộn lỏng để có hình dạng tự nhiên hơn). Làm 4 cái này.",
+          "hi": "प्रोसियुट्टो को आधा मोड़ें और फूल जैसी आकृति बनाने के लिए इसे सिरे से ऊपर की ओर रोल करें (अधिक प्राकृतिक आकार के लिए इसे ढीला रोल करें)। इनमें से 4 बनाओ.",
+          "ru": "Сложите прошутто пополам и сверните его с конца, чтобы придать ему форму цветка (сверните его свободно, чтобы форма была более естественной). Сделайте 4 таких.",
+          "th": "พับ prosciutto ลงครึ่งหนึ่งแล้วม้วนขึ้นจากปลายเพื่อสร้างรูปทรงคล้ายดอกไม้ (ม้วนหลวม ๆ เพื่อให้มีรูปร่างเป็นธรรมชาติมากขึ้น) ทำ 4 อย่างนี้",
+          "id": "Lipat prosciutto menjadi dua dan gulung dari ujungnya untuk membuat bentuk seperti bunga (gulung longgar untuk bentuk yang lebih alami). Buatlah 4 di antaranya.",
+          "ms": "Lipat prosciutto separuh dan gulungkannya dari hujung untuk menghasilkan bentuk seperti bunga (gulungkannya longgar untuk bentuk yang lebih semula jadi). Buat 4 daripada ini.",
+          "ko": "생햄은 절반으로 접어 가장자리에서 빙글빙글 둥글고 꽃과 같은 형태로 만든다(느슨하게 감으면 자연스러운 형태가 된다). 이것을 4개 만든다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%94%9F%E3%83%8F%E3%83%A0%E3%81%AF%E5%8D%8A%E5%88%86%E3%81%AB%E6%8A%98%E3%82%8A%E3%80%81%E7%AB%AF%E3%81%8B%E3%82%89%E3%81%8F%E3%82%8B%E3%81%8F%E3%82%8B%E4%B8%B8%E3%82%81%E3%80%81%E8%8A%B1%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B%EF%BC%88%E7%B7%A9%E3%82%81%E3%81%AB%E5%B7%BB%E3%81%8F%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AA%E5%BD%A2%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%EF%BC%89%E3%80%82%E3%81%93%E3%82%8C%E3%82%92%EF%BC%94%E5%80%8B%E4%BD%9C%E3%82%8B%E3%80%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%94%9F%E3%83%8F%E3%83%A0%E3%81%AF%E5%8D%8A%E5%88%86%E3%81%AB%E6%8A%98%E3%82%8A%E3%80%81%E7%AB%AF%E3%81%8B%E3%82%89%E3%81%8F%E3%82%8B%E3%81%8F%E3%82%8B%E4%B8%B8%E3%82%81%E3%80%81%E8%8A%B1%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B%EF%BC%88%E7%B7%A9%E3%82%81%E3%81%AB%E5%B7%BB%E3%81%8F%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AA%E5%BD%A2%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%EF%BC%89%E3%80%82%E3%81%93%E3%82%8C%E3%82%92%EF%BC%94%E5%80%8B%E4%BD%9C%E3%82%8B%E3%80%82/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "皿の中央に小さい器を置き、周りにベビーリーフを広げる。器を取り、ミニトマト、生ハム、モッツァレラチーズをバランスよく盛り付ける。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "「カンタン酢」とオリーブオイルを回しかけ、粉チーズ、粗挽き黒こしょうをふる。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "牛乳パックでケーキすし",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Cake sushi with milk carton",
+          "zh_tw": "蛋糕壽司加牛奶盒",
+          "zh_cn": "蛋糕寿司加牛奶盒",
+          "vi": "Bánh sushi hộp sữa",
+          "hi": "दूध के कार्टन के साथ केक सुशी",
+          "ru": "Торт-суши с пакетом молока",
+          "th": "เค้กซูชิใส่กล่องนม",
+          "id": "Kue sushi dengan karton susu",
+          "ms": "Kek sushi dengan karton susu",
+          "ko": "우유 팩으로 케이크 스시"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%89%9B%E4%B9%B3%E3%83%91%E3%83%83%E3%82%AF%E3%81%A7%E3%82%B1%E3%83%BC%E3%82%AD%E3%81%99%E3%81%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%89%9B%E4%B9%B3%E3%83%91%E3%83%83%E3%82%AF%E3%81%A7%E3%82%B1%E3%83%BC%E3%82%AD%E3%81%99%E3%81%97/?tag="
+      },
+      {
+        "name_ja": "ローストビーフサラダ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "roast beef salad",
+          "zh_tw": "烤牛肉沙拉",
+          "zh_cn": "烤牛肉沙拉",
+          "vi": "salad thịt bò nướng",
+          "hi": "भुना हुआ गोमांस सलाद",
+          "ru": "салат из ростбифа",
+          "th": "สลัดเนื้อย่าง",
+          "id": "salad daging sapi panggang",
+          "ms": "salad daging lembu panggang",
+          "ko": "구운 쇠고기 샐러드"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95%E3%82%B5%E3%83%A9%E3%83%80&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95%E3%82%B5%E3%83%A9%E3%83%80/?tag="
+      },
+      {
+        "name_ja": "クリスマスロールケーキすし",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Christmas roll cake sushi",
+          "zh_tw": "聖誕卷蛋糕壽司",
+          "zh_cn": "圣诞卷蛋糕寿司",
+          "vi": "Sushi bánh cuộn Giáng sinh",
+          "hi": "क्रिसमस रोल केक सुशी",
+          "ru": "Рождественский ролл, торт, суши",
+          "th": "ซูชิเค้กโรลคริสต์มาส",
+          "id": "Sushi kue gulung Natal",
+          "ms": "sushi kek gulung Krismas",
+          "ko": "크리스마스 롤 케이크 스시"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B1%E3%83%BC%E3%82%AD%E3%81%99%E3%81%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%AB%E3%82%B1%E3%83%BC%E3%82%AD%E3%81%99%E3%81%97/?tag="
+      }
+    ],
+    "steps_ja": [
+      "＜生ハムでリボンを作る＞",
+      "生ハム１枚を広げ、中央部分をぎゅっとつまんでへこませる。もう１枚の生ハムを縦に折りたたみ細長くし、つまんだ部分に巻き付ける。",
+      "＜生ハムで花を作る＞",
+      "生ハムは半分に折り、端からくるくる丸め、花のような形にする（緩めに巻くと自然な形になります）。これを４個作る。",
+      "皿の中央に小さい器を置き、周りにベビーリーフを広げる。器を取り、ミニトマト、生ハム、モッツァレラチーズをバランスよく盛り付ける。",
+      "「カンタン酢」とオリーブオイルを回しかけ、粉チーズ、粗挽き黒こしょうをふる。",
+      "牛乳パックでケーキすし",
+      "ローストビーフサラダ",
+      "クリスマスロールケーキすし"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "christmas wreath salad",
+      "zh_tw": "聖誕花圈沙拉",
+      "zh_cn": "圣诞花环沙拉",
+      "vi": "salad vòng hoa giáng sinh",
+      "hi": "क्रिसमस पुष्पांजलि सलाद",
+      "ru": "салат «Рождественский венок»",
+      "th": "สลัดพวงหรีดคริสต์มาส",
+      "id": "salad karangan bunga natal",
+      "ms": "salad karangan bunga natal",
+      "ko": "크리스마스리스 샐러드"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "<Make a ribbon with raw ham>",
+        "Spread out one piece of prosciutto and pinch the center tightly to make an indentation. Fold another piece of prosciutto lengthwise to make it long and thin, and wrap it around the pinched part.",
+        "<Make flowers with raw ham>",
+        "Fold the prosciutto in half and roll it up from the end to create a flower-like shape (roll it loosely for a more natural shape). Make 4 of these.",
+        "Place a small bowl in the center of the plate and spread the baby leaves around it. Take a bowl and arrange the cherry tomatoes, prosciutto, and mozzarella cheese in a balanced manner.",
+        "Sprinkle with ``simple vinegar'' and olive oil, sprinkle with grated cheese and coarsely ground black pepper.",
+        "Cake sushi with milk carton",
+        "roast beef salad",
+        "Christmas roll cake sushi"
+      ],
+      "zh_tw": [
+        "<用生火腿做絲帶>",
+        "將一片火腿展開，緊緊捏住中心，形成凹痕。將另一片火腿縱向折疊，使其又長又薄，然後將其包裹在捏緊的部分上。",
+        "〈用生火腿做花>",
+        "將火腿對折，然後從末端捲起，形成花朵形狀（鬆散地捲起以獲得更自然的形狀）。做 4 個。",
+        "將小碗放在盤子中央，並在其周圍鋪上嫩葉。取一個碗，將櫻桃番茄、火腿、馬蘇里拉起司均衡擺放。",
+        "撒上「簡單的醋」和橄欖油，撒上磨碎的起司和粗磨的黑胡椒。",
+        "蛋糕壽司加牛奶盒",
+        "烤牛肉沙拉",
+        "聖誕卷蛋糕壽司"
+      ],
+      "zh_cn": [
+        "<用生火腿做丝带>",
+        "将一片火腿展开，紧紧捏住中心，形成凹痕。将另一片火腿纵向折叠，使其又长又薄，然后将其包裹在捏紧的部分上。",
+        "<用生火腿做花>",
+        "将火腿对折，然后从末端卷起，形成花朵形状（松散地卷起以获得更自然的形状）。做 4 个。",
+        "将一个小碗放在盘子中央，并在其周围铺上嫩叶。取一个碗，将樱桃番茄、火腿、马苏里拉奶酪均衡摆放。",
+        "撒上“简单的醋”和橄榄油，撒上磨碎的奶酪和粗磨的黑胡椒。",
+        "蛋糕寿司加牛奶盒",
+        "烤牛肉沙拉",
+        "圣诞卷蛋糕寿司"
+      ],
+      "vi": [
+        "<Làm ruy băng bằng giăm bông sống>",
+        "Trải một miếng prosciutto ra và kẹp chặt vào giữa để tạo vết lõm. Gấp một miếng prosciutto khác theo chiều dọc để dài và mỏng rồi quấn quanh phần bị kẹp.",
+        "<Làm hoa từ giăm bông sống>",
+        "Gấp miếng prosciutto làm đôi và cuộn từ đầu lên để tạo hình bông hoa (cuộn lỏng để có hình dạng tự nhiên hơn). Làm 4 cái này.",
+        "Đặt một chiếc bát nhỏ vào giữa đĩa và trải lá non xung quanh. Lấy một cái bát và sắp xếp cà chua bi, prosciutto và phô mai mozzarella một cách cân đối.",
+        "Rắc `` giấm đơn giản '' và dầu ô liu, rắc phô mai bào và hạt tiêu đen xay thô.",
+        "Bánh sushi hộp sữa",
+        "salad thịt bò nướng",
+        "Sushi bánh cuộn Giáng sinh"
+      ],
+      "hi": [
+        "<कच्चे हैम से एक रिबन बनाएं>",
+        "प्रोसियुट्टो का एक टुकड़ा फैलाएं और बीच में एक गड्ढा बनाने के लिए उसे कसकर दबाएं। प्रोसियुट्टो के एक और टुकड़े को लंबाई में मोड़कर उसे लंबा और पतला बना लें और उसे दबाए हुए हिस्से के चारों ओर लपेट दें।",
+        "<कच्चे हैम से फूल बनाएं>",
+        "प्रोसियुट्टो को आधा मोड़ें और फूल जैसी आकृति बनाने के लिए इसे सिरे से ऊपर की ओर रोल करें (अधिक प्राकृतिक आकार के लिए इसे ढीला रोल करें)। इनमें से 4 बनाओ.",
+        "प्लेट के बीच में एक छोटा कटोरा रखें और उसके चारों ओर छोटे पत्ते फैला दें। एक कटोरा लें और चेरी टमाटर, प्रोसियुट्टो और मोज़ेरेला चीज़ को संतुलित तरीके से व्यवस्थित करें।",
+        "``साधारण सिरका'' और जैतून का तेल छिड़कें, कसा हुआ पनीर और दरदरी पिसी हुई काली मिर्च छिड़कें।",
+        "दूध के कार्टन के साथ केक सुशी",
+        "भुना हुआ गोमांस सलाद",
+        "क्रिसमस रोल केक सुशी"
+      ],
+      "ru": [
+        "<Сделайте ленту из сырой ветчины>",
+        "Разложите один кусок прошутто и плотно зажмите центр, чтобы сделать углубление. Сложите еще один кусок прошутто вдоль, чтобы сделать его длинным и тонким, и оберните им защемленную часть.",
+        "<Сделать цветы из сырой ветчины>",
+        "Сложите прошутто пополам и сверните его с конца, чтобы придать ему форму цветка (сверните его свободно, чтобы форма была более естественной). Сделайте 4 таких.",
+        "Поставьте небольшую миску в центр тарелки и разложите вокруг нее молодые листочки. Возьмите миску и равномерно разложите помидоры черри, прошутто и сыр моцарелла.",
+        "Сбрызните «простым уксусом» и оливковым маслом, посыпьте тертым сыром и черным молотым перцем.",
+        "Торт-суши с пакетом молока",
+        "салат из ростбифа",
+        "Рождественский ролл, торт, суши"
+      ],
+      "th": [
+        "<ทำริบบิ้นด้วยแฮมดิบ>",
+        "กาง prosciutto ชิ้นหนึ่งออกแล้วบีบตรงกลางให้แน่นเพื่อทำการเยื้อง พับ prosciutto อีกชิ้นตามยาวเพื่อให้ยาวและบาง แล้วพันรอบส่วนที่บีบไว้",
+        "<ทำดอกไม้ด้วยแฮมดิบ>",
+        "พับ prosciutto ลงครึ่งหนึ่งแล้วม้วนขึ้นจากปลายเพื่อสร้างรูปทรงคล้ายดอกไม้ (ม้วนหลวม ๆ เพื่อให้มีรูปร่างเป็นธรรมชาติมากขึ้น) ทำ 4 อย่างนี้",
+        "วางชามเล็กๆ ไว้ตรงกลางจานแล้วเกลี่ยใบอ่อนให้ทั่ว ใช้ชามแล้วจัดเรียงมะเขือเทศเชอรี่ ไส้กรอก และมอสซาเรลลาชีสอย่างสมดุล",
+        "โรยด้วย ``น้ำส้มสายชูธรรมดา'' และน้ำมันมะกอก โรยด้วยชีสขูดและพริกไทยดำป่นหยาบ",
+        "เค้กซูชิใส่กล่องนม",
+        "สลัดเนื้อย่าง",
+        "ซูชิเค้กโรลคริสต์มาส"
+      ],
+      "id": [
+        "<Membuat pita dengan ham mentah>",
+        "Sebarkan satu potong prosciutto dan cubit bagian tengahnya rapat-rapat untuk membuat lekukan. Lipat sepotong prosciutto lagi secara memanjang agar panjang dan tipis, lalu lingkarkan di sekitar bagian yang terjepit.",
+        "<Membuat bunga dengan ham mentah>",
+        "Lipat prosciutto menjadi dua dan gulung dari ujungnya untuk membuat bentuk seperti bunga (gulung longgar untuk bentuk yang lebih alami). Buatlah 4 di antaranya.",
+        "Tempatkan mangkuk kecil di tengah piring dan sebarkan daun bayi di sekitarnya. Ambil mangkuk dan susun tomat ceri, prosciutto, dan keju mozzarella secara seimbang.",
+        "Taburi dengan ``cuka sederhana'' dan minyak zaitun, taburi keju parut dan lada hitam yang digiling kasar.",
+        "Kue sushi dengan karton susu",
+        "salad daging sapi panggang",
+        "Sushi kue gulung Natal"
+      ],
+      "ms": [
+        "<Buat reben dengan ham mentah>",
+        "Sebarkan sekeping prosciutto dan cubit bahagian tengahnya dengan ketat untuk membuat lekukan. Lipat sekeping lagi prosciutto memanjang untuk menjadikannya panjang dan nipis, dan bungkusnya di bahagian yang dicubit.",
+        "<Buat bunga dengan ham mentah>",
+        "Lipat prosciutto separuh dan gulungkannya dari hujung untuk menghasilkan bentuk seperti bunga (gulungkannya longgar untuk bentuk yang lebih semula jadi). Buat 4 daripada ini.",
+        "Letakkan mangkuk kecil di tengah pinggan dan ratakan daun bayi di sekelilingnya. Ambil mangkuk dan susun tomato ceri, prosciutto, dan keju mozzarella dengan cara yang seimbang.",
+        "Taburkan ``cuka ringkas'' dan minyak zaitun, taburkan keju parut dan lada hitam yang dikisar kasar.",
+        "Kek sushi dengan karton susu",
+        "salad daging lembu panggang",
+        "sushi kek gulung Krismas"
+      ],
+      "ko": [
+        "<생햄으로 리본 만들기>",
+        "생햄 1장을 펼치고 중앙 부분을 꽉 집어 넣어 붓는다. 또 한 장의 생햄을 세로로 꺾어 가늘게 하고, 꼬인 부분에 감는다.",
+        "<생 햄으로 꽃 만들기>",
+        "생햄은 절반으로 접어 가장자리에서 빙글빙글 둥글고 꽃과 같은 형태로 만든다(느슨하게 감으면 자연스러운 형태가 된다). 이것을 4개 만든다.",
+        "접시의 중앙에 작은 그릇을 놓고 주위에 아기 잎을 펼친다. 그릇을 가지고 미니 토마토, 생햄, 모짜렐라 치즈를 균형있게 담는다.",
+        "\"간단 식초\"와 올리브 오일을 돌려 가루 치즈, 거친 갈고리를 연다.",
+        "우유 팩으로 케이크 스시",
+        "구운 쇠고기 샐러드",
+        "크리스마스 롤 케이크 스시"
+      ]
+    }
   }
 ]

@@ -371619,5 +371619,1609 @@
         "크리스마스 롤 케이크 스시"
       ]
     }
+  },
+  {
+    "id": "6c20ee2d",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=4733",
+    "source_site": "Mizkan",
+    "title_ja": "年越しそば",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "そば　（冷凍）",
+        "amount": "２人分",
+        "name_translated": {
+          "en": "Soba (frozen)",
+          "zh_tw": "蕎麥麵（冷凍）",
+          "zh_cn": "荞麦面（冷冻）",
+          "vi": "Soba (đông lạnh)",
+          "hi": "सोबा (जमे हुए)",
+          "ru": "Соба (замороженная)",
+          "th": "โซบะ (แช่แข็ง)",
+          "id": "Soba (beku)",
+          "ms": "Soba (beku)",
+          "ko": "메밀국수(냉동)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9D%E3%81%B0%E3%80%80%EF%BC%88%E5%86%B7%E5%87%8D%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9D%E3%81%B0%E3%80%80%EF%BC%88%E5%86%B7%E5%87%8D%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "えびの天ぷら　（惣菜）",
+        "amount": "４尾",
+        "name_translated": {
+          "en": "Shrimp tempura (side dish)",
+          "zh_tw": "蝦天婦羅（配菜）",
+          "zh_cn": "虾天妇罗（配菜）",
+          "vi": "Tôm tempura (món ăn kèm)",
+          "hi": "झींगा टेम्पुरा (साइड डिश)",
+          "ru": "Креветки темпура (гарнир)",
+          "th": "กุ้งเทมปุระ (กับข้าว)",
+          "id": "Tempura udang (lauk pauk)",
+          "ms": "Tempura udang (lauk)",
+          "ko": "새우 튀김 (소채)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%88%E3%81%B3%E3%81%AE%E5%A4%A9%E3%81%B7%E3%82%89%E3%80%80%EF%BC%88%E6%83%A3%E8%8F%9C%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%88%E3%81%B3%E3%81%AE%E5%A4%A9%E3%81%B7%E3%82%89%E3%80%80%EF%BC%88%E6%83%A3%E8%8F%9C%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "ほうれんそう",
+        "amount": "１／４束（７５ｇ）",
+        "name_translated": {
+          "en": "Spinach",
+          "zh_tw": "菠菜",
+          "zh_cn": "菠菜",
+          "vi": "Rau chân vịt",
+          "hi": "पालक",
+          "ru": "Шпинат",
+          "th": "ผักโขม",
+          "id": "Bayam",
+          "ms": "Bayam",
+          "ko": "시금치"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BB%E3%81%86%E3%82%8C%E3%82%93%E3%81%9D%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BB%E3%81%86%E3%82%8C%E3%82%93%E3%81%9D%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "長ねぎ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "green onion",
+          "zh_tw": "蔥",
+          "zh_cn": "葱",
+          "vi": "hành lá",
+          "hi": "हरी प्याज",
+          "ru": "зеленый лук",
+          "th": "หัวหอมสีเขียว",
+          "id": "bawang hijau",
+          "ms": "bawang hijau",
+          "ko": "장파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%95%B7%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%95%B7%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "七味とうがらし",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Shichimi chili pepper",
+          "zh_tw": "七味辣椒",
+          "zh_cn": "七味辣椒",
+          "vi": "Ớt Shichimi",
+          "hi": "शिचिमी मिर्च",
+          "ru": "Шичими перец чили",
+          "th": "พริกชิชิมิ",
+          "id": "Cabai Shichimi",
+          "ms": "Lada cili Shichimi",
+          "ko": "나나미와 고추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E4%B8%83%E5%91%B3%E3%81%A8%E3%81%86%E3%81%8C%E3%82%89%E3%81%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E4%B8%83%E5%91%B3%E3%81%A8%E3%81%86%E3%81%8C%E3%82%89%E3%81%97/?tag="
+      },
+      {
+        "name_ja": "水",
+        "amount": "４５０ｍｌ",
+        "name_translated": {
+          "en": "water",
+          "zh_tw": "水",
+          "zh_cn": "水",
+          "vi": "Nước",
+          "hi": "पानी",
+          "ru": "вода",
+          "th": "น้ำ",
+          "id": "air",
+          "ms": "air",
+          "ko": "물"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4/?tag="
+      },
+      {
+        "name_ja": "ミツカン　追いがつおつゆ２倍",
+        "amount": "１５０ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Oigatsu Otsuyu x2",
+          "zh_tw": "味滋館大月大津 x2",
+          "zh_cn": "味滋馆大月大津 x2",
+          "vi": "Mizkan Oigatsu Otsuyu x2",
+          "hi": "मिज़कान ओइगात्सु ओत्सुयु x2",
+          "ru": "Мизкан Ойгацу Оцую x2",
+          "th": "มิซคัง โออิงัตสึ โอทสึยุ x2",
+          "id": "Mizkan Oigatsu Otsuyu x2",
+          "ms": "Mizkan Oigatsu Otsuyu x2",
+          "ko": "미쓰칸 쫓는 츠츠유 2배"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "ほうれんそうは下ゆでし、適当な長さに切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋に＜そばつゆ＞を合わせ、煮立たせる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "をかける。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "した長ねぎ、七味とうがらしをのせる。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      }
+    ],
+    "steps_ja": [
+      "ほうれんそうは下ゆでし、適当な長さに切る。",
+      "鍋に＜そばつゆ＞を合わせ、煮立たせる。",
+      "そばはたっぷりの湯でゆで、ざるにあげて水けをしっかりきった後、器に盛って２をかける。",
+      "えびの天ぷら、ほうれんそう、小口切りした長ねぎ、七味とうがらしをのせる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Toshikoshi soba",
+      "zh_tw": "年越しそば",
+      "zh_cn": "荞麦面年越",
+      "vi": "Toshikoshi soba",
+      "hi": "तोशिकोशी सोबा",
+      "ru": "Тосикоши соба",
+      "th": "โทชิโคชิโซบะ",
+      "id": "Soba Toshikoshi",
+      "ms": "Toshikoshi soba",
+      "ko": "새해 소바"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Parboil the spinach and cut it into appropriate lengths.",
+        "Combine the soba soup in a pot and bring to a boil.",
+        "Boil the soba in plenty of water, drain thoroughly in a colander, then place in a bowl and add Step 2.",
+        "Top with shrimp tempura, spinach, chopped green onions, and shichimi chili pepper."
+      ],
+      "zh_tw": [
+        "將菠菜煮至半熟，然後切成合適的長度。",
+        "將蕎麥麵湯放入鍋中煮沸。",
+        "將蕎麥麵放入大量水中煮沸，用漏杓徹底瀝乾，然後放入碗中，加入步驟 2。",
+        "上面放上蝦天婦羅、菠菜、切碎的蔥和七味辣椒。"
+      ],
+      "zh_cn": [
+        "将菠菜煮至半熟，然后切成合适的长度。",
+        "将荞麦面汤放入锅中煮沸。",
+        "将荞麦面放入大量水中煮沸，用漏勺彻底沥干，然后放入碗中，加入步骤 2。",
+        "上面放上虾天妇罗、菠菜、切碎的葱和七味辣椒。"
+      ],
+      "vi": [
+        "Luộc rau bina và cắt thành độ dài thích hợp.",
+        "Cho súp soba vào nồi và đun sôi.",
+        "Luộc mì soba với nhiều nước, để ráo nước trong một cái chao, sau đó cho vào tô và thêm Bước 2.",
+        "Phủ tôm tempura, rau bina, hành lá xắt nhỏ và ớt shichimi lên trên."
+      ],
+      "hi": [
+        "पालक को हल्का उबाल लें और उचित लंबाई में काट लें।",
+        "सोबा सूप को एक बर्तन में मिलाएं और उबाल लें।",
+        "सोबा को खूब पानी में उबालें, एक कोलंडर में अच्छी तरह से छान लें, फिर एक कटोरे में रखें और चरण 2 डालें।",
+        "ऊपर से झींगा टेम्पुरा, पालक, कटा हुआ हरा प्याज और शिचिमी मिर्च डालें।"
+      ],
+      "ru": [
+        "Отварите шпинат и нарежьте его на куски нужной длины.",
+        "Смешайте суп соба в кастрюле и доведите до кипения.",
+        "Отварите собу в большом количестве воды, тщательно откиньте на дуршлаг, затем переложите в миску и добавьте Шаг 2.",
+        "Сверху выложите креветки в темпуре, шпинат, нарезанный зеленый лук и перец чили шичими."
+      ],
+      "th": [
+        "ลวกผักโขมแล้วหั่นให้มีความยาวเหมาะสม",
+        "รวมซุปโซบะลงในหม้อแล้วนำไปต้ม",
+        "ต้มโซบะในน้ำปริมาณมาก สะเด็ดน้ำในกระชอน จากนั้นใส่ในชามและเพิ่มขั้นตอนที่ 2",
+        "โรยหน้าด้วยเทมปุระกุ้ง ผักโขม ต้นหอมสับ และพริกชิชิมิ"
+      ],
+      "id": [
+        "Rebus bayam setengah matang dan potong sesuai panjang.",
+        "Campurkan sup soba ke dalam panci dan didihkan.",
+        "Rebus soba dalam banyak air, tiriskan hingga bersih dalam saringan, lalu masukkan ke dalam mangkuk dan tambahkan Langkah 2.",
+        "Taburi atasnya dengan tempura udang, bayam, daun bawang cincang, dan cabai shichimi."
+      ],
+      "ms": [
+        "Rebus bayam dan potong mengikut panjang yang sesuai.",
+        "Satukan sup soba dalam periuk dan biarkan mendidih.",
+        "Rebus soba dalam banyak air, toskan dengan teliti dalam colander, kemudian masukkan ke dalam mangkuk dan masukkan Langkah 2.",
+        "Teratas dengan tempura udang, bayam, bawang hijau cincang dan lada cili shichimi."
+      ],
+      "ko": [
+        "시금치는 아래 삶아서 적당한 길이로 자른다.",
+        "냄비에 <메밀국수>를 넣고 끓인다.",
+        "곁은 듬뿍 끓인 물로 삶고, 거칠게 올려 물기를 확실히 온 후 그릇에 담아 2를 뿌린다.",
+        "새우의 튀김, 시금치, 작게 자른 긴 파, 일곱 맛과 부추를 얹는다."
+      ]
+    }
+  },
+  {
+    "id": "775cda6b",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=702484",
+    "source_site": "Mizkan",
+    "title_ja": "とり雑煮",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "もち",
+        "amount": "４個（角）",
+        "name_translated": {
+          "en": "rice cake",
+          "zh_tw": "年糕",
+          "zh_cn": "年糕",
+          "vi": "bánh gạo",
+          "hi": "चावल का केक",
+          "ru": "рисовый пирог",
+          "th": "เค้กข้าว",
+          "id": "kue beras",
+          "ms": "kek nasi",
+          "ko": "떡"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%82%E3%81%A1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%82%E3%81%A1/?tag="
+      },
+      {
+        "name_ja": "鶏もも肉",
+        "amount": "６０ｇ",
+        "name_translated": {
+          "en": "chicken thigh",
+          "zh_tw": "雞大腿",
+          "zh_cn": "鸡大腿",
+          "vi": "đùi gà",
+          "hi": "चिकन थाई",
+          "ru": "куриное бедро",
+          "th": "ต้นขาไก่",
+          "id": "paha ayam",
+          "ms": "paha ayam",
+          "ko": "닭 허벅지 고기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "２０ｇ",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "大根",
+        "amount": "２０ｇ",
+        "name_translated": {
+          "en": "Japanese white radish",
+          "zh_tw": "日本白蘿蔔",
+          "zh_cn": "日本白萝卜",
+          "vi": "Củ cải trắng Nhật Bản",
+          "hi": "जापानी सफेद मूली",
+          "ru": "Японская белая редька",
+          "th": "หัวไชเท้าขาวญี่ปุ่น",
+          "id": "lobak putih jepang",
+          "ms": "lobak putih jepun",
+          "ko": "무"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A4%A7%E6%A0%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A4%A7%E6%A0%B9/?tag="
+      },
+      {
+        "name_ja": "かまぼこ",
+        "amount": "２切れ",
+        "name_translated": {
+          "en": "Kamaboko",
+          "zh_tw": "魚糕",
+          "zh_cn": "鱼糕",
+          "vi": "Kamaboko",
+          "hi": "कामाबोको",
+          "ru": "Камабоко",
+          "th": "คามาโบโกะ",
+          "id": "Kamaboko",
+          "ms": "Kamaboko",
+          "ko": "가마 보코"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8B%E3%81%BE%E3%81%BC%E3%81%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8B%E3%81%BE%E3%81%BC%E3%81%93/?tag="
+      },
+      {
+        "name_ja": "みつば",
+        "amount": "２本",
+        "name_translated": {
+          "en": "Mitsuba",
+          "zh_tw": "三葉",
+          "zh_cn": "三叶",
+          "vi": "Mitsuba",
+          "hi": "मित्सुबा",
+          "ru": "Мицуба",
+          "th": "มิตสึบะ",
+          "id": "Mitsuba",
+          "ms": "Mitsuba",
+          "ko": "미츠바"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BF%E3%81%A4%E3%81%B0&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BF%E3%81%A4%E3%81%B0/?tag="
+      },
+      {
+        "name_ja": "柚子（果皮）",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Yuzu (peel)",
+          "zh_tw": "柚子（去皮）",
+          "zh_cn": "柚子（去皮）",
+          "vi": "Yuzu (bóc vỏ)",
+          "hi": "युज़ु (छील)",
+          "ru": "Юзу (кожура)",
+          "th": "ยูซุ (ปอกเปลือก)",
+          "id": "Yuzu (kupas)",
+          "ms": "Yuzu (kupas)",
+          "ko": "유자(과피)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9F%9A%E5%AD%90%EF%BC%88%E6%9E%9C%E7%9A%AE%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9F%9A%E5%AD%90%EF%BC%88%E6%9E%9C%E7%9A%AE%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "ミツカン　追いがつおつゆ２倍",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Oigatsu Otsuyu x2",
+          "zh_tw": "味滋館大月大津 x2",
+          "zh_cn": "味滋馆大月大津 x2",
+          "vi": "Mizkan Oigatsu Otsuyu x2",
+          "hi": "मिज़कान ओइगात्सु ओत्सुयु x2",
+          "ru": "Мизкан Ойгацу Оцую x2",
+          "th": "มิซคัง โออิงัตสึ โอทสึยุ x2",
+          "id": "Mizkan Oigatsu Otsuyu x2",
+          "ms": "Mizkan Oigatsu Otsuyu x2",
+          "ko": "미쓰칸 쫓는 츠츠유 2배"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D/?tag="
+      },
+      {
+        "name_ja": "水",
+        "amount": "３００ｍｌ",
+        "name_translated": {
+          "en": "water",
+          "zh_tw": "水",
+          "zh_cn": "水",
+          "vi": "Nước",
+          "hi": "पानी",
+          "ru": "вода",
+          "th": "น้ำ",
+          "id": "air",
+          "ms": "air",
+          "ko": "물"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4/?tag="
+      },
+      {
+        "name_ja": "［１］　もちは焼く。鶏もも肉は一口大に切り、にんじんと大根は",
+        "amount": "にする。みつばは３ｃｍ長さに切る。",
+        "name_translated": {
+          "en": "[1] Bake the rice cakes. Cut the chicken thighs into bite-sized pieces, and cut the carrots and radish into bite-sized pieces.",
+          "zh_tw": "[1] 烤年糕。將雞腿切成一口大小的塊，將胡蘿蔔和蘿蔔切成一口大小的塊狀。",
+          "zh_cn": "[1] 烤年糕。将鸡大腿切成一口大小的块，将胡萝卜和萝卜切成一口大小的块。",
+          "vi": "[1] Nướng bánh gạo. Cắt đùi gà thành miếng vừa ăn, cà rốt và củ cải cũng cắt thành miếng vừa ăn.",
+          "hi": "[1] चावल के केक बेक करें। चिकन जांघों को छोटे टुकड़ों में काट लें, और गाजर और मूली को भी छोटे टुकड़ों में काट लें।",
+          "ru": "[1] Испеките рисовые лепешки. Куриные бедра нарежьте небольшими кусочками, а морковь и редис нарежьте небольшими кусочками.",
+          "th": "[1] อบเค้กข้าว ตัดต้นขาไก่เป็นชิ้นขนาดพอดีคำ และหั่นแครอทและหัวไชเท้าเป็นชิ้นขนาดพอดีคำ",
+          "id": "[1] Panggang kue beras. Potong paha ayam menjadi potongan-potongan kecil, dan potong wortel dan lobak menjadi potongan-potongan kecil.",
+          "ms": "[1] Bakar kek beras. Potong paha ayam mengikut saiz gigitan, dan potong lobak merah dan lobak mengikut saiz gigitan.",
+          "ko": "[1] 떡은 굽는다. 닭 허벅지 고기는 한입 크기로 자르고 당근과 무는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%BB%EF%BC%91%EF%BC%BD%E3%80%80%E3%82%82%E3%81%A1%E3%81%AF%E7%84%BC%E3%81%8F%E3%80%82%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89%E3%81%AF%E4%B8%80%E5%8F%A3%E5%A4%A7%E3%81%AB%E5%88%87%E3%82%8A%E3%80%81%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%81%A8%E5%A4%A7%E6%A0%B9%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%BB%EF%BC%91%EF%BC%BD%E3%80%80%E3%82%82%E3%81%A1%E3%81%AF%E7%84%BC%E3%81%8F%E3%80%82%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89%E3%81%AF%E4%B8%80%E5%8F%A3%E5%A4%A7%E3%81%AB%E5%88%87%E3%82%8A%E3%80%81%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%81%A8%E5%A4%A7%E6%A0%B9%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "［２］　鍋に「追いがつおつゆ２倍」と水を加えて火にかける。沸騰したら、鶏肉、にんじん、大根、かまぼこを入れ火を通す。",
+        "amount": "適量",
+        "name_translated": {
+          "en": "[2] Add ``Oigatsu Otsuyu x 2'' and water to a pot and heat. When it boils, add the chicken, carrots, radish, and kamaboko and cook.",
+          "zh_tw": "[2] 將「Oigatsu Otsuyu x 2」和水加入鍋中加熱。煮沸後，加入雞肉、胡蘿蔔、蘿蔔和魚糕，煮。",
+          "zh_cn": "[2] 将“Oigatsu Otsuyu x 2”和水加入锅中加热。煮沸后，加入鸡肉、胡萝卜、萝卜和鱼糕，煮。",
+          "vi": "[2] Cho ``Oigatsu Otsuyu x 2'' và nước vào nồi rồi đun nóng. Khi nước sôi, cho thịt gà, cà rốt, củ cải và kamaboko vào nấu.",
+          "hi": "[2] एक बर्तन में ``ओइगात्सु ओत्सुयु x 2'' और पानी डालें और गरम करें। जब यह उबल जाए तो इसमें चिकन, गाजर, मूली और कामाबोको डालकर पकाएं।",
+          "ru": "[2] Добавьте «Oigatsu Otsuyu x 2» и воду в кастрюлю и нагрейте. Когда закипит, добавьте курицу, морковь, редис и камабоко и готовьте.",
+          "th": "[2] ใส่ ``Oigatsu Otsuyu x 2'' และน้ำลงในหม้อ ตั้งไฟให้ร้อน เมื่อเดือด ใส่ไก่ แครอท หัวไชเท้า และคะมะโบโกะลงไป แล้วปรุง",
+          "id": "[2] Tambahkan ``Oigatsu Otsuyu x 2'' dan air ke dalam panci dan panaskan. Jika sudah mendidih, masukkan ayam, wortel, lobak, dan kamaboko, lalu masak.",
+          "ms": "[2] Masukkan ``Oigatsu Otsuyu x 2'' dan air ke dalam periuk dan panaskan. Apabila mendidih, masukkan ayam, lobak merah, lobak, dan kamaboko dan masak.",
+          "ko": "[2] 냄비에 \"쫓는 츠유 2배\"라고 물을 더해 불에 걸린다. 끓으면 닭고기, 당근, 무, 어묵을 넣고 불을 통과시킨다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%BB%EF%BC%92%EF%BC%BD%E3%80%80%E9%8D%8B%E3%81%AB%E3%80%8C%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D%E3%80%8D%E3%81%A8%E6%B0%B4%E3%82%92%E5%8A%A0%E3%81%88%E3%81%A6%E7%81%AB%E3%81%AB%E3%81%8B%E3%81%91%E3%82%8B%E3%80%82%E6%B2%B8%E9%A8%B0%E3%81%97%E3%81%9F%E3%82%89%E3%80%81%E9%B6%8F%E8%82%89%E3%80%81%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%80%81%E5%A4%A7%E6%A0%B9%E3%80%81%E3%81%8B%E3%81%BE%E3%81%BC%E3%81%93%E3%82%92%E5%85%A5%E3%82%8C%E7%81%AB%E3%82%92%E9%80%9A%E3%81%99%E3%80%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%BB%EF%BC%92%EF%BC%BD%E3%80%80%E9%8D%8B%E3%81%AB%E3%80%8C%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D%E3%80%8D%E3%81%A8%E6%B0%B4%E3%82%92%E5%8A%A0%E3%81%88%E3%81%A6%E7%81%AB%E3%81%AB%E3%81%8B%E3%81%91%E3%82%8B%E3%80%82%E6%B2%B8%E9%A8%B0%E3%81%97%E3%81%9F%E3%82%89%E3%80%81%E9%B6%8F%E8%82%89%E3%80%81%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%80%81%E5%A4%A7%E6%A0%B9%E3%80%81%E3%81%8B%E3%81%BE%E3%81%BC%E3%81%93%E3%82%92%E5%85%A5%E3%82%8C%E7%81%AB%E3%82%92%E9%80%9A%E3%81%99%E3%80%82/?tag="
+      },
+      {
+        "name_ja": "［３］　器にもちを入れ、［２］の具材を入れ、汁を注ぎ、仕上げにみつばと柚子（果皮）を添える。",
+        "amount": "適量",
+        "name_translated": {
+          "en": "[3] Place mochi in a bowl, add the ingredients from [2], pour in the juice, and finish with mitsuba and yuzu (peel).",
+          "zh_tw": "[3] 將麻糬放入碗中，加入[2]的材料，倒入果汁，最後撒上三葉草和柚子（果皮）。",
+          "zh_cn": "[3] 将麻糬放入碗中，加入[2]的材料，倒入果汁，最后撒上三叶草和柚子（果皮）。",
+          "vi": "[3] Cho mochi vào tô, thêm nguyên liệu từ [2], đổ nước ép vào và kết thúc với mitsuba và yuzu (vỏ).",
+          "hi": "[3] मोची को एक कटोरे में रखें, [2] की सामग्री डालें, रस डालें, और मित्सुबा और युज़ु (छीलें) के साथ समाप्त करें।",
+          "ru": "[3] Поместите моти в миску, добавьте ингредиенты из [2], влейте сок и добавьте мицубу и юдзу (кожуру).",
+          "th": "[3] ใส่โมจิลงในชาม ใส่ส่วนผสมจาก [2] เทน้ำผลไม้ลงไป แล้วปิดท้ายด้วยมิตสึบะและยูสุ (เปลือก)",
+          "id": "[3] Masukkan mochi ke dalam mangkuk, tambahkan bahan dari [2], tuang jus, dan akhiri dengan mitsuba dan yuzu (kupas).",
+          "ms": "[3] Letakkan mochi dalam mangkuk, masukkan bahan daripada [2], tuangkan jus, dan selesaikan dengan mitsuba dan yuzu (kupas).",
+          "ko": "[3] 그릇에 떡을 넣고, [2]의 재료를 넣고, 국물을 부어 마무리에 미쓰바와 유자(과피)를 더한다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%BB%EF%BC%93%EF%BC%BD%E3%80%80%E5%99%A8%E3%81%AB%E3%82%82%E3%81%A1%E3%82%92%E5%85%A5%E3%82%8C%E3%80%81%EF%BC%BB%EF%BC%92%EF%BC%BD%E3%81%AE%E5%85%B7%E6%9D%90%E3%82%92%E5%85%A5%E3%82%8C%E3%80%81%E6%B1%81%E3%82%92%E6%B3%A8%E3%81%8E%E3%80%81%E4%BB%95%E4%B8%8A%E3%81%92%E3%81%AB%E3%81%BF%E3%81%A4%E3%81%B0%E3%81%A8%E6%9F%9A%E5%AD%90%EF%BC%88%E6%9E%9C%E7%9A%AE%EF%BC%89%E3%82%92%E6%B7%BB%E3%81%88%E3%82%8B%E3%80%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%BB%EF%BC%93%EF%BC%BD%E3%80%80%E5%99%A8%E3%81%AB%E3%82%82%E3%81%A1%E3%82%92%E5%85%A5%E3%82%8C%E3%80%81%EF%BC%BB%EF%BC%92%EF%BC%BD%E3%81%AE%E5%85%B7%E6%9D%90%E3%82%92%E5%85%A5%E3%82%8C%E3%80%81%E6%B1%81%E3%82%92%E6%B3%A8%E3%81%8E%E3%80%81%E4%BB%95%E4%B8%8A%E3%81%92%E3%81%AB%E3%81%BF%E3%81%A4%E3%81%B0%E3%81%A8%E6%9F%9A%E5%AD%90%EF%BC%88%E6%9E%9C%E7%9A%AE%EF%BC%89%E3%82%92%E6%B7%BB%E3%81%88%E3%82%8B%E3%80%82/?tag="
+      }
+    ],
+    "steps_ja": [
+      "［１］　もちは焼く。鶏もも肉は一口大に切り、にんじんと大根は短冊切りにする。みつばは３ｃｍ長さに切る。",
+      "［２］　鍋に「追いがつおつゆ２倍」と水を加えて火にかける。沸騰したら、鶏肉、にんじん、大根、かまぼこを入れ火を通す。",
+      "［３］　器にもちを入れ、［２］の具材を入れ、汁を注ぎ、仕上げにみつばと柚子（果皮）を添える。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Chicken zoni",
+      "zh_tw": "雞佐尼",
+      "zh_cn": "鸡佐尼",
+      "vi": "gà zoni",
+      "hi": "चिकन ज़ोनी",
+      "ru": "Куриные зони",
+      "th": "โซนี่ไก่",
+      "id": "Zoni ayam",
+      "ms": "zoni ayam",
+      "ko": "잡이 조림"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "[1] Bake the rice cakes. Cut the chicken thighs into bite-sized pieces, and cut the carrots and radish into strips. Cut the mitsuba into 3cm lengths.",
+        "[2] Add ``Oigatsu Otsuyu x 2'' and water to a pot and heat. When it boils, add the chicken, carrots, radish, and kamaboko and cook.",
+        "[3] Place mochi in a bowl, add the ingredients from [2], pour in the juice, and finish with mitsuba and yuzu (peel)."
+      ],
+      "zh_tw": [
+        "[1] 烤年糕。將雞腿切成一口大小的塊，然後將胡蘿蔔和蘿蔔切成條狀。將三葉草切成3公分長。",
+        "[2] 將「Oigatsu Otsuyu x 2」和水加入鍋中加熱。煮沸後，加入雞肉、胡蘿蔔、蘿蔔和魚糕，煮。",
+        "[3] 將麻糬放入碗中，加入[2]的材料，倒入果汁，最後撒上三葉草和柚子（果皮）。"
+      ],
+      "zh_cn": [
+        "[1] 烤年糕。将鸡大腿切成一口大小的块，然后将胡萝卜和萝卜切成条。将三叶草切成3厘米长。",
+        "[2] 将“Oigatsu Otsuyu x 2”和水加入锅中加热。煮沸后，加入鸡肉、胡萝卜、萝卜和鱼糕，煮。",
+        "[3] 将麻糬放入碗中，加入[2]的材料，倒入果汁，最后撒上三叶草和柚子（果皮）。"
+      ],
+      "vi": [
+        "[1] Nướng bánh gạo. Cắt đùi gà thành miếng vừa ăn, cà rốt và củ cải cắt thành dải. Cắt mitsuba thành đoạn dài 3cm.",
+        "[2] Cho ``Oigatsu Otsuyu x 2'' và nước vào nồi rồi đun nóng. Khi nước sôi, cho thịt gà, cà rốt, củ cải và kamaboko vào nấu.",
+        "[3] Cho mochi vào tô, thêm nguyên liệu từ [2], đổ nước ép vào và kết thúc với mitsuba và yuzu (vỏ)."
+      ],
+      "hi": [
+        "[1] चावल के केक बेक करें। चिकन जांघों को छोटे टुकड़ों में काट लें, और गाजर और मूली को स्ट्रिप्स में काट लें। मित्सुबा को 3 सेमी लंबाई में काटें।",
+        "[2] एक बर्तन में ``ओइगात्सु ओत्सुयु x 2'' और पानी डालें और गरम करें। जब यह उबल जाए तो इसमें चिकन, गाजर, मूली और कामाबोको डालकर पकाएं।",
+        "[3] मोची को एक कटोरे में रखें, [2] की सामग्री डालें, रस डालें, और मित्सुबा और युज़ु (छीलें) के साथ समाप्त करें।"
+      ],
+      "ru": [
+        "[1] Испеките рисовые лепешки. Куриные бедра нарежьте небольшими кусочками, а морковь и редис нарежьте соломкой. Разрежьте Мицубу на кусочки длиной 3 см.",
+        "[2] Добавьте «Oigatsu Otsuyu x 2» и воду в кастрюлю и нагрейте. Когда закипит, добавьте курицу, морковь, редис и камабоко и готовьте.",
+        "[3] Поместите моти в миску, добавьте ингредиенты из [2], влейте сок и добавьте мицубу и юдзу (кожуру)."
+      ],
+      "th": [
+        "[1] อบเค้กข้าว ตัดต้นขาไก่เป็นชิ้นขนาดพอดีคำ และตัดแครอทและหัวไชเท้าเป็นเส้น ตัดมิตสึบะให้ยาว 3 ซม.",
+        "[2] ใส่ ``Oigatsu Otsuyu x 2'' และน้ำลงในหม้อ ตั้งไฟให้ร้อน เมื่อเดือด ใส่ไก่ แครอท หัวไชเท้า และคะมะโบโกะลงไป แล้วปรุง",
+        "[3] ใส่โมจิลงในชาม ใส่ส่วนผสมจาก [2] เทน้ำผลไม้ลงไป แล้วปิดท้ายด้วยมิตสึบะและยูสุ (เปลือก)"
+      ],
+      "id": [
+        "[1] Panggang kue beras. Potong paha ayam menjadi potongan-potongan kecil, lalu potong wortel dan lobak menjadi potongan-potongan. Potong mitsuba menjadi panjang 3cm.",
+        "[2] Tambahkan ``Oigatsu Otsuyu x 2'' dan air ke dalam panci dan panaskan. Jika sudah mendidih, masukkan ayam, wortel, lobak, dan kamaboko, lalu masak.",
+        "[3] Masukkan mochi ke dalam mangkuk, tambahkan bahan dari [2], tuang jus, dan akhiri dengan mitsuba dan yuzu (kupas)."
+      ],
+      "ms": [
+        "[1] Bakar kek beras. Potong paha ayam menjadi kepingan bersaiz gigitan, dan potong lobak merah dan lobak menjadi jalur. Potong mitsuba menjadi 3cm panjang.",
+        "[2] Masukkan ``Oigatsu Otsuyu x 2'' dan air ke dalam periuk dan panaskan. Apabila mendidih, masukkan ayam, lobak merah, lobak, dan kamaboko dan masak.",
+        "[3] Letakkan mochi dalam mangkuk, masukkan bahan daripada [2], tuangkan jus, dan selesaikan dengan mitsuba dan yuzu (kupas)."
+      ],
+      "ko": [
+        "[1] 떡은 굽는다. 닭 허벅지 고기는 한입 크기로 썰고 당근과 무는 스트립으로 한다. 미츠바는 3cm 길이로 자른다.",
+        "[2] 냄비에 \"쫓는 츠유 2배\"라고 물을 더해 불에 걸린다. 끓으면 닭고기, 당근, 무, 어묵을 넣고 불을 통과시킨다.",
+        "[3] 그릇에 떡을 넣고, [2]의 재료를 넣고, 국물을 부어 마무리에 미쓰바와 유자(과피)를 더한다."
+      ]
+    }
+  },
+  {
+    "id": "8937d0f8",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=24352",
+    "source_site": "Mizkan",
+    "title_ja": "餃子の皮で作るラザニア",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "ぎょうざの皮",
+        "amount": "８枚",
+        "name_translated": {
+          "en": "Gyoza skin",
+          "zh_tw": "餃子皮",
+          "zh_cn": "饺子皮",
+          "vi": "Da gyoza",
+          "hi": "ग्योज़ा त्वचा",
+          "ru": "Скин Гёзы",
+          "th": "หนังเกี๊ยวซ่า",
+          "id": "Kulit gyoza",
+          "ms": "Kulit Gyoza",
+          "ko": "간장 껍질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8E%E3%82%87%E3%81%86%E3%81%96%E3%81%AE%E7%9A%AE&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8E%E3%82%87%E3%81%86%E3%81%96%E3%81%AE%E7%9A%AE/?tag="
+      },
+      {
+        "name_ja": "合びき肉",
+        "amount": "２００ｇ",
+        "name_translated": {
+          "en": "minced meat",
+          "zh_tw": "碎肉",
+          "zh_cn": "碎肉",
+          "vi": "thịt băm",
+          "hi": "कीमा",
+          "ru": "фарш",
+          "th": "เนื้อสับ",
+          "id": "daging cincang",
+          "ms": "daging cincang",
+          "ko": "어울리는 고기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%90%88%E3%81%B3%E3%81%8D%E8%82%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%90%88%E3%81%B3%E3%81%8D%E8%82%89/?tag="
+      },
+      {
+        "name_ja": "トマト",
+        "amount": "１個",
+        "name_translated": {
+          "en": "tomato",
+          "zh_tw": "番茄",
+          "zh_cn": "番茄",
+          "vi": "cà chua",
+          "hi": "टमाटर",
+          "ru": "помидор",
+          "th": "มะเขือเทศ",
+          "id": "tomat",
+          "ms": "tomato",
+          "ko": "토마토"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%9E%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%88%E3%83%9E%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "ピザ用チーズ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "cheese for pizza",
+          "zh_tw": "披薩用起司",
+          "zh_cn": "披萨用奶酪",
+          "vi": "phô mai cho pizza",
+          "hi": "पिज्जा के लिए पनीर",
+          "ru": "сыр для пиццы",
+          "th": "ชีสสำหรับพิซซ่า",
+          "id": "keju untuk pizza",
+          "ms": "keju untuk pizza",
+          "ko": "피자 치즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%94%E3%82%B6%E7%94%A8%E3%83%81%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%94%E3%82%B6%E7%94%A8%E3%83%81%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "サラダ油",
+        "amount": "小さじ１",
+        "name_translated": {
+          "en": "salad oil",
+          "zh_tw": "沙拉油",
+          "zh_cn": "色拉油",
+          "vi": "dầu trộn salad",
+          "hi": "वनस्पति - तेल",
+          "ru": "салатное масло",
+          "th": "น้ำมันสลัด",
+          "id": "minyak salad",
+          "ms": "minyak salad",
+          "ko": "샐러드 오일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%A9%E3%83%80%E6%B2%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A9%E3%83%80%E6%B2%B9/?tag="
+      },
+      {
+        "name_ja": "おろしにんにく",
+        "amount": "３ｃｍ",
+        "name_translated": {
+          "en": "grated garlic",
+          "zh_tw": "磨碎的大蒜",
+          "zh_cn": "磨碎的大蒜",
+          "vi": "tỏi nghiền",
+          "hi": "कसा हुआ लहसुन",
+          "ru": "тертый чеснок",
+          "th": "กระเทียมขูด",
+          "id": "bawang putih parut",
+          "ms": "bawang putih parut",
+          "ko": "마늘 마늘"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8A%E3%82%8D%E3%81%97%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8A%E3%82%8D%E3%81%97%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F/?tag="
+      },
+      {
+        "name_ja": "片栗粉",
+        "amount": "小さじ１",
+        "name_translated": {
+          "en": "potato starch",
+          "zh_tw": "馬鈴薯澱粉",
+          "zh_cn": "马铃薯淀粉",
+          "vi": "tinh bột khoai tây",
+          "hi": "आलू स्टार्च",
+          "ru": "картофельный крахмал",
+          "th": "แป้งมันฝรั่ง",
+          "id": "tepung kentang",
+          "ms": "kanji kentang",
+          "ko": "가문 가루"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%89%87%E6%A0%97%E7%B2%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%89%87%E6%A0%97%E7%B2%89/?tag="
+      },
+      {
+        "name_ja": "ミツカン　追いがつおつゆ２倍",
+        "amount": "大さじ３",
+        "name_translated": {
+          "en": "Mizkan Oigatsu Otsuyu x2",
+          "zh_tw": "味滋館大月大津 x2",
+          "zh_cn": "味滋馆大月大津 x2",
+          "vi": "Mizkan Oigatsu Otsuyu x2",
+          "hi": "मिज़कान ओइगात्सु ओत्सुयु x2",
+          "ru": "Мизкан Ойгацу Оцую x2",
+          "th": "มิซคัง โออิงัตสึ โอทสึยุ x2",
+          "id": "Mizkan Oigatsu Otsuyu x2",
+          "ms": "Mizkan Oigatsu Otsuyu x2",
+          "ko": "미쓰칸 쫓는 츠츠유 2배"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D/?tag="
+      },
+      {
+        "name_ja": "トマトケチャップ",
+        "amount": "大さじ２",
+        "name_translated": {
+          "en": "tomato ketchup",
+          "zh_tw": "番茄醬",
+          "zh_cn": "番茄酱",
+          "vi": "sốt cà chua",
+          "hi": "टमाटर केचप",
+          "ru": "томатный кетчуп",
+          "th": "ซอสมะเขือเทศ",
+          "id": "saus tomat",
+          "ms": "sos tomato",
+          "ko": "토마토 케첩"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%9E%E3%83%88%E3%82%B1%E3%83%81%E3%83%A3%E3%83%83%E3%83%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%88%E3%83%9E%E3%83%88%E3%82%B1%E3%83%81%E3%83%A3%E3%83%83%E3%83%97/?tag="
+      },
+      {
+        "name_ja": "ドライパセリ",
+        "amount": "お好みで",
+        "name_translated": {
+          "en": "dried parsley",
+          "zh_tw": "乾歐芹",
+          "zh_cn": "干欧芹",
+          "vi": "mùi tây khô",
+          "hi": "सूखे अजमोद",
+          "ru": "сушеная петрушка",
+          "th": "ผักชีฝรั่งแห้ง",
+          "id": "peterseli kering",
+          "ms": "pasli kering",
+          "ko": "드라이 파슬리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%89%E3%83%A9%E3%82%A4%E3%83%91%E3%82%BB%E3%83%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%89%E3%83%A9%E3%82%A4%E3%83%91%E3%82%BB%E3%83%AA/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "のトマトを加え、クタっとするまで炒める。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "火を止め、片栗粉を入れて混ぜる。「追いがつおつゆ２倍」とケチャップを加えとろみがつくまで中火で３～４分煮る。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "のミートソースを１／３量を広げる。ぎょうざの皮を４枚水にくぐらせ、上にのせる。残りのミートソースとぎょうざの皮も同様に層になるように重ねる。（ミートソース３層、ぎょうざの皮２層）",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "５",
+        "amount": "全体にピザ用チーズを広げる。オーブントースター（約１０００Ｗ）で１０分ほど焼く。お好みでパセリをふる。",
+        "name_translated": {
+          "en": "5",
+          "zh_tw": "5",
+          "zh_cn": "5",
+          "vi": "5",
+          "hi": "5",
+          "ru": "5",
+          "th": "5",
+          "id": "5",
+          "ms": "5",
+          "ko": "5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%95/?tag="
+      }
+    ],
+    "steps_ja": [
+      "トマトは１ｃｍ角に切る。",
+      "フライパンにサラダ油とおろしにんにくを中火で熱し、合びき肉を色が変わるまで炒める。１のトマトを加え、クタっとするまで炒める。",
+      "火を止め、片栗粉を入れて混ぜる。「追いがつおつゆ２倍」とケチャップを加えとろみがつくまで中火で３～４分煮る。",
+      "耐熱容器に２のミートソースを１／３量を広げる。ぎょうざの皮を４枚水にくぐらせ、上にのせる。残りのミートソースとぎょうざの皮も同様に層になるように重ねる。（ミートソース３層、ぎょうざの皮２層）",
+      "全体にピザ用チーズを広げる。オーブントースター（約１０００Ｗ）で１０分ほど焼く。お好みでパセリをふる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Lasagna made with dumpling skins",
+      "zh_tw": "餃子の皮で作るラザニア",
+      "zh_cn": "用饺子皮做的千层面",
+      "vi": "Lasagna làm từ vỏ bánh bao",
+      "hi": "पकौड़ी की खाल से बना लसग्ना",
+      "ru": "Лазанья из шкурок пельменей",
+      "th": "ลาซานญ่าทำจากหนังเกี๊ยว",
+      "id": "Lasagna dibuat dengan kulit pangsit",
+      "ms": "Lasagna dibuat dengan kulit ladu",
+      "ko": "만두 껍질로 만드는 라자냐"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the tomatoes into 1cm cubes.",
+        "Heat salad oil and grated garlic in a frying pan over medium heat, and fry the minced meat until it changes color. Add the tomatoes from step 1 and stir-fry until soft.",
+        "Turn off the heat, add potato starch and mix. Add ``Oigatsuotsuyu double'' and ketchup and simmer over medium heat for 3 to 4 minutes until thickened.",
+        "Spread 1/3 of the meat sauce from step 2 in a heat-resistant container. Soak 4 gyoza skins in water and place on top. Layer the remaining meat sauce and gyoza skin in the same way. (3 layers of meat sauce, 2 layers of gyoza skin)",
+        "Spread pizza cheese all over. Bake in a toaster oven (about 1000W) for about 10 minutes. Sprinkle with parsley if desired."
+      ],
+      "zh_tw": [
+        "將西紅柿切成1公分的方塊。",
+        "將沙拉油和蒜末放入煎鍋中，以中火加熱，將肉末煎至變色。加入步驟 1 的西紅柿，炒至軟。",
+        "關火，加入馬鈴薯澱粉，攪拌均勻。加入「Oigatsuotsuyu double」和番茄醬，以中火煮 3 至 4 分鐘直至變稠。",
+        "將步驟 2 的 1/3 肉醬倒入耐熱容器中。將 4 個餃子皮浸入水中，然後放在上面。以同樣的方式鋪上剩餘的肉醬和餃子皮。 （3層肉醬，2層餃子皮）",
+        "將披薩起司塗滿。放入烤箱（約1000W）烤約10分鐘。如果需要的話，撒上歐芹。"
+      ],
+      "zh_cn": [
+        "将西红柿切成1厘米的方块。",
+        "将色拉油和蒜末放入煎锅中，中火加热，将肉末煎至变色。加入步骤 1 中的西红柿，炒至软。",
+        "关火，加入土豆淀粉，搅拌均匀。加入“Oigatsuotsuyu double”和番茄酱，中火煮 3 至 4 分钟直至变稠。",
+        "将步骤 2 中的 1/3 肉酱倒入耐热容器中。将 4 个饺子皮浸入水中，然后放在上面。以同样的方式铺上剩余的肉酱和饺子皮。 （3层肉酱，2层饺子皮）",
+        "将披萨奶酪涂满。放入烤箱（约1000W）烤约10分钟。如果需要的话，撒上欧芹。"
+      ],
+      "vi": [
+        "Cắt cà chua thành khối 1cm.",
+        "Đun nóng dầu salad và tỏi nghiền trong chảo trên lửa vừa, rồi xào thịt băm cho đến khi đổi màu. Thêm cà chua ở bước 1 vào và xào cho đến khi mềm.",
+        "Tắt lửa, thêm tinh bột khoai tây và trộn đều. Thêm ``Oigatsuotsuyu double'' và sốt cà chua rồi đun trên lửa vừa trong 3 đến 4 phút cho đến khi đặc lại.",
+        "Rưới 1/3 nước sốt thịt ở bước 2 vào hộp chịu nhiệt. Ngâm 4 miếng gyoza trong nước rồi đặt lên trên. Xếp lớp nước sốt thịt còn lại và vỏ gyoza theo cách tương tự. (3 lớp sốt thịt, 2 lớp da gyoza)",
+        "Trải phô mai pizza lên khắp nơi. Nướng trong lò nướng bánh (công suất khoảng 1000W) trong khoảng 10 phút. Rắc rau mùi tây nếu muốn."
+      ],
+      "hi": [
+        "टमाटरों को 1 सेमी क्यूब्स में काट लें।",
+        "मध्यम आंच पर एक फ्राइंग पैन में सलाद तेल और कसा हुआ लहसुन गर्म करें और कीमा को रंग बदलने तक भूनें। चरण 1 से टमाटर डालें और नरम होने तक भूनें।",
+        "आँच बंद कर दें, आलू स्टार्च डालें और मिलाएँ। ``Oigatsuotsuyu डबल'' और केचप डालें और मध्यम आंच पर 3 से 4 मिनट तक गाढ़ा होने तक उबालें।",
+        "चरण 2 से मीट सॉस का 1/3 भाग गर्मी प्रतिरोधी कंटेनर में फैलाएं। 4 ग्योज़ा के छिलके पानी में भिगोकर ऊपर रख दें। बचे हुए मीट सॉस और ग्योज़ा स्किन की भी इसी तरह परत लगाएं। (मांस सॉस की 3 परतें, ग्योज़ा त्वचा की 2 परतें)",
+        "चारों ओर पिज़्ज़ा चीज़ फैलाएं. लगभग 10 मिनट के लिए टोस्टर ओवन (लगभग 1000W) में बेक करें। चाहें तो अजमोद छिड़कें।"
+      ],
+      "ru": [
+        "Помидоры нарезаем кубиками размером 1 см.",
+        "Нагрейте в сковороде на среднем огне салатное масло и тертый чеснок и обжарьте фарш до изменения цвета. Добавьте помидоры из шага 1 и обжарьте, помешивая, до мягкости.",
+        "Выключите огонь, добавьте картофельный крахмал и перемешайте. Добавьте «Оигацуоцую дабл» и кетчуп и варите на среднем огне 3–4 минуты, пока не загустеет.",
+        "Выложите 1/3 мясного соуса из шага 2 в термостойкую емкость. Замочите 4 шкурки гёдза в воде и положите сверху. Таким же образом выложите оставшийся мясной соус и кожуру гёдза. (3 слоя мясного соуса, 2 слоя кожицы гёдза)",
+        "Намажьте всю пиццу сыром. Выпекайте в тостере (около 1000 Вт) около 10 минут. По желанию посыпьте петрушкой."
+      ],
+      "th": [
+        "หั่นมะเขือเทศเป็นลูกเต๋าขนาด 1 ซม.",
+        "ตั้งน้ำมันสลัดและกระเทียมขูดในกระทะบนไฟร้อนปานกลาง และทอดเนื้อสับจนเปลี่ยนสี ใส่มะเขือเทศจากขั้นตอนที่ 1 แล้วผัดจนนิ่ม",
+        "ปิดไฟ ใส่แป้งมันฝรั่งและผสมให้เข้ากัน ใส่ ``Oigatsuotsuyu double'' และซอสมะเขือเทศลงไป เคี่ยวบนไฟร้อนปานกลางประมาณ 3 ถึง 4 นาทีจนข้น",
+        "ทาซอสเนื้อ 1/3 จากขั้นตอนที่ 2 ลงในภาชนะทนความร้อน แช่เกี๊ยวซ่า 4 ชิ้นในน้ำแล้ววางด้านบน เลเยอร์ซอสเนื้อที่เหลือและหนังเกี๊ยวซ่าในลักษณะเดียวกัน (ซอสเนื้อ 3 ชั้น หนังเกี๊ยวซ่า 2 ชั้น)",
+        "ทาพิซซ่าชีสให้ทั่ว อบในเตาปิ้งขนมปัง (ประมาณ 1,000 วัตต์) ประมาณ 10 นาที โรยด้วยผักชีฝรั่งหากต้องการ"
+      ],
+      "id": [
+        "Potong tomat menjadi kubus berukuran 1 cm.",
+        "Panaskan minyak salad dan parutan bawang putih dalam wajan dengan api sedang, lalu goreng daging cincang hingga berubah warna. Tambahkan tomat dari langkah 1 dan tumis hingga lunak.",
+        "Matikan api, tambahkan tepung kentang dan aduk. Tambahkan ``Oigatsuotsuyu double'' dan saus tomat, lalu masak dengan api sedang selama 3 hingga 4 menit hingga mengental.",
+        "Oleskan 1/3 kuah daging dari langkah 2 ke dalam wadah tahan panas. Rendam 4 kulit gyoza dalam air dan letakkan di atasnya. Lapisi sisa saus daging dan kulit gyoza dengan cara yang sama. (3 lapis saus daging, 2 lapis kulit gyoza)",
+        "Oleskan keju pizza ke seluruh bagian. Panggang dalam oven pemanggang roti (sekitar 1000W) selama kurang lebih 10 menit. Taburi dengan peterseli jika diinginkan."
+      ],
+      "ms": [
+        "Potong tomato menjadi kiub 1cm.",
+        "Panaskan minyak salad dan bawang putih parut dalam kuali dengan api sederhana, dan goreng daging kisar sehingga berubah warna. Masukkan tomato dari langkah 1 dan tumis hingga lembut.",
+        "Tutup api, masukkan pati kentang dan gaul. Masukkan ``Oigatsuotsuyu double'' dan sos tomato dan reneh dengan api sederhana selama 3 hingga 4 minit sehingga pekat.",
+        "Sapukan 1/3 daripada sos daging dari langkah 2 dalam bekas tahan panas. Rendam 4 kulit gyoza dalam air dan letakkan di atas. Lapiskan baki sos daging dan kulit gyoza dengan cara yang sama. (3 lapisan sos daging, 2 lapisan kulit gyoza)",
+        "Sapukan keju pizza ke seluruh. Bakar dalam ketuhar pembakar roti (kira-kira 1000W) selama kira-kira 10 minit. Taburkan dengan pasli jika mahu."
+      ],
+      "ko": [
+        "토마토는 1cm 각으로 자른다.",
+        "프라이팬에 샐러드 기름과 반죽 마늘을 중불로 가열하고, 곁들여 고기를 색이 바뀔 때까지 볶는다. 1 토마토를 넣고 쿠타까지 볶습니다.",
+        "불을 멈추고 가루 가루를 넣고 섞는다. '쫓는 가쓰오이유 2배'와 케첩을 넣고 로미가 붙을 때까지 중불로 3~4분 끓인다.",
+        "내열 용기에 2의 미트 소스를 1/3량을 펼친다. 간장의 껍질을 4장 물에 넣고 위에 올려 놓는다. 나머지 미트 소스와 간장 껍질도 레이어가 되도록 겹쳐진다. (미트 소스 3층, 간장의 피부 2층)",
+        "전체에 피자용 치즈를 펼친다. 오븐 토스터(약 1000W)로 10분 정도 굽는다. 기호로 파슬리를 친다."
+      ]
+    }
+  },
+  {
+    "id": "9d530c54",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=12640",
+    "source_site": "Mizkan",
+    "title_ja": "カマンベールチーズごま豆乳鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "豚バラ肉　しゃぶしゃぶ用",
+        "amount": "１５０ｇ",
+        "name_translated": {
+          "en": "Pork belly for shabu-shabu",
+          "zh_tw": "涮鍋用五花肉",
+          "zh_cn": "涮锅用五花肉",
+          "vi": "Bụng lợn cho món shabu-shabu",
+          "hi": "शब्बू-शब्बू के लिए पोर्क बेली",
+          "ru": "Свиная грудинка для сябу-сябу",
+          "th": "หมูสามชั้นสำหรับชาบู-ชาบู",
+          "id": "Perut babi untuk shabu-shabu",
+          "ms": "Perut babi untuk shabu-shabu",
+          "ko": "돼지 장미 고기 샤브샤브 용"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%9A%E3%83%90%E3%83%A9%E8%82%89%E3%80%80%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E7%94%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%9A%E3%83%90%E3%83%A9%E8%82%89%E3%80%80%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E7%94%A8/?tag="
+      },
+      {
+        "name_ja": "ソーセージ",
+        "amount": "６本",
+        "name_translated": {
+          "en": "sausage",
+          "zh_tw": "香腸",
+          "zh_cn": "香肠",
+          "vi": "xúc xích",
+          "hi": "सॉसेज",
+          "ru": "колбаса",
+          "th": "ไส้กรอก",
+          "id": "sosis",
+          "ms": "sosej",
+          "ko": "소시지"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "１／８個（３７５ｇ）",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "じゃがいも",
+        "amount": "１個",
+        "name_translated": {
+          "en": "potato",
+          "zh_tw": "馬鈴薯",
+          "zh_cn": "土豆",
+          "vi": "khoai tây",
+          "hi": "आलू",
+          "ru": "картофель",
+          "th": "มันฝรั่ง",
+          "id": "kentang",
+          "ms": "kentang",
+          "ko": "감자"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82/?tag="
+      },
+      {
+        "name_ja": "ブロッコリー",
+        "amount": "１／２株（１５０ｇ）",
+        "name_translated": {
+          "en": "broccoli",
+          "zh_tw": "綠色花椰菜",
+          "zh_cn": "西兰花",
+          "vi": "bông cải xanh",
+          "hi": "ब्रोकोली",
+          "ru": "брокколи",
+          "th": "บรอกโคลี",
+          "id": "brokoli",
+          "ms": "brokoli",
+          "ko": "브로콜리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%AD%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%96%E3%83%AD%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "エリンギ",
+        "amount": "１パック（１００ｇ）",
+        "name_translated": {
+          "en": "Eringi",
+          "zh_tw": "埃林吉",
+          "zh_cn": "埃林吉",
+          "vi": "Eringi",
+          "hi": "इरिंगी",
+          "ru": "Эринги",
+          "th": "เอรินจิ",
+          "id": "Eringi",
+          "ms": "Eringi",
+          "ko": "에링기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%83%AA%E3%83%B3%E3%82%AE&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%AA%E3%83%B3%E3%82%AE/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "１／３本",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "カマンベールチーズ",
+        "amount": "１個",
+        "name_translated": {
+          "en": "camembert cheese",
+          "zh_tw": "卡芒貝爾乳酪",
+          "zh_cn": "卡芒贝尔奶酪",
+          "vi": "phô mai camembert",
+          "hi": "कैमेम्बर्ट पनीर",
+          "ru": "сыр камамбер",
+          "th": "ชีส Camembert",
+          "id": "keju camembert",
+          "ms": "keju camembert",
+          "ko": "카망베르 치즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%9E%E3%83%B3%E3%83%99%E3%83%BC%E3%83%AB%E3%83%81%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AB%E3%83%9E%E3%83%B3%E3%83%99%E3%83%BC%E3%83%AB%E3%83%81%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "〆まで美味しい　ごま豆乳鍋つゆ　ｽﾄﾚｰﾄ",
+        "amount": "１袋",
+        "name_translated": {
+          "en": "Delicious until the end - sesame soy milk hot pot soup straight",
+          "zh_tw": "好吃到最後－芝麻豆漿火鍋湯直",
+          "zh_cn": "好吃到最后——芝麻豆浆火锅汤直",
+          "vi": "Ngon đến cùng - Lẩu sữa đậu nành mè thẳng",
+          "hi": "अंत तक स्वादिष्ट - तिल सोया दूध गर्म पॉट सूप सीधे",
+          "ru": "Вкусно до конца - горячий суп в горшочке с кунжутно-соевым молоком",
+          "th": "อร่อยจนหยดสุดท้าย - หม้อไฟนมถั่วเหลืองงาดำตรง",
+          "id": "Lezat sampai akhir - sup hot pot susu kedelai wijen lurus",
+          "ms": "Sedap sampai habis - sup periuk panas susu soya bijan terus",
+          "ko": "끝까지 맛있게 - 참깨 두유 전골 국물 스트레이트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%81%94%E3%81%BE%E8%B1%86%E4%B9%B3%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%EF%BD%BD%EF%BE%84%EF%BE%9A%EF%BD%B0%EF%BE%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%81%94%E3%81%BE%E8%B1%86%E4%B9%B3%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%EF%BD%BD%EF%BE%84%EF%BE%9A%EF%BD%B0%EF%BE%84/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "カマンベールチーズは人数に合わせて切る。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "の具材を火の通りにくい順番に入れ、煮込む。具材に火が通ったらカマンベールチーズを入れる。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "豚バラ肉、ソーセージ、白菜、ブロッコリー、エリンギは食べやすい大きさに切る。じゃがいもは乱切りにしてから水にさらしてアクをとる。にんじんは半月切りにする。",
+      "カマンベールチーズは人数に合わせて切る。",
+      "鍋に「ごま豆乳鍋つゆストレート」をよくふってから入れ、火をつける。沸騰したら、１の具材を火の通りにくい順番に入れ、煮込む。具材に火が通ったらカマンベールチーズを入れる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "camembert cheese sesame soy milk hot pot",
+      "zh_tw": "卡門貝爾起司芝麻豆漿火鍋",
+      "zh_cn": "卡门培尔奶酪芝麻豆浆火锅",
+      "vi": "Lẩu sữa đậu nành mè phô mai camembert",
+      "hi": "कैमेम्बर्ट पनीर तिल सोया दूध गर्म बर्तन",
+      "ru": "горячий горшок с сыром камамбер, кунжутом, соевым молоком",
+      "th": "หม้อไฟนมถั่วเหลืองกาเมมเบิร์ตชีส",
+      "id": "hot pot susu kedelai wijen keju camembert",
+      "ms": "periuk panas susu soya bijan keju camembert",
+      "ko": "카망베르 치즈 참깨 두유 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut pork belly, sausage, Chinese cabbage, broccoli, and king king mushrooms into easy-to-eat pieces. Cut the potatoes into chunks and soak them in water to remove the scum. Cut carrots into half moons.",
+        "Cut the camembert cheese according to the number of people.",
+        "Sprinkle the ``Sesame Soy Milk Nabe Tsuyu Straight'' into the pot well, then put it in and turn on the heat. When it boils, add the ingredients from step 1 in order of slowness and simmer. When the ingredients are cooked, add camembert cheese."
+      ],
+      "zh_tw": [
+        "將五花肉、香腸、大白菜、綠花椰菜、王蘑菇切成易於食用的塊狀。將馬鈴薯切成塊，放入水中浸泡，去除浮渣。将胡萝卜切成半月形。",
+        "根據人數切卡門貝爾起司。",
+        "将“芝麻豆浆火锅酱”撒入锅中，然后放入，开火。煮沸后，按顺序慢慢加入步骤 1 中的材料，小火煮。當原料煮熟後，加入卡門貝爾起司。"
+      ],
+      "zh_cn": [
+        "将五花肉、香肠、大白菜、西兰花、王蘑菇切成易于食用的块。将土豆切成块，放入水中浸泡，去掉浮渣。将胡萝卜切成半月形。",
+        "根据人数切卡门贝尔奶酪。",
+        "将“芝麻豆浆火锅酱”撒入锅中，然后放入，开火。煮沸后，按顺序慢慢加入步骤 1 中的材料，小火煮。当原料煮熟后，加入卡门培尔奶酪。"
+      ],
+      "vi": [
+        "Cắt thịt ba chỉ, xúc xích, bắp cải, bông cải xanh và nấm vua thành từng miếng vừa ăn. Cắt khoai tây thành từng miếng rồi ngâm vào nước để loại bỏ cặn. Cắt cà rốt thành nửa mặt trăng.",
+        "Cắt phô mai camembert theo số lượng người ăn.",
+        "Rắc ``Sữa đậu nành mè Nabe Tsuyu Straight'' vào nồi, sau đó cho vào và bật lửa. Khi sôi, cho các nguyên liệu ở bước 1 vào theo thứ tự từ từ và đun nhỏ lửa. Khi các nguyên liệu chín, cho phô mai camembert vào."
+      ],
+      "hi": [
+        "पोर्क बेली, सॉसेज, चाइनीज पत्तागोभी, ब्रोकोली और किंग किंग मशरूम को खाने में आसान टुकड़ों में काटें। आलू को टुकड़ों में काट लें और मैल निकालने के लिए उन्हें पानी में भिगो दें। गाजर को आधा चाँद में काट लीजिये.",
+        "कैमेम्बर्ट चीज़ को लोगों की संख्या के अनुसार काटें.",
+        "``तिल सोया मिल्क नाबे त्सुयू स्ट्रेट'' को बर्तन में अच्छी तरह छिड़कें, फिर इसे डालें और आंच चालू कर दें। जब यह उबल जाए, तो धीमी गति के क्रम में चरण 1 से सामग्री डालें और धीमी आंच पर पकाएं। जब सामग्री पक जाए तो इसमें कैमेम्बर्ट चीज़ डालें।"
+      ],
+      "ru": [
+        "Нарежьте свиную грудинку, колбасу, китайскую капусту, брокколи и королевские грибы на удобные для еды кусочки. Картофель нарезаем ломтиками и замачиваем в воде, чтобы удалить накипь. Морковь нарезаем полумесяцами.",
+        "Нарезаем сыр камамбер по количеству персон.",
+        "Насыпьте «Кунжутно-соевое молоко Набэ Цую прямо» в кастрюлю, затем поставьте ее и включите огонь. Когда закипит, добавьте ингредиенты из шага 1 в порядке медленности и варите. Когда ингредиенты будут готовы, добавьте сыр камамбер."
+      ],
+      "th": [
+        "หั่นหมูสามชั้น ไส้กรอก ผักกาดขาว บรอกโคลี และเห็ดราชาให้เป็นชิ้นรับประทานง่าย หั่นมันฝรั่งเป็นชิ้นแล้วแช่ในน้ำเพื่อขจัดคราบ ตัดแครอทเป็นครึ่งดวงจันทร์",
+        "หั่นชีส Camembert ตามจำนวนคน",
+        "โรย ``นาเบะสึยุนมถั่วเหลืองงา'' ลงในหม้อให้เข้ากัน จากนั้นใส่ลงไปแล้วเปิดไฟ เมื่อเดือดแล้ว ให้ใส่ส่วนผสมจากขั้นตอนที่ 1 ลงไปตามลำดับการเคี่ยวช้าๆ เมื่อส่วนผสมสุกแล้ว ให้ใส่ชีส Camembert"
+      ],
+      "id": [
+        "Potong perut babi, sosis, sawi putih, brokoli, dan jamur raja menjadi potongan-potongan yang mudah dimakan. Potong kentang menjadi beberapa bagian dan rendam dalam air untuk menghilangkan ampasnya. Potong wortel menjadi setengah bulan.",
+        "Potong keju camembert sesuai jumlah orang.",
+        "Taburkan ``Susu Kedelai Wijen Nabe Tsuyu Lurus'' ke dalam panci, lalu masukkan dan nyalakan api. Jika sudah mendidih, masukkan bahan dari langkah 1 secara perlahan dan biarkan mendidih. Jika bahan sudah matang, tambahkan keju camembert."
+      ],
+      "ms": [
+        "Potong perut babi, sosej, kubis Cina, brokoli dan cendawan raja menjadi kepingan yang mudah dimakan. Potong kentang menjadi kepingan dan rendam di dalam air untuk menghilangkan kotoran. Potong lobak merah menjadi separuh bulan.",
+        "Potong keju camembert mengikut bilangan orang.",
+        "Taburkan ``Sesame Soya Milk Nabe Tsuyu Straight'' ke dalam periuk dengan baik, kemudian masukkan dan hidupkan api. Apabila mendidih, masukkan bahan dari langkah 1 mengikut urutan perlahan dan reneh. Bila bahan dah masak, masukkan keju camembert."
+      ],
+      "ko": [
+        "돼지 고기, 소시지, 배추, 브로콜리, 에린기는 먹기 쉬운 크기로 자른다. 감자는 방해를 한 다음 물에 노출되어 악을 취한다. 당근은 반월 자른다.",
+        "카망베르 치즈는 인원수에 맞게 자른다.",
+        "냄비에 \"참깨 두유 냄비 츠유 스트레이트\"를 잘 넣고 넣고 불을 붙인다. 끓으면 1의 재료를 불길 어려운 차례로 넣고 끓인다. 재료에 불이 지나면 카망베르 치즈를 넣는다."
+      ]
+    }
+  },
+  {
+    "id": "14e59699",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=703947",
+    "source_site": "Mizkan",
+    "title_ja": "あさりのボンゴレスープ風鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "鶏もも肉",
+        "amount": "１枚",
+        "name_translated": {
+          "en": "chicken thigh",
+          "zh_tw": "雞大腿",
+          "zh_cn": "鸡大腿",
+          "vi": "đùi gà",
+          "hi": "चिकन थाई",
+          "ru": "куриное бедро",
+          "th": "ต้นขาไก่",
+          "id": "paha ayam",
+          "ms": "paha ayam",
+          "ko": "닭 허벅지 고기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89/?tag="
+      },
+      {
+        "name_ja": "あさり",
+        "amount": "２４０ｇ",
+        "name_translated": {
+          "en": "Clams",
+          "zh_tw": "蛤蜊",
+          "zh_cn": "蛤蜊",
+          "vi": "Trai",
+          "hi": "क्लैम",
+          "ru": "Моллюски",
+          "th": "หอยกาบ",
+          "id": "kerang",
+          "ms": "kerang",
+          "ko": "아사리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%82%E3%81%95%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%82%E3%81%95%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "キャベツ",
+        "amount": "１／６個",
+        "name_translated": {
+          "en": "cabbage",
+          "zh_tw": "高麗菜",
+          "zh_cn": "卷心菜",
+          "vi": "bắp cải",
+          "hi": "पत्ता गोभी",
+          "ru": "капуста",
+          "th": "กะหล่ำปลี",
+          "id": "kubis",
+          "ms": "kubis",
+          "ko": "양배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84/?tag="
+      },
+      {
+        "name_ja": "ブロッコリー",
+        "amount": "１株",
+        "name_translated": {
+          "en": "broccoli",
+          "zh_tw": "綠色花椰菜",
+          "zh_cn": "西兰花",
+          "vi": "bông cải xanh",
+          "hi": "ब्रोकोली",
+          "ru": "брокколи",
+          "th": "บรอกโคลี",
+          "id": "brokoli",
+          "ms": "brokoli",
+          "ko": "브로콜리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%AD%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%96%E3%83%AD%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "ミニトマト",
+        "amount": "１０個",
+        "name_translated": {
+          "en": "cherry tomatoes",
+          "zh_tw": "櫻桃番茄",
+          "zh_cn": "樱桃番茄",
+          "vi": "cà chua bi",
+          "hi": "चैरी टमाटर",
+          "ru": "помидоры черри",
+          "th": "มะเขือเทศเชอร์รี่",
+          "id": "tomat ceri",
+          "ms": "tomato ceri",
+          "ko": "미니 토마토"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "〆まで美味しい　ほたてと蛤の貝だし鍋つゆ　ストレート",
+        "amount": "１袋",
+        "name_translated": {
+          "en": "Delicious right to the end, scallop and clam shellfish soup served straight",
+          "zh_tw": "美味到底，扇貝蛤貝湯直接上桌",
+          "zh_cn": "美味到底，扇贝蛤贝汤直接上桌",
+          "vi": "Ngon đến tận cùng, súp sò điệp và nghêu sò phục vụ tận nơi",
+          "hi": "अंत तक स्वादिष्ट, स्कैलप और क्लैम शेलफिश सूप सीधे परोसा गया",
+          "ru": "Вкусный до самого конца суп из морских гребешков и моллюсков, подается прямо",
+          "th": "อร่อยจนสิ้นสุด ซุปหอยเชลล์และหอยตลับเสิร์ฟตรง",
+          "id": "Lezat sampai akhir, sup kerang dan kerang disajikan langsung",
+          "ms": "Sedap hingga ke hujung, sup kerang dan kerang dihidangkan terus",
+          "ko": "〆까지 맛있는 호타테와 조개 조개 냄비 츠유 스트레이트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%A8%E8%9B%A4%E3%81%AE%E8%B2%9D%E3%81%A0%E3%81%97%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%A8%E8%9B%A4%E3%81%AE%E8%B2%9D%E3%81%A0%E3%81%97%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "ワイン　（白）",
+        "amount": "大さじ２",
+        "name_translated": {
+          "en": "Wine (white)",
+          "zh_tw": "酒（白）",
+          "zh_cn": "酒（白）",
+          "vi": "Rượu vang (trắng)",
+          "hi": "वाइन (सफ़ेद)",
+          "ru": "Вино (белое)",
+          "th": "ไวน์ (ขาว)",
+          "id": "Anggur (putih)",
+          "ms": "wain (putih)",
+          "ko": "와인(흰색)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AF%E3%82%A4%E3%83%B3%E3%80%80%EF%BC%88%E7%99%BD%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AF%E3%82%A4%E3%83%B3%E3%80%80%EF%BC%88%E7%99%BD%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "オリーブオイル",
+        "amount": "大さじ１",
+        "name_translated": {
+          "en": "olive oil",
+          "zh_tw": "橄欖油",
+          "zh_cn": "橄榄油",
+          "vi": "dầu ô liu",
+          "hi": "जैतून का तेल",
+          "ru": "оливковое масло",
+          "th": "น้ำมันมะกอก",
+          "id": "minyak zaitun",
+          "ms": "minyak zaitun",
+          "ko": "올리브 오일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AA%E3%83%AA%E3%83%BC%E3%83%96%E3%82%AA%E3%82%A4%E3%83%AB/?tag="
+      },
+      {
+        "name_ja": "粗挽き黒こしょう",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "coarsely ground black pepper",
+          "zh_tw": "粗磨黑胡椒",
+          "zh_cn": "粗磨黑胡椒",
+          "vi": "hạt tiêu đen xay thô",
+          "hi": "दरदरी पिसी हुई काली मिर्च",
+          "ru": "черный перец грубого помола",
+          "th": "พริกไทยดำบดหยาบ",
+          "id": "lada hitam yang digiling kasar",
+          "ms": "lada hitam yang dikisar kasar",
+          "ko": "거친 까만 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "鶏もも肉、キャベツ、ブロッコリーは一口大に切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋に「〆まで美味しい　ほたてと蛤の貝だし鍋つゆストレート」をよくふってから入れて火にかける。煮立ったら、ワインを加え、ミニトマト以外の具材を入れて火を通す。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "最後にミニトマトを入れて、軽く煮る。仕上げにオリーブオイルを回しかける。お好みで粗挽き黒こしょうをふる。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "鶏もも肉、キャベツ、ブロッコリーは一口大に切る。",
+      "鍋に「〆まで美味しい　ほたてと蛤の貝だし鍋つゆストレート」をよくふってから入れて火にかける。煮立ったら、ワインを加え、ミニトマト以外の具材を入れて火を通す。",
+      "最後にミニトマトを入れて、軽く煮る。仕上げにオリーブオイルを回しかける。お好みで粗挽き黒こしょうをふる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Vongole soup-style hotpot with clams",
+      "zh_tw": "Vongole 蛤蜊湯式火鍋",
+      "zh_cn": "Vongole 蛤蜊汤式火锅",
+      "vi": "Lẩu nghêu kiểu Vongole",
+      "hi": "क्लैम के साथ वोंगोल सूप-शैली हॉटपॉट",
+      "ru": "Тушеное мясо с моллюсками в стиле супа вонголе",
+      "th": "หม้อไฟสไตล์วองโกเล่ใส่หอยลาย",
+      "id": "Hotpot ala sup Vongole dengan kerang",
+      "ms": "Hotpot ala sup Vongole dengan kerang",
+      "ko": "조개 봉고 레스프 풍 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the chicken thighs, cabbage, and broccoli into bite-sized pieces.",
+        "Sprinkle the ``Delicious Scallop and Clam Shellfish Stock Nabe Soup Straight'' into the pot well, then put it on the fire. When it boils, add the wine, add the ingredients other than the cherry tomatoes, and heat through.",
+        "Finally, add cherry tomatoes and simmer lightly. Drizzle with olive oil to finish. Sprinkle with coarsely ground black pepper if desired."
+      ],
+      "zh_tw": [
+        "鶏もも肉、キャベツ、ブロッコリーは一口大に切る。",
+        "將「美味扇貝蛤蜊貝高湯火鍋湯」倒入鍋中，然後放在火上。煮沸後，加入酒，加入櫻桃番茄以外的配料，加熱。",
+        "最後，加入櫻桃番茄，小火煮。淋上橄欖油即可完成。如果需要的話，撒上粗磨的黑胡椒。"
+      ],
+      "zh_cn": [
+        "将鸡腿、卷心菜和西兰花切成一口大小的块。",
+        "将“美味扇贝蛤蜊贝高汤火锅汤”倒入锅中，然后放在火上。煮沸后，加入酒，加入樱桃番茄以外的配料，加热。",
+        "最后，加入樱桃番茄，小火煮。淋上橄榄油即可完成。如果需要的话，撒上粗磨的黑胡椒。"
+      ],
+      "vi": [
+        "Cắt đùi gà, bắp cải và bông cải xanh thành miếng vừa ăn.",
+        "Rắc thẳng món Súp Nabe Sò Điệp Và Nghêu Ngon vào nồi, sau đó đặt lên bếp lửa. Khi sôi, cho rượu vào, thêm các nguyên liệu khác ngoài cà chua bi vào rồi đun nóng.",
+        "Cuối cùng cho cà chua bi vào đun nhỏ lửa. Rưới dầu ô liu lên để hoàn thành. Rắc hạt tiêu đen xay thô nếu muốn."
+      ],
+      "hi": [
+        "चिकन जांघों, पत्तागोभी और ब्रोकोली को छोटे टुकड़ों में काट लें।",
+        "``स्वादिष्ट स्कैलप और क्लैम शेलफिश स्टॉक नेबे सूप स्ट्रेट'' को बर्तन में अच्छी तरह से छिड़कें, फिर इसे आग पर रख दें। जब यह उबल जाए, तो वाइन डालें, चेरी टमाटर के अलावा अन्य सामग्री डालें और गर्म करें।",
+        "अंत में, चेरी टमाटर डालें और हल्का उबाल लें। खत्म करने के लिए जैतून का तेल छिड़कें। चाहें तो दरदरी कुटी हुई काली मिर्च छिड़कें।"
+      ],
+      "ru": [
+        "Нарежьте куриные бедра, капусту и брокколи небольшими кусочками.",
+        "Насыпьте в кастрюлю «Вкусный суп набэ из бульона из гребешков и моллюсков» и поставьте его на огонь. Когда он закипит, добавьте вино, добавьте ингредиенты, кроме помидоров черри, и прогрейте.",
+        "В конце добавьте помидоры черри и слегка тушите. В завершение сбрызните оливковым маслом. По желанию посыпьте крупно молотым черным перцем."
+      ],
+      "th": [
+        "หั่นต้นขาไก่ กะหล่ำปลี และบรอกโคลีเป็นชิ้นขนาดพอดีคำ",
+        "โรย ``ซุปนาเบะหอยเชลล์และหอยตลับแสนอร่อย'' ลงในหม้อ จากนั้นตั้งไฟ เมื่อมันเดือด ให้เติมไวน์ เติมส่วนผสมอื่นที่ไม่ใช่มะเขือเทศเชอรี่ และตั้งไฟให้ร้อน",
+        "สุดท้ายใส่มะเขือเทศเชอร์รี่และเคี่ยวเบา ๆ ราดด้วยน้ำมันมะกอกเป็นอันเสร็จ โรยด้วยพริกไทยดำบดหยาบหากต้องการ"
+      ],
+      "id": [
+        "Potong paha ayam, kubis, dan brokoli menjadi potongan-potongan kecil.",
+        "Taburkan ``Sup Nabe Kaldu Kerang dan Kerang Lezat'' ke dalam panci dengan baik, lalu nyalakan api. Saat mendidih, tambahkan wine, tambahkan bahan selain tomat ceri, dan panaskan.",
+        "Terakhir, tambahkan tomat ceri dan masak perlahan. Gerimis dengan minyak zaitun sampai selesai. Taburi dengan lada hitam yang digiling kasar jika diinginkan."
+      ],
+      "ms": [
+        "Potong paha ayam, kubis, dan brokoli menjadi kepingan bersaiz gigitan.",
+        "Taburkan ``Sup Nabe Stok Kerang dan Kerang Sedap'' ke dalam periuk dengan baik, kemudian letakkan di atas api. Apabila mendidih, masukkan wain, masukkan bahan selain tomato ceri, dan panaskan.",
+        "Akhir sekali, masukkan tomato ceri dan reneh perlahan. Gerimis dengan minyak zaitun hingga habis. Taburkan lada hitam yang dikisar kasar jika suka."
+      ],
+      "ko": [
+        "닭 허벅지 고기, 양배추, 브로콜리는 한입 크기로 자른다.",
+        "냄비에 \"〆까지 맛있는 갓 갓과 조개 조개이고 냄비 츠유 스트레이트\"를 잘 닦고 넣고 불에 걸린다. 끓인다면 와인을 넣고 미니 토마토 이외의 재료를 넣고 불을 통과시킨다.",
+        "마지막으로 미니 토마토를 넣고 가볍게 끓인다. 마무리에 올리브 오일을 돌린다. 기호로 거칠게 까만 후추를 친다."
+      ]
+    }
   }
 ]

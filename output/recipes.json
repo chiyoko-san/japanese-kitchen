@@ -373223,5 +373223,608 @@
         "마지막으로 미니 토마토를 넣고 가볍게 끓인다. 마무리에 올리브 오일을 돌린다. 기호로 거칠게 까만 후추를 친다."
       ]
     }
+  },
+  {
+    "id": "7f3d9214",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=20864",
+    "source_site": "Mizkan",
+    "title_ja": "豚肉と白菜のしゃぶしゃぶ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "豚肉　しゃぶしゃぶ用",
+        "amount": "４００ｇ",
+        "name_translated": {
+          "en": "Pork for shabu-shabu",
+          "zh_tw": "涮鍋用豬肉",
+          "zh_cn": "涮锅用猪肉",
+          "vi": "Thịt lợn cho món shabu-shabu",
+          "hi": "शब्बू-शब्बू के लिए सूअर का मांस",
+          "ru": "Свинина для сябу-сябу",
+          "th": "หมูสำหรับชาบู-ชาบู",
+          "id": "Daging babi untuk shabu-shabu",
+          "ms": "Daging babi untuk shabu-shabu",
+          "ko": "돼지고기 샤브샤브용"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%9A%E8%82%89%E3%80%80%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E7%94%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%9A%E8%82%89%E3%80%80%E3%81%97%E3%82%83%E3%81%B6%E3%81%97%E3%82%83%E3%81%B6%E7%94%A8/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "１／４個（６２５ｇ）",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "長ねぎ",
+        "amount": "２本",
+        "name_translated": {
+          "en": "green onion",
+          "zh_tw": "蔥",
+          "zh_cn": "葱",
+          "vi": "hành lá",
+          "hi": "हरी प्याज",
+          "ru": "зеленый лук",
+          "th": "หัวหอมสีเขียว",
+          "id": "bawang hijau",
+          "ms": "bawang hijau",
+          "ko": "장파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%95%B7%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%95%B7%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "水菜",
+        "amount": "１／２袋",
+        "name_translated": {
+          "en": "Mizuna",
+          "zh_tw": "水菜",
+          "zh_cn": "水菜",
+          "vi": "mizuna",
+          "hi": "मिज़ुना",
+          "ru": "Мизуна",
+          "th": "มิซูน่า",
+          "id": "Mizuna",
+          "ms": "Mizuna",
+          "ko": "수채"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "えのきだけ",
+        "amount": "１パック（１００ｇ）",
+        "name_translated": {
+          "en": "Only enoki mushrooms",
+          "zh_tw": "限金針菇",
+          "zh_cn": "仅限金针菇",
+          "vi": "Chỉ có nấm kim châm",
+          "hi": "केवल एनोकी मशरूम",
+          "ru": "Только грибы эноки",
+          "th": "มีแต่เห็ดเอโนกิ",
+          "id": "Hanya jamur enoki",
+          "ms": "Hanya cendawan enoki",
+          "ko": "에노키만"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%88%E3%81%AE%E3%81%8D%E3%81%A0%E3%81%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%88%E3%81%AE%E3%81%8D%E3%81%A0%E3%81%91/?tag="
+      },
+      {
+        "name_ja": "酒",
+        "amount": "大さじ１",
+        "name_translated": {
+          "en": "Alcohol",
+          "zh_tw": "酒精",
+          "zh_cn": "酒精",
+          "vi": "Rượu bia",
+          "hi": "शराब",
+          "ru": "Алкоголь",
+          "th": "แอลกอฮอล์",
+          "id": "Alkohol",
+          "ms": "Alkohol",
+          "ko": "술"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%85%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%85%92/?tag="
+      },
+      {
+        "name_ja": "塩",
+        "amount": "ひとつまみ",
+        "name_translated": {
+          "en": "salt",
+          "zh_tw": "鹽",
+          "zh_cn": "盐",
+          "vi": "muối",
+          "hi": "नमक",
+          "ru": "соль",
+          "th": "เกลือ",
+          "id": "garam",
+          "ms": "garam",
+          "ko": "소금"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽん",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Mizkan Ajipon",
+          "zh_tw": "味滋康味精",
+          "zh_cn": "味滋康味精",
+          "vi": "Mizkan Ajipon",
+          "hi": "मिज़कान अजिपोन",
+          "ru": "Мизкан Аджипон",
+          "th": "มิซกัน อาจิปอน",
+          "id": "Mizkan Ajipon",
+          "ms": "Mizkan Ajipon",
+          "ko": "미츠칸 미폰"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "または",
+        "amount": "適量",
+        "name_translated": {
+          "en": "or",
+          "zh_tw": "或者",
+          "zh_cn": "或者",
+          "vi": "hoặc",
+          "hi": "या",
+          "ru": "или",
+          "th": "หรือ",
+          "id": "atau",
+          "ms": "atau",
+          "ko": "또는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BE%E3%81%9F%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BE%E3%81%9F%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽんＭＩＬＤ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Mizkan Ajipon MILD",
+          "zh_tw": "味滋康 Ajipon 溫和",
+          "zh_cn": "味滋康 Ajipon 温和",
+          "vi": "Mizkan Ajipon MILD",
+          "hi": "मिज़कान अजिपोन मिल्ड",
+          "ru": "Мизкан Аджипон МИЛД",
+          "th": "มิซกัน อาจิปอน MILD",
+          "id": "Mizkan Ajipon MILD",
+          "ms": "Mizkan Ajipon MILD",
+          "ko": "미츠칸 미폰 MILD"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93%EF%BC%AD%EF%BC%A9%EF%BC%AC%EF%BC%A4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93%EF%BC%AD%EF%BC%A9%EF%BC%AC%EF%BC%A4/?tag="
+      },
+      {
+        "name_ja": "または",
+        "amount": "適量",
+        "name_translated": {
+          "en": "or",
+          "zh_tw": "或者",
+          "zh_cn": "或者",
+          "vi": "hoặc",
+          "hi": "या",
+          "ru": "или",
+          "th": "หรือ",
+          "id": "atau",
+          "ms": "atau",
+          "ko": "또는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BE%E3%81%9F%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BE%E3%81%9F%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽんうまピリ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Mizkan Ajipon Umapiri",
+          "zh_tw": "味滋康 Ajipon Umapiri",
+          "zh_cn": "味滋康 Ajipon Umapiri",
+          "vi": "Mizkan Ajipon Umapiri",
+          "hi": "मिज़कन अजिपोन उमापिरी",
+          "ru": "Мизкан Аджипон Умапири",
+          "th": "มิซกัน อาจิปอน อุมาปิรี",
+          "id": "Mizkan Ajipon Umapiri",
+          "ms": "Mizkan Ajipon Umapiri",
+          "ko": "미츠칸 맛 폰 우마 피리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93%E3%81%86%E3%81%BE%E3%83%94%E3%83%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93%E3%81%86%E3%81%BE%E3%83%94%E3%83%AA/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。水菜は６ｃｍ長さに切る。えのきだけは石づきを取ってほぐす。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋に水（分量外）、酒、塩を入れ、ひと煮立ちさせる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "を鍋に入れ、豚肉をしゃぶしゃぶする。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "白菜はザク切りにする。長ねぎは斜め薄切りにする。水菜は６ｃｍ長さに切る。えのきだけは石づきを取ってほぐす。",
+      "鍋に水（分量外）、酒、塩を入れ、ひと煮立ちさせる。",
+      "を鍋に入れ、豚肉をしゃぶしゃぶする。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Pork and Chinese cabbage shabu-shabu",
+      "zh_tw": "豬肉白菜涮鍋",
+      "zh_cn": "猪肉白菜涮锅",
+      "vi": "Shabu-shabu thịt lợn và bắp cải Trung Quốc",
+      "hi": "सूअर का मांस और चीनी गोभी शब्बू-शबू",
+      "ru": "Шабу-сябу из свинины и китайской капусты",
+      "th": "ชาบูชาบูหมูและผักกาดขาวปลี",
+      "id": "Shabu-shabu daging babi dan sawi putih",
+      "ms": "Shabu-shabu daging babi dan kubis Cina",
+      "ko": "돼지고기와 배추 샤브샤브"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the Chinese cabbage into chunks. Slice the green onions diagonally. Cut mizuna into 6cm lengths. Remove the stones from the enoki mushrooms and loosen them.",
+        "Add water (not listed), sake, and salt to a pot and bring to a boil.",
+        "Place in a pot and stir-fry the pork."
+      ],
+      "zh_tw": [
+        "將大白菜切成塊狀。將蔥斜切。將水菜切成6公分長。將金針菇的石頭去掉，然後放開。",
+        "將水（未列出）、清酒和鹽放入鍋中，煮沸。",
+        "放入鍋中，將豬肉炒香。"
+      ],
+      "zh_cn": [
+        "将大白菜切成块。将葱斜切。将水菜切成6厘米长。将金针菇的石头去掉，然后松开。",
+        "将水（未列出）、清酒和盐放入锅中，煮沸。",
+        "放入锅中，将猪肉炒香。"
+      ],
+      "vi": [
+        "Cắt bắp cải Trung Quốc thành khối. Cắt hành lá theo đường chéo. Cắt mizuna thành đoạn dài 6cm. Loại bỏ những viên đá khỏi nấm enoki và nới lỏng chúng.",
+        "Thêm nước (không được liệt kê), rượu sake và muối vào nồi rồi đun sôi.",
+        "Cho vào nồi và xào thịt lợn."
+      ],
+      "hi": [
+        "चाइनीज पत्तागोभी को टुकड़ों में काट लें. हरे प्याज़ को तिरछे काट लें। मिजुना को 6 सेमी लंबाई में काटें। एनोकी मशरूम से पत्थर हटा दें और उन्हें ढीला कर दें।",
+        "एक बर्तन में पानी (सूचीबद्ध नहीं), सेक और नमक डालें और उबाल लें।",
+        "एक बर्तन में रखें और सूअर का मांस हिलाकर भूनें।"
+      ],
+      "ru": [
+        "Китайскую капусту нарезаем кусочками. Нарезаем зеленый лук по диагонали. Нарежьте мизуну на кусочки длиной 6 см. Удалите косточки из грибов эноки и ослабьте их.",
+        "Добавьте в кастрюлю воду (не указана), саке и соль и доведите до кипения.",
+        "Положите в кастрюлю и обжарьте свинину."
+      ],
+      "th": [
+        "หั่นผักกาดขาวเป็นชิ้นๆ หั่นหัวหอมสีเขียวตามแนวทแยง ตัดมิซูน่าให้ยาว 6 ซม. นำก้อนหินออกจากเห็ดเอโนกิแล้วคลายออก",
+        "เติมน้ำ (ไม่อยู่ในรายการ) สาเก และเกลือลงในหม้อแล้วนำไปต้ม",
+        "ใส่ในหม้อแล้วผัดหมู"
+      ],
+      "id": [
+        "Potong kubis Cina menjadi beberapa bagian. Iris bawang hijau secara diagonal. Potong mizuna sepanjang 6cm. Keluarkan batu dari jamur enoki dan kendurkan.",
+        "Tambahkan air (tidak tercantum), sake, dan garam ke dalam panci dan didihkan.",
+        "Masukkan ke dalam panci dan tumis daging babi."
+      ],
+      "ms": [
+        "Potong kobis Cina menjadi kepingan. Hiris bawang hijau secara menyerong. Potong mizuna menjadi 6cm panjang. Keluarkan batu dari cendawan enoki dan longgarkannya.",
+        "Masukkan air (tidak disenaraikan), sake, dan garam ke dalam periuk dan biarkan mendidih.",
+        "Letakkan dalam periuk dan tumis daging babi."
+      ],
+      "ko": [
+        "배추는 자쿠 자른다. 긴 파는 대각선으로 얇게 썬다. 수채는 6cm 길이로 자른다. 에노키만은 돌을 잡고 풀어준다.",
+        "냄비에 물(분량외), 술, 소금을 넣고, 끓인다.",
+        "냄비에 넣고 돼지고기를 샤브샤브한다."
+      ]
+    }
+  },
+  {
+    "id": "efde6b75",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=23719",
+    "source_site": "Mizkan",
+    "title_ja": "クリスマスにぴったり！クリームチーズとアボカドディップ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "スモークサーモン",
+        "amount": "８枚",
+        "name_translated": {
+          "en": "smoked salmon",
+          "zh_tw": "燻鮭魚",
+          "zh_cn": "熏鲑鱼",
+          "vi": "cá hồi hun khói",
+          "hi": "स्मोक्ड सामन मछली",
+          "ru": "копченый лосось",
+          "th": "แซลมอนรมควัน",
+          "id": "salmon asap",
+          "ms": "salmon salai",
+          "ko": "훈제 연어"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%AF%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%AF%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3/?tag="
+      },
+      {
+        "name_ja": "アボカド",
+        "amount": "１／２個",
+        "name_translated": {
+          "en": "avocado",
+          "zh_tw": "酪梨",
+          "zh_cn": "牛油果",
+          "vi": "quả bơ",
+          "hi": "एवोकाडो",
+          "ru": "авокадо",
+          "th": "อะโวคาโด",
+          "id": "alpukat",
+          "ms": "alpukat",
+          "ko": "아보카도"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A2%E3%83%9C%E3%82%AB%E3%83%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A2%E3%83%9C%E3%82%AB%E3%83%89/?tag="
+      },
+      {
+        "name_ja": "ミニトマト",
+        "amount": "１個",
+        "name_translated": {
+          "en": "cherry tomatoes",
+          "zh_tw": "櫻桃番茄",
+          "zh_cn": "樱桃番茄",
+          "vi": "cà chua bi",
+          "hi": "चैरी टमाटर",
+          "ru": "помидоры черри",
+          "th": "มะเขือเทศเชอร์รี่",
+          "id": "tomat ceri",
+          "ms": "tomato ceri",
+          "ko": "미니 토마토"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%8B%E3%83%88%E3%83%9E%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "クリームチーズ",
+        "amount": "８０ｇ",
+        "name_translated": {
+          "en": "cream cheese",
+          "zh_tw": "奶油乾酪",
+          "zh_cn": "奶油干酪",
+          "vi": "phô mai kem",
+          "hi": "मलाई पनीर",
+          "ru": "сливочный сыр",
+          "th": "ครีมชีส",
+          "id": "krim keju",
+          "ms": "krim keju",
+          "ko": "크림치즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%81%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%81%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "ミツカン　カンタン酢",
+        "amount": "小さじ２",
+        "name_translated": {
+          "en": "Mizkan Kantan Vinegar",
+          "zh_tw": "ミツカン　カンタン酢",
+          "zh_cn": "味滋康甘丹醋",
+          "vi": "Giấm Mizkan Kantan",
+          "hi": "मिज़कान कंटन सिरका",
+          "ru": "Мизкан Кантанский уксус",
+          "th": "น้ำส้มสายชูมิซกัน กันตัน",
+          "id": "Cuka Mizkan Kantan",
+          "ms": "Cuka Mizkan Kantan",
+          "ko": "미츠칸 칸탄초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "粗挽き黒こしょう",
+        "amount": "適量",
+        "name_translated": {
+          "en": "coarsely ground black pepper",
+          "zh_tw": "粗磨黑胡椒",
+          "zh_cn": "粗磨黑胡椒",
+          "vi": "hạt tiêu đen xay thô",
+          "hi": "दरदरी पिसी हुई काली मिर्च",
+          "ru": "черный перец грубого помола",
+          "th": "พริกไทยดำบดหยาบ",
+          "id": "lada hitam yang digiling kasar",
+          "ms": "lada hitam yang dikisar kasar",
+          "ko": "거친 까만 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "クラッカー",
+        "amount": "適量",
+        "name_translated": {
+          "en": "cracker",
+          "zh_tw": "餅乾",
+          "zh_cn": "饼干",
+          "vi": "bánh quy giòn",
+          "hi": "पटाखा",
+          "ru": "крекер",
+          "th": "แครกเกอร์",
+          "id": "kerupuk",
+          "ms": "keropok",
+          "ko": "크래커"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AF%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AF%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "クリームチーズは常温に戻す。アボカドは皮をむいて種を取り除き、ポリ袋に入れ、「カンタン酢」を加えて袋の外から手でよく潰し、アボカドディップを作る。ミニトマトは４等分に切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "皿にクリームチーズを塗り広げる。小さいスプーンの背を使い、こすりつけるように花びらの形に一周ぐるりと塗り広げたあと、中央部分に８か所ほど塗る。アボカドディップの袋の端をハサミで切って外側のクリームチーズの上に絞り出し、中央のクリームチーズ部分にはスモークサーモンを軽く丸めてのせ、中央にミニトマトを飾る。仕上げに粗挽き黒こしょうをふる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      }
+    ],
+    "steps_ja": [
+      "クリームチーズは常温に戻す。アボカドは皮をむいて種を取り除き、ポリ袋に入れ、「カンタン酢」を加えて袋の外から手でよく潰し、アボカドディップを作る。ミニトマトは４等分に切る。",
+      "皿にクリームチーズを塗り広げる。小さいスプーンの背を使い、こすりつけるように花びらの形に一周ぐるりと塗り広げたあと、中央部分に８か所ほど塗る。アボカドディップの袋の端をハサミで切って外側のクリームチーズの上に絞り出し、中央のクリームチーズ部分にはスモークサーモンを軽く丸めてのせ、中央にミニトマトを飾る。仕上げに粗挽き黒こしょうをふる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Perfect for Christmas! cream cheese and avocado dip",
+      "zh_tw": "非常適合聖誕節！奶油乳酪和酪梨醬",
+      "zh_cn": "非常适合圣诞节！奶油奶酪和鳄梨酱",
+      "vi": "Hoàn hảo cho Giáng sinh! kem phô mai và bơ nhúng",
+      "hi": "क्रिसमस के लिए बिल्कुल सही! क्रीम चीज़ और एवोकैडो डिप",
+      "ru": "Идеально подходит для Рождества! соус из сливочного сыра и авокадо",
+      "th": "เหมาะสำหรับคริสต์มาส! ครีมชีสและอะโวคาโดจุ่ม",
+      "id": "Sempurna untuk Natal! krim keju dan saus alpukat",
+      "ms": "Sempurna untuk Krismas! krim keju dan celup alpukat",
+      "ko": "크리스마스에 딱! 크림치즈와 아보카도딥"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Bring cream cheese back to room temperature. Peel the avocado, remove the seeds, put it in a plastic bag, add ``simple vinegar'' and mash it well with your hands from the outside of the bag to make avocado dip. Cut the cherry tomatoes into quarters.",
+        "Spread cream cheese on the plate. Using the back of a small spoon, rub it all around in the petal shape, then apply about 8 spots in the center. Cut the edge of the avocado dip bag with scissors and pipe it onto the cream cheese on the outside, lightly roll the smoked salmon onto the cream cheese part in the center, and garnish with cherry tomatoes in the center. Finish with coarsely ground black pepper."
+      ],
+      "zh_tw": [
+        "將奶油乳酪恢復至室溫。將酪梨去皮，去掉籽，放入塑膠袋中，加入“簡單醋”，從袋子外面用手將其搗碎，製成牛油果醬。將櫻桃番茄切成四等分。",
+        "將奶油乳酪鋪在盤子上。用小湯匙的背面，將其塗抹在花瓣形狀的周圍，然後在中央塗抹約8個點。用剪刀剪開酪梨蘸醬袋的邊緣，將其擠在外面的奶油乳酪上，將煙熏三文魚輕輕地滾到中間的奶油芝士部分上，並在中間飾以櫻桃番茄。最後撒上粗磨的黑胡椒。"
+      ],
+      "zh_cn": [
+        "将奶油奶酪恢复至室温。将牛油果去皮，去掉籽，放入塑料袋中，加入“简单醋”，从袋子外面用手将其捣碎，制成牛油果酱。将樱桃番茄切成四等分。",
+        "将奶油奶酪铺在盘子上。用小勺子的背面，将其涂抹在花瓣形状的周围，然后在中央涂抹约8个点。用剪刀剪开牛油果蘸酱袋的边缘，将其挤在外面的奶油芝士上，将烟熏三文鱼轻轻地滚到中间的奶油芝士部分上，并在中间饰以樱桃番茄。最后撒上粗磨的黑胡椒。"
+      ],
+      "vi": [
+        "Đưa phô mai kem về nhiệt độ phòng. Bơ gọt vỏ, bỏ hạt, cho vào túi nhựa, thêm ''giấm đơn giản'' rồi dùng tay nghiền nhuyễn từ bên ngoài túi để làm nước chấm bơ. Cắt cà chua bi làm tư.",
+        "Trải kem phô mai ra đĩa. Dùng mặt sau của một chiếc thìa nhỏ chà xung quanh theo hình cánh hoa, sau đó chấm khoảng 8 điểm ở giữa. Dùng kéo cắt mép túi nhúng bơ rồi phết lên lớp phô mai kem ở bên ngoài, lăn nhẹ cá hồi hun khói lên phần phô mai kem ở giữa và trang trí bằng cà chua bi ở giữa. Kết thúc với hạt tiêu đen xay thô."
+      ],
+      "hi": [
+        "क्रीम चीज़ को वापस कमरे के तापमान पर लाएँ। एवोकैडो को छीलें, बीज निकालें, इसे एक प्लास्टिक बैग में रखें, ``साधारण सिरका'' डालें और एवोकैडो डिप बनाने के लिए इसे बैग के बाहर से अपने हाथों से अच्छी तरह से मैश करें। चेरी टमाटर को चार भागों में काट लें।",
+        "- प्लेट पर क्रीम चीज़ फैलाएं. एक छोटे चम्मच के पिछले हिस्से का उपयोग करके, इसे पंखुड़ी के आकार में चारों ओर रगड़ें, फिर बीच में लगभग 8 स्थानों पर लगाएं। एवोकैडो डिप बैग के किनारे को कैंची से काटें और इसे बाहर की तरफ क्रीम चीज़ पर पाइप करें, बीच में क्रीम चीज़ वाले हिस्से पर स्मोक्ड सैल्मन को हल्के से रोल करें और बीच में चेरी टमाटर से गार्निश करें। दरदरी पिसी हुई काली मिर्च से समाप्त करें।"
+      ],
+      "ru": [
+        "Доведите сливочный сыр до комнатной температуры. Очистите авокадо, удалите семена, положите его в полиэтиленовый пакет, добавьте «простой уксус» и хорошо разомните руками снаружи пакета, чтобы получился соус из авокадо. Помидоры черри разрежьте на четвертинки.",
+        "На тарелку выкладываем сливочный сыр. Тыльной стороной маленькой ложки разотрите ее по всему периметру в форме лепестка, затем нанесите примерно 8 пятен в центре. Отрежьте ножницами край пакета для соуса из авокадо и выдавите его на сливочный сыр снаружи, слегка раскатайте копченый лосось на часть сливочного сыра в центре и украсьте помидорами черри в центре. Завершите блюдо черным молотым перцем."
+      ],
+      "th": [
+        "นำครีมชีสกลับไปที่อุณหภูมิห้อง ปอกอะโวคาโด เอาเมล็ดออก ใส่ในถุงพลาสติก เติม ``น้ำส้มสายชูธรรมดา'' แล้วบดด้วยมือของคุณจากด้านนอกของถุงเพื่อทำอะโวคาโดจุ่ม หั่นมะเขือเทศเชอร์รี่ออกเป็นสี่ส่วน",
+        "ปาดครีมชีสลงบนจาน ใช้หลังช้อนเล็กๆ ถูให้ทั่วเป็นรูปกลีบดอก จากนั้นทาตรงกลางประมาณ 8 จุด ตัดขอบถุงจุ่มอะโวคาโดด้วยกรรไกร แล้วบีบลงบนครีมชีสด้านนอก ค่อยๆ ม้วนแซลมอนรมควันลงบนส่วนครีมชีสที่อยู่ตรงกลาง และโรยหน้าด้วยมะเขือเทศราชินีที่อยู่ตรงกลาง ปิดท้ายด้วยพริกไทยดำป่นหยาบ"
+      ],
+      "id": [
+        "Bawa krim keju kembali ke suhu kamar. Kupas alpukat, buang bijinya, masukkan ke dalam kantong plastik, tambahkan ``cuka sederhana'' dan haluskan dengan tangan dari luar kantong untuk membuat saus alpukat. Potong tomat ceri menjadi empat bagian.",
+        "Oleskan krim keju di piring. Dengan menggunakan bagian belakang sendok kecil, gosokkan ke sekeliling berbentuk kelopak, lalu oleskan sekitar 8 titik di tengahnya. Potong tepi kantong celup alpukat dengan gunting dan tempelkan ke krim keju di bagian luar, gulingkan sedikit salmon asap ke bagian krim keju di tengahnya, dan hiasi dengan tomat ceri di tengahnya. Akhiri dengan lada hitam yang digiling kasar."
+      ],
+      "ms": [
+        "Bawa krim keju kembali ke suhu bilik. Kupas avokado, buang bijinya, masukkan ke dalam beg plastik, masukkan ``cuka ringkas'' dan tumbuk dengan tangan anda dari luar beg untuk membuat celup alpukat. Potong tomato ceri kepada empat bahagian.",
+        "Sapukan krim keju di atas pinggan. Menggunakan bahagian belakang sudu kecil, gosokkannya di sekeliling dalam bentuk kelopak, kemudian sapukan kira-kira 8 bintik di tengah. Potong tepi beg celup alpukat dengan gunting dan paipkannya ke keju krim di bahagian luar, gulung perlahan salmon salai ke bahagian keju krim di tengah, dan hiaskan dengan tomato ceri di tengah. Selesai dengan lada hitam yang dikisar kasar."
+      ],
+      "ko": [
+        "크림치즈는 상온으로 되돌린다. 아보카도는 껍질을 벗기고 씨앗을 제거하고 비닐 봉지에 넣고 \"간단 식초\"를 넣어 봉투 밖에서 손으로 잘 부서 아보카도 딥을 만든다. 미니 토마토는 4등분으로 자른다.",
+        "접시에 크림치즈를 뿌린다. 작은 숟가락의 등을 사용하여 문지르는 것처럼 꽃잎의 모양에 일주 빙글 칠한 뒤 중앙 부분에 8 곳 정도 바른다. 아보카도 딥의 봉투의 가장자리를 가위로 잘라 외부 크림 치즈 위에 짜내고, 중앙 크림 치즈 부분에는 훈제 연어를 가볍게 반올림하고 중앙에 미니 토마토를 장식한다. 마무리에 거칠고 검은 후추를 닦는다."
+      ]
+    }
   }
 ]

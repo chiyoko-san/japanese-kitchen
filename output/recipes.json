@@ -373826,5 +373826,887 @@
         "접시에 크림치즈를 뿌린다. 작은 숟가락의 등을 사용하여 문지르는 것처럼 꽃잎의 모양에 일주 빙글 칠한 뒤 중앙 부분에 8 곳 정도 바른다. 아보카도 딥의 봉투의 가장자리를 가위로 잘라 외부 크림 치즈 위에 짜내고, 중앙 크림 치즈 부분에는 훈제 연어를 가볍게 반올림하고 중앙에 미니 토마토를 장식한다. 마무리에 거칠고 검은 후추를 닦는다."
       ]
     }
+  },
+  {
+    "id": "2c2c70bb",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=24427",
+    "source_site": "Mizkan",
+    "title_ja": "鮭とさつまいもの貝だし鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "生鮭　（切り身）",
+        "amount": "１切れ（１００ｇ）",
+        "name_translated": {
+          "en": "Raw salmon (fillet)",
+          "zh_tw": "生鮭魚（魚片）",
+          "zh_cn": "生三文鱼（鱼片）",
+          "vi": "Cá hồi sống (phi lê)",
+          "hi": "कच्चा सामन (पट्टिका)",
+          "ru": "Сырой лосось (филе)",
+          "th": "ปลาแซลมอนดิบ (เนื้อ)",
+          "id": "Salmon mentah (fillet)",
+          "ms": "Salmon mentah (fillet)",
+          "ko": "생연어(필레)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%94%9F%E9%AE%AD%E3%80%80%EF%BC%88%E5%88%87%E3%82%8A%E8%BA%AB%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%94%9F%E9%AE%AD%E3%80%80%EF%BC%88%E5%88%87%E3%82%8A%E8%BA%AB%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "鶏もも肉",
+        "amount": "１枚（３００ｇ）",
+        "name_translated": {
+          "en": "chicken thigh",
+          "zh_tw": "雞大腿",
+          "zh_cn": "鸡大腿",
+          "vi": "đùi gà",
+          "hi": "चिकन थाई",
+          "ru": "куриное бедро",
+          "th": "ต้นขาไก่",
+          "id": "paha ayam",
+          "ms": "paha ayam",
+          "ko": "닭 허벅지 고기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%B6%8F%E3%82%82%E3%82%82%E8%82%89/?tag="
+      },
+      {
+        "name_ja": "シーフードミックス",
+        "amount": "（ベビーホタテ入り）１５０ｇ",
+        "name_translated": {
+          "en": "seafood mix",
+          "zh_tw": "海鮮混合",
+          "zh_cn": "海鲜混合",
+          "vi": "hỗn hợp hải sản",
+          "hi": "समुद्री भोजन मिश्रण",
+          "ru": "смесь морепродуктов",
+          "th": "ผสมอาหารทะเล",
+          "id": "campuran makanan laut",
+          "ms": "campuran makanan laut",
+          "ko": "해산물 믹스"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B7%E3%83%BC%E3%83%95%E3%83%BC%E3%83%89%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B7%E3%83%BC%E3%83%95%E3%83%BC%E3%83%89%E3%83%9F%E3%83%83%E3%82%AF%E3%82%B9/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "１／８個（正味２５０ｇ）",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "長ねぎ",
+        "amount": "１本（正味１００ｇ）",
+        "name_translated": {
+          "en": "green onion",
+          "zh_tw": "蔥",
+          "zh_cn": "葱",
+          "vi": "hành lá",
+          "hi": "हरी प्याज",
+          "ru": "зеленый лук",
+          "th": "หัวหอมสีเขียว",
+          "id": "bawang hijau",
+          "ms": "bawang hijau",
+          "ko": "장파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%95%B7%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%95%B7%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "水菜",
+        "amount": "１／４袋",
+        "name_translated": {
+          "en": "Mizuna",
+          "zh_tw": "水菜",
+          "zh_cn": "水菜",
+          "vi": "mizuna",
+          "hi": "मिज़ुना",
+          "ru": "Мизуна",
+          "th": "มิซูน่า",
+          "id": "Mizuna",
+          "ms": "Mizuna",
+          "ko": "수채"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "えのきだけ",
+        "amount": "小１パック（１００ｇ）",
+        "name_translated": {
+          "en": "Only enoki mushrooms",
+          "zh_tw": "限金針菇",
+          "zh_cn": "仅限金针菇",
+          "vi": "Chỉ có nấm kim châm",
+          "hi": "केवल एनोकी मशरूम",
+          "ru": "Только грибы эноки",
+          "th": "เฉพาะเห็ดเอโนกิเท่านั้น",
+          "id": "Hanya jamur enoki",
+          "ms": "Hanya cendawan enoki",
+          "ko": "에노키만"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%88%E3%81%AE%E3%81%8D%E3%81%A0%E3%81%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%88%E3%81%AE%E3%81%8D%E3%81%A0%E3%81%91/?tag="
+      },
+      {
+        "name_ja": "さつまいも",
+        "amount": "１００ｇ",
+        "name_translated": {
+          "en": "sweet potato",
+          "zh_tw": "甘藷",
+          "zh_cn": "甘薯",
+          "vi": "khoai lang",
+          "hi": "शकरकंद",
+          "ru": "сладкий картофель",
+          "th": "มันเทศ",
+          "id": "ubi jalar",
+          "ms": "keledek",
+          "ko": "고구마"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%95%E3%81%A4%E3%81%BE%E3%81%84%E3%82%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%95%E3%81%A4%E3%81%BE%E3%81%84%E3%82%82/?tag="
+      },
+      {
+        "name_ja": "〆まで美味しい　ほたてと蛤の貝だし鍋つゆ　ストレート",
+        "amount": "1袋",
+        "name_translated": {
+          "en": "Delicious right to the end, scallop and clam shellfish soup served straight",
+          "zh_tw": "美味到底，扇貝蛤貝湯直接上桌",
+          "zh_cn": "美味到底，扇贝蛤贝汤直接上桌",
+          "vi": "Ngon đến tận cùng, súp sò điệp và nghêu sò phục vụ tận nơi",
+          "hi": "अंत तक स्वादिष्ट, स्कैलप और क्लैम शेलफिश सूप सीधे परोसा गया",
+          "ru": "Вкусный до самого конца суп из морских гребешков и моллюсков, подается прямо",
+          "th": "อร่อยจนหมดคำ ซุปหอยเชลล์และหอยตลับเสิร์ฟตรง ๆ",
+          "id": "Lezat sampai akhir, sup kerang dan kerang disajikan langsung",
+          "ms": "Sedap hingga ke hujung, sup kerang dan kerang dihidangkan terus",
+          "ko": "〆까지 맛있는 호타테와 조개 조개 냄비 츠유 스트레이트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%A8%E8%9B%A4%E3%81%AE%E8%B2%9D%E3%81%A0%E3%81%97%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%81%BB%E3%81%9F%E3%81%A6%E3%81%A8%E8%9B%A4%E3%81%AE%E8%B2%9D%E3%81%A0%E3%81%97%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "サラダ用スパゲティ",
+        "amount": "１００ｇ",
+        "name_translated": {
+          "en": "spaghetti for salad",
+          "zh_tw": "沙拉義大利麵",
+          "zh_cn": "沙拉意大利面",
+          "vi": "spaghetti cho món salad",
+          "hi": "सलाद के लिए स्पेगेटी",
+          "ru": "спагетти для салата",
+          "th": "สปาเก็ตตี้สำหรับสลัด",
+          "id": "spageti untuk salad",
+          "ms": "spageti untuk salad",
+          "ko": "샐러드용 스파게티"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%A9%E3%83%80%E7%94%A8%E3%82%B9%E3%83%91%E3%82%B2%E3%83%86%E3%82%A3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A9%E3%83%80%E7%94%A8%E3%82%B9%E3%83%91%E3%82%B2%E3%83%86%E3%82%A3/?tag="
+      },
+      {
+        "name_ja": "牛乳",
+        "amount": "４０ｍｌ",
+        "name_translated": {
+          "en": "milk",
+          "zh_tw": "牛奶",
+          "zh_cn": "牛奶",
+          "vi": "sữa",
+          "hi": "दूध",
+          "ru": "молоко",
+          "th": "น้ำนม",
+          "id": "susu",
+          "ms": "susu",
+          "ko": "우유"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%89%9B%E4%B9%B3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%89%9B%E4%B9%B3/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。水菜は５ｃｍ幅に切る。えのきだけは石づきを落として小房に分ける。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "にする）",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "鍋に「〆まで美味しい　ほたてと蛤の貝だし鍋つゆストレート」をよくふってから入れて火にかける。煮立ったら、鮭とシーフードミックス、水菜以外の具材を入れて火を通す。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "火が通ったら、残りの具材を入れて火を通し、仕上げに水菜を加えて軽く煮る。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "５",
+        "amount": "【オススメ〆】",
+        "name_translated": {
+          "en": "5",
+          "zh_tw": "5",
+          "zh_cn": "5",
+          "vi": "5",
+          "hi": "5",
+          "ru": "5",
+          "th": "5",
+          "id": "5",
+          "ms": "5",
+          "ko": "5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%95/?tag="
+      },
+      {
+        "name_ja": "残った鍋つゆ（約４００ｍｌ）にサラダ用スパゲティを加えて、表示時間通り加熱する。やわらかくなったら牛乳を加えて煮立てる。",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Add spaghetti for salad to the remaining pot soup (about 400ml) and heat according to the instructions. When it becomes soft, add milk and bring to a boil.",
+          "zh_tw": "將沙拉以義大利麵加入剩餘鍋湯（約400ml）中，依照指示加熱。當它變軟時，加入牛奶並煮沸。",
+          "zh_cn": "将沙拉用意大利面加入剩余锅汤（约400ml）中，按照说明加热。当它变软时，加入牛奶并煮沸。",
+          "vi": "Cho mì spaghetti làm salad vào nồi súp còn lại (khoảng 400ml) và đun nóng theo hướng dẫn. Khi nó trở nên mềm, thêm sữa và đun sôi.",
+          "hi": "बचे हुए पॉट सूप (लगभग 400 मिलीलीटर) में सलाद के लिए स्पेगेटी जोड़ें और निर्देशों के अनुसार गर्म करें। जब यह नरम हो जाए तो इसमें दूध डालें और उबाल लें।",
+          "ru": "В оставшуюся кастрюлю супа (около 400 мл) добавьте спагетти для салата и прогрейте согласно инструкции. Когда он станет мягким, добавьте молоко и доведите до кипения.",
+          "th": "เพิ่มสปาเก็ตตี้สำหรับสลัดลงในซุปหม้อที่เหลือ (ประมาณ 400 มล.) และตั้งไฟตามคำแนะนำ เมื่อมันนิ่มให้เติมนมแล้วนำไปต้ม",
+          "id": "Tambahkan spageti untuk salad ke sisa sup panci (sekitar 400ml) dan panaskan sesuai petunjuk. Jika sudah empuk, tambahkan susu dan didihkan.",
+          "ms": "Masukkan spageti untuk salad ke baki sup periuk (kira-kira 400ml) dan panaskan mengikut arahan. Bila dah lembut masukkan susu dan biarkan mendidih.",
+          "ko": "남은 냄비 가루(약 400ml)에 샐러드용 스파게티를 첨가하고, 표시 시간대로 가열한다. 부드러워지면 우유를 넣고 끓인다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%AE%8B%E3%81%A3%E3%81%9F%E9%8D%8B%E3%81%A4%E3%82%86%EF%BC%88%E7%B4%84%EF%BC%94%EF%BC%90%EF%BC%90%EF%BD%8D%EF%BD%8C%EF%BC%89%E3%81%AB%E3%82%B5%E3%83%A9%E3%83%80%E7%94%A8%E3%82%B9%E3%83%91%E3%82%B2%E3%83%86%E3%82%A3%E3%82%92%E5%8A%A0%E3%81%88%E3%81%A6%E3%80%81%E8%A1%A8%E7%A4%BA%E6%99%82%E9%96%93%E9%80%9A%E3%82%8A%E5%8A%A0%E7%86%B1%E3%81%99%E3%82%8B%E3%80%82%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E7%89%9B%E4%B9%B3%E3%82%92%E5%8A%A0%E3%81%88%E3%81%A6%E7%85%AE%E7%AB%8B%E3%81%A6%E3%82%8B%E3%80%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%AE%8B%E3%81%A3%E3%81%9F%E9%8D%8B%E3%81%A4%E3%82%86%EF%BC%88%E7%B4%84%EF%BC%94%EF%BC%90%EF%BC%90%EF%BD%8D%EF%BD%8C%EF%BC%89%E3%81%AB%E3%82%B5%E3%83%A9%E3%83%80%E7%94%A8%E3%82%B9%E3%83%91%E3%82%B2%E3%83%86%E3%82%A3%E3%82%92%E5%8A%A0%E3%81%88%E3%81%A6%E3%80%81%E8%A1%A8%E7%A4%BA%E6%99%82%E9%96%93%E9%80%9A%E3%82%8A%E5%8A%A0%E7%86%B1%E3%81%99%E3%82%8B%E3%80%82%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E7%89%9B%E4%B9%B3%E3%82%92%E5%8A%A0%E3%81%88%E3%81%A6%E7%85%AE%E7%AB%8B%E3%81%A6%E3%82%8B%E3%80%82/?tag="
+      }
+    ],
+    "steps_ja": [
+      "鮭と鶏肉は一口大に切る。白菜はザク切りにする。長ねぎは斜め切りにする。水菜は５ｃｍ幅に切る。えのきだけは石づきを落として小房に分ける。",
+      "さつまいもは１ｃｍ幅の輪切りにし、水にサッとさらしたら電子レンジ（６００Ｗ）で４分加熱する。（大きい場合は半月切りにする）",
+      "鍋に「〆まで美味しい　ほたてと蛤の貝だし鍋つゆストレート」をよくふってから入れて火にかける。煮立ったら、鮭とシーフードミックス、水菜以外の具材を入れて火を通す。",
+      "火が通ったら、残りの具材を入れて火を通し、仕上げに水菜を加えて軽く煮る。",
+      "【オススメ〆】",
+      "残った鍋つゆ（約４００ｍｌ）にサラダ用スパゲティを加えて、表示時間通り加熱する。やわらかくなったら牛乳を加えて煮立てる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Salmon and sweet potato shellfish hotpot",
+      "zh_tw": "鮭魚地瓜貝類火鍋",
+      "zh_cn": "三文鱼红薯贝类火锅",
+      "vi": "Lẩu cá hồi và sò điệp khoai lang",
+      "hi": "सैल्मन और शकरकंद शेलफिश हॉटपॉट",
+      "ru": "Тушеное мясо моллюсков с лососем и сладким картофелем",
+      "th": "หม้อไฟปลาแซลมอนและมันเทศหอย",
+      "id": "Hotpot kerang salmon dan ubi jalar",
+      "ms": "Ikan salmon dan keledek kerang hotpot",
+      "ko": "연어와 고구마 조개 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the salmon and chicken into bite-sized pieces. Cut the Chinese cabbage into chunks. Slice the green onions diagonally. Cut mizuna into 5cm wide pieces. Remove the stones from the enoki mushrooms and separate them into small bunches.",
+        "Cut the sweet potato into 1cm wide slices, soak in water, and heat in the microwave (600W) for 4 minutes. (If large, cut into half moons)",
+        "Sprinkle the ``Delicious Scallop and Clam Shellfish Stock Nabe Soup Straight'' into the pot well, then put it on the fire. When it comes to a boil, add the salmon, seafood mix, and other ingredients except the mizuna and cook.",
+        "When the fire goes through, add the rest of the ingredients and heat through, then add the mizuna to finish and simmer lightly.",
+        "[Recommended finish]",
+        "Add spaghetti for salad to the remaining pot soup (about 400ml) and heat according to the instructions. When it becomes soft, add milk and bring to a boil."
+      ],
+      "zh_tw": [
+        "將鮭魚和雞肉切成一口大小的塊狀。將大白菜切成塊狀。將蔥斜切。將水菜切成5公分寬的塊狀。將金針菇中的果核去掉，分成小束。",
+        "將地瓜切成1公分寬的片，用水浸泡，放入微波爐（600W）加熱4分鐘。 （如果大的話，切成半月形）",
+        "將「美味扇貝蛤蜊貝高湯火鍋湯」倒入鍋中，然後放在火上。煮沸後，加入鮭魚、海鮮混合物和水菜以外的其他配料，然後煮。",
+        "大火煮沸後，加入其餘材料並加熱，然後加入水菜，小火慢燉。",
+        "[推薦完成]",
+        "將沙拉以義大利麵加入剩餘鍋湯（約400ml）中，依照指示加熱。當它變軟時，加入牛奶並煮沸。"
+      ],
+      "zh_cn": [
+        "将三文鱼和鸡肉切成一口大小的块。将大白菜切成块。将葱斜切。将水菜切成5厘米宽的块。将金针菇中的果核去掉，分成小束。",
+        "将红薯切成1厘米宽的片，用水浸泡，放入微波炉（600W）加热4分钟。 （如果大的话，切成半月形）",
+        "将“美味扇贝蛤蜊贝高汤火锅汤”倒入锅中，然后放在火上。煮沸后，加入三文鱼、海鲜混合物和除水菜之外的其他配料，然后煮。",
+        "大火烧开后，加入其余材料并加热，然后加入水菜，小火慢炖。",
+        "[推荐完成]",
+        "将沙拉用意大利面加入剩余锅汤（约400ml）中，按照说明加热。当它变软时，加入牛奶并煮沸。"
+      ],
+      "vi": [
+        "Cắt cá hồi và thịt gà thành miếng vừa ăn. Cắt bắp cải Trung Quốc thành khối. Cắt hành lá theo đường chéo. Cắt mizuna thành miếng rộng 5cm. Loại bỏ những viên đá khỏi nấm kim châm và tách chúng thành từng chùm nhỏ.",
+        "Cắt khoai lang thành từng lát rộng 1cm, ngâm trong nước rồi cho vào lò vi sóng (600W) đun nóng trong 4 phút. (Nếu lớn thì cắt thành nửa vầng trăng)",
+        "Rắc thẳng món Súp Nabe Sò Điệp Và Nghêu Ngon vào nồi, sau đó đặt lên bếp lửa. Khi sôi, thêm cá hồi, hỗn hợp hải sản và các nguyên liệu khác trừ mizuna vào và nấu.",
+        "Khi lửa vừa tắt, cho các nguyên liệu còn lại vào đun nóng, sau đó cho mizuna vào nấu chín và đun nhỏ lửa.",
+        "[Đề nghị kết thúc]",
+        "Cho mì spaghetti làm salad vào nồi súp còn lại (khoảng 400ml) và đun nóng theo hướng dẫn. Khi nó trở nên mềm, thêm sữa và đun sôi."
+      ],
+      "hi": [
+        "सैल्मन और चिकन को छोटे टुकड़ों में काट लें। चाइनीज पत्तागोभी को टुकड़ों में काट लें. हरे प्याज़ को तिरछे काट लें। मिजुना को 5 सेमी चौड़े टुकड़ों में काटें। एनोकी मशरूम से गुठलियां हटा दें और उन्हें छोटे-छोटे गुच्छों में अलग कर लें।",
+        "शकरकंद को 1 सेमी चौड़े स्लाइस में काटें, पानी में भिगोएँ और माइक्रोवेव (600W) में 4 मिनट तक गर्म करें। (यदि बड़ा हो तो आधे-आधे टुकड़ों में काटें)",
+        "``स्वादिष्ट स्कैलप और क्लैम शेलफिश स्टॉक नेबे सूप स्ट्रेट'' को बर्तन में अच्छी तरह से छिड़कें, फिर इसे आग पर रख दें। जब इसमें उबाल आ जाए, तो सैल्मन, समुद्री भोजन मिश्रण और मिजुना को छोड़कर अन्य सामग्री डालें और पकाएं।",
+        "जब आग तेज़ हो जाए, तो बाकी सामग्री डालें और गर्म करें, फिर मिज़ुना डालें और हल्का उबाल लें।",
+        "[अनुशंसित समाप्ति]",
+        "बचे हुए पॉट सूप (लगभग 400 मिलीलीटर) में सलाद के लिए स्पेगेटी जोड़ें और निर्देशों के अनुसार गर्म करें। जब यह नरम हो जाए तो इसमें दूध डालें और उबाल लें।"
+      ],
+      "ru": [
+        "Нарезаем лосося и курицу небольшими кусочками. Китайскую капусту нарезаем кусочками. Нарезаем зеленый лук по диагонали. Нарежьте мизуну на кусочки шириной 5 см. Удалите косточки из грибов эноки и разделите их на небольшие пучки.",
+        "Нарежьте сладкий картофель ломтиками шириной 1 см, замочите в воде и нагрейте в микроволновой печи (600 Вт) в течение 4 минут. (Если большой, разрежьте на полумесяцы)",
+        "Насыпьте в кастрюлю «Вкусный суп набэ из бульона из гребешков и моллюсков» и поставьте его на огонь. Когда дело дойдет до кипения, добавьте лосось, смесь морепродуктов и другие ингредиенты, кроме мизуны, и готовьте.",
+        "Когда огонь погаснет, добавьте остальные ингредиенты и прогрейте, затем добавьте мизуну и слегка тушите.",
+        "[Рекомендуемое завершение]",
+        "В оставшуюся кастрюлю супа (около 400 мл) добавьте спагетти для салата и прогрейте согласно инструкции. Когда он станет мягким, добавьте молоко и доведите до кипения."
+      ],
+      "th": [
+        "หั่นปลาแซลมอนและไก่เป็นชิ้นขนาดพอดีคำ หั่นผักกาดขาวเป็นชิ้นๆ หั่นหัวหอมสีเขียวตามแนวทแยง ตัดมิซูน่าเป็นชิ้นกว้าง 5 ซม. นำก้อนหินออกจากเห็ดเอโนกิ แล้วแยกออกเป็นช่อเล็กๆ",
+        "หั่นมันเทศเป็นชิ้นกว้าง 1 ซม. แช่น้ำ แล้วนำไปให้ความร้อนในไมโครเวฟ (600W) เป็นเวลา 4 นาที (ถ้าใหญ่ให้ตัดเป็นพระจันทร์ครึ่งเสี้ยว)",
+        "โรย ``ซุปนาเบะหอยเชลล์และหอยตลับแสนอร่อย'' ลงในหม้อ จากนั้นตั้งไฟ เมื่อเดือด ให้ใส่ปลาแซลมอน ส่วนผสมอาหารทะเล และส่วนผสมอื่นๆ ยกเว้นมิซูน่า แล้วปรุง",
+        "เมื่อไฟผ่านไป ให้ใส่ส่วนผสมที่เหลือและตั้งไฟให้ร้อน จากนั้นจึงใส่มิซูน่าลงไป เป็นอันเสร็จและเคี่ยวเบา ๆ",
+        "[แนะนำจบ]",
+        "เพิ่มสปาเก็ตตี้สำหรับสลัดลงในซุปหม้อที่เหลือ (ประมาณ 400 มล.) และตั้งไฟตามคำแนะนำ เมื่อมันนิ่มให้เติมนมแล้วนำไปต้ม"
+      ],
+      "id": [
+        "Potong salmon dan ayam menjadi potongan-potongan kecil. Potong kubis Cina menjadi beberapa bagian. Iris bawang hijau secara diagonal. Potong mizuna menjadi potongan selebar 5cm. Keluarkan batu dari jamur enoki dan pisahkan menjadi tandan kecil.",
+        "Potong ubi menjadi irisan selebar 1 cm, rendam dalam air, lalu panaskan dalam microwave (600W) selama 4 menit. (Jika besar, potong menjadi setengah bulan)",
+        "Taburkan ``Sup Nabe Kaldu Kerang dan Kerang Lezat'' ke dalam panci dengan baik, lalu nyalakan api. Jika sudah mendidih, masukkan salmon, campuran seafood, dan bahan lain kecuali mizuna, lalu masak.",
+        "Saat api sudah menyala, masukkan sisa bahan dan panaskan, lalu tambahkan mizuna hingga matang dan biarkan mendidih sebentar.",
+        "[Penyelesaian yang disarankan]",
+        "Tambahkan spageti untuk salad ke sisa sup panci (sekitar 400ml) dan panaskan sesuai petunjuk. Jika sudah empuk, tambahkan susu dan didihkan."
+      ],
+      "ms": [
+        "Potong salmon dan ayam menjadi kepingan bersaiz gigitan. Potong kobis Cina menjadi kepingan. Hiris bawang hijau secara menyerong. Potong mizuna kepada kepingan selebar 5cm. Keluarkan batu dari cendawan enoki dan pisahkan kepada tandan kecil.",
+        "Potong ubi keledek menjadi kepingan selebar 1cm, rendam dalam air, dan panaskan dalam ketuhar gelombang mikro (600W) selama 4 minit. (Jika besar, potong separuh bulan)",
+        "Taburkan ``Sup Nabe Stok Kerang dan Kerang Sedap'' ke dalam periuk dengan baik, kemudian letakkan di atas api. Apabila ia mendidih, masukkan salmon, campuran makanan laut, dan bahan-bahan lain kecuali mizuna dan masak.",
+        "Bila api dah masuk, masukkan bahan-bahan lain dan panaskan, kemudian masukkan mizuna hingga habis dan didihkan perlahan.",
+        "[Kemasan yang disyorkan]",
+        "Masukkan spageti untuk salad ke baki sup periuk (kira-kira 400ml) dan panaskan mengikut arahan. Bila dah lembut masukkan susu dan biarkan mendidih."
+      ],
+      "ko": [
+        "연어와 닭고기는 한입 크기로 자른다. 배추는 자쿠 자른다. 긴 파는 대각선으로 자른다. 수채는 5cm 폭으로 자른다. 에노키만은 돌을 떨어뜨려 소방으로 나눈다.",
+        "고구마는 1cm 폭의 윤절로 하고, 물에 살짝 노출되면 전자레인지(600W)로 4분 가열한다. (큰 경우는 반월절로 한다)",
+        "냄비에 \"〆까지 맛있는 갓 갓과 조개 조개이고 냄비 츠유 스트레이트\"를 잘 닦고 넣고 불에 걸린다. 끓인다면 연어와 해산물 믹스, 수채 이외의 재료를 넣고 불을 통과시킨다.",
+        "불이 지나면 나머지 재료를 넣고 불을 통과하고 마무리에 수채를 넣고 가볍게 끓인다.",
+        "【추천〆】",
+        "남은 냄비 가루(약 400ml)에 샐러드용 스파게티를 첨가하고, 표시 시간대로 가열한다. 부드러워지면 우유를 넣고 끓인다."
+      ]
+    }
+  },
+  {
+    "id": "135f0754",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=18915",
+    "source_site": "Mizkan",
+    "title_ja": "炊飯器でローストビーフ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "牛もも肉　ブロック",
+        "amount": "５００ｇ",
+        "name_translated": {
+          "en": "Beef thigh block",
+          "zh_tw": "牛大腿塊",
+          "zh_cn": "牛大腿块",
+          "vi": "Khối đùi bò",
+          "hi": "गोमांस जांघ ब्लॉक",
+          "ru": "Блок говяжьего бедра",
+          "th": "บล็อกต้นขาเนื้อ",
+          "id": "Blok paha sapi",
+          "ms": "Blok paha lembu",
+          "ko": "쇠고기 모모 고기 블록"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%89%9B%E3%82%82%E3%82%82%E8%82%89%E3%80%80%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%89%9B%E3%82%82%E3%82%82%E8%82%89%E3%80%80%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF/?tag="
+      },
+      {
+        "name_ja": "塩・こしょう",
+        "amount": "少々",
+        "name_translated": {
+          "en": "salt and pepper",
+          "zh_tw": "鹽和胡椒",
+          "zh_cn": "盐和胡椒",
+          "vi": "muối và hạt tiêu",
+          "hi": "नमक और काली मिर्च",
+          "ru": "соль и перец",
+          "th": "เกลือและพริกไทย",
+          "id": "garam dan merica",
+          "ms": "garam dan lada sulah",
+          "ko": "소금, 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9%E3%83%BB%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9%E3%83%BB%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "サラダ油",
+        "amount": "小さじ１",
+        "name_translated": {
+          "en": "salad oil",
+          "zh_tw": "沙拉油",
+          "zh_cn": "色拉油",
+          "vi": "dầu trộn salad",
+          "hi": "वनस्पति - तेल",
+          "ru": "салатное масло",
+          "th": "น้ำมันสลัด",
+          "id": "minyak salad",
+          "ms": "minyak salad",
+          "ko": "샐러드 오일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%A9%E3%83%80%E6%B2%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A9%E3%83%80%E6%B2%B9/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽん",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Ajipon",
+          "zh_tw": "味滋康味精",
+          "zh_cn": "味滋康味精",
+          "vi": "Mizkan Ajipon",
+          "hi": "मिज़कान अजिपोन",
+          "ru": "Мизкан Аджипон",
+          "th": "มิซกัน อาจิปอน",
+          "id": "Mizkan Ajipon",
+          "ms": "Mizkan Ajipon",
+          "ko": "미츠칸 미포"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "みりん",
+        "amount": "大さじ２",
+        "name_translated": {
+          "en": "Mirin",
+          "zh_tw": "味醂",
+          "zh_cn": "味醂",
+          "vi": "Mirin",
+          "hi": "मिरिन",
+          "ru": "Мирин",
+          "th": "มิริน",
+          "id": "Mirin",
+          "ms": "Mirin",
+          "ko": "미린"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BF%E3%82%8A%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BF%E3%82%8A%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "たまねぎ",
+        "amount": "１／２個",
+        "name_translated": {
+          "en": "onion",
+          "zh_tw": "洋蔥",
+          "zh_cn": "洋葱",
+          "vi": "củ hành",
+          "hi": "प्याज",
+          "ru": "лук",
+          "th": "หัวหอม",
+          "id": "bawang bombai",
+          "ms": "bawang besar",
+          "ko": "양파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "セロリ",
+        "amount": "１／２本",
+        "name_translated": {
+          "en": "celery",
+          "zh_tw": "芹菜",
+          "zh_cn": "芹菜",
+          "vi": "cần tây",
+          "hi": "अजमोदा",
+          "ru": "сельдерей",
+          "th": "คื่นฉ่าย",
+          "id": "seledri",
+          "ms": "saderi",
+          "ko": "셀러리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%BB%E3%83%AD%E3%83%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%BB%E3%83%AD%E3%83%AA/?tag="
+      },
+      {
+        "name_ja": "にんにく",
+        "amount": "１かけ",
+        "name_translated": {
+          "en": "garlic",
+          "zh_tw": "蒜",
+          "zh_cn": "蒜",
+          "vi": "tỏi",
+          "hi": "लहसुन",
+          "ru": "чеснок",
+          "th": "กระเทียม",
+          "id": "bawang putih",
+          "ms": "bawang putih",
+          "ko": "마늘"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F/?tag="
+      },
+      {
+        "name_ja": "ベビーリーフ",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "baby leaf",
+          "zh_tw": "嬰兒葉",
+          "zh_cn": "婴儿叶",
+          "vi": "lá bé",
+          "hi": "शिशु पत्ता",
+          "ru": "детский листок",
+          "th": "ใบไม้ของทารก",
+          "id": "daun bayi",
+          "ms": "daun bayi",
+          "ko": "아기 잎"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%99%E3%83%93%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%99%E3%83%93%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%95/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "＜調味料＞を作る。野菜はすべてすりおろし、「味ぽん」、みりんと合わせる。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "に漬け込む。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "肉を常温にもどし、フライパンにサラダ油を熱し、漬け汁から出した牛肉の表面を軽く焼き目がつくまで焼き、取り出す。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "につけ汁を入れて、１分ほど沸騰させる。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "５",
+        "amount": "をジッパー付き保存袋に入れて空気を抜いて、ジッパーをしめる。炊飯器に入れて、沸騰したお湯を肉が十分かくれるくらいまでたっぷり入れる。(浮いてきてしまう場合は、小皿などをかぶせ、重しにする。)",
+        "name_translated": {
+          "en": "5",
+          "zh_tw": "5",
+          "zh_cn": "5",
+          "vi": "5",
+          "hi": "5",
+          "ru": "5",
+          "th": "5",
+          "id": "5",
+          "ms": "5",
+          "ko": "5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%95/?tag="
+      },
+      {
+        "name_ja": "６",
+        "amount": "炊飯器のふたを閉めて、保温モードにして、６０分ほど保温する。",
+        "name_translated": {
+          "en": "6",
+          "zh_tw": "6",
+          "zh_cn": "6",
+          "vi": "6",
+          "hi": "6",
+          "ru": "6",
+          "th": "6",
+          "id": "6",
+          "ms": "6",
+          "ko": "6"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%96&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%96/?tag="
+      },
+      {
+        "name_ja": "７",
+        "amount": "肉の中心温度が６３度以上になってから、さらに３０分保温モードで加熱する。",
+        "name_translated": {
+          "en": "7",
+          "zh_tw": "7",
+          "zh_cn": "7",
+          "vi": "7",
+          "hi": "7",
+          "ru": "7",
+          "th": "7",
+          "id": "7",
+          "ms": "7",
+          "ko": "7"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%97/?tag="
+      },
+      {
+        "name_ja": "８",
+        "amount": "にする。皿に盛り、漬け汁とお好みでベビーリーフを添える。",
+        "name_translated": {
+          "en": "8",
+          "zh_tw": "8",
+          "zh_cn": "8",
+          "vi": "8",
+          "hi": "8",
+          "ru": "8",
+          "th": "8",
+          "id": "8",
+          "ms": "8",
+          "ko": "8"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%98&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%98/?tag="
+      }
+    ],
+    "steps_ja": [
+      "＜調味料＞を作る。野菜はすべてすりおろし、「味ぽん」、みりんと合わせる。",
+      "牛肉はフォークなどで数か所刺して、塩・こしょうをしてよくすりこむ。１に漬け込む。",
+      "肉を常温にもどし、フライパンにサラダ油を熱し、漬け汁から出した牛肉の表面を軽く焼き目がつくまで焼き、取り出す。",
+      "につけ汁を入れて、１分ほど沸騰させる。",
+      "と４をジッパー付き保存袋に入れて空気を抜いて、ジッパーをしめる。炊飯器に入れて、沸騰したお湯を肉が十分かくれるくらいまでたっぷり入れる。(浮いてきてしまう場合は、小皿などをかぶせ、重しにする。)",
+      "炊飯器のふたを閉めて、保温モードにして、６０分ほど保温する。",
+      "肉の中心温度が６３度以上になってから、さらに３０分保温モードで加熱する。",
+      "肉の中心温度を測り63℃以上のことを確認して、肉を引き上げ、薄切りにする。皿に盛り、漬け汁とお好みでベビーリーフを添える。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "roast beef in rice cooker",
+      "zh_tw": "電鍋裡烤牛肉",
+      "zh_cn": "电饭锅里烤牛肉",
+      "vi": "thịt bò nướng trong nồi cơm điện",
+      "hi": "चावल कुकर में गोमांस भूनें",
+      "ru": "ростбиф в рисоварке",
+      "th": "เนื้อย่างในหม้อหุงข้าว",
+      "id": "daging sapi panggang di rice cooker",
+      "ms": "daging lembu panggang dalam periuk nasi",
+      "ko": "밥솥에 구운 쇠고기"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Make <seasonings>. Grate all the vegetables and combine with ``Ajipon'' and mirin.",
+        "Prick the beef in several places with a fork and rub well with salt and pepper. Soak in 1.",
+        "Bring the meat back to room temperature, heat salad oil in a frying pan, remove the beef from the marinade and sear the surface until lightly browned, then remove.",
+        "Add the dipping sauce and boil for about 1 minute.",
+        "Put 4 and 4 into a zippered storage bag, remove the air, and close the zipper. Place in a rice cooker and add enough boiling water to cover the meat. (If it floats, cover it with a small plate to weigh it down.)",
+        "Close the lid of the rice cooker, set it to keep warm mode, and keep it warm for about 60 minutes.",
+        "After the center temperature of the meat reaches 63 degrees or higher, heat it in the keep warm mode for an additional 30 minutes.",
+        "Measure the center temperature of the meat and make sure it is above 63 degrees Celsius, then pull the meat out and cut it into thin slices. Arrange on a plate, garnish with dipping sauce and baby leaves if desired."
+      ],
+      "zh_tw": [
+        "製作<調味料>。將所有蔬菜磨碎並與“Ajipon”和味醂混合。",
+        "用叉子在牛肉上刺幾個洞，然後用鹽和胡椒擦勻。浸泡在1中。",
+        "將肉恢復至室溫，在煎鍋中加熱沙拉油，將牛肉從醃料中取出，將表面煎至淺棕色，然後取出。",
+        "加入沾醬，煮約1分鐘。",
+        "將4和4放入有拉鍊的收納袋中，排除空氣，拉上拉鍊。放入電鍋中，加入足夠的沸水蓋住肉。 （如果浮起來了，就用小盤子蓋住，壓一下。）",
+        "蓋上電鍋蓋子，設定為保溫模式，保溫約60分鐘。",
+        "待肉中心溫度達到63度以上後，再保溫30分鐘。",
+        "測量肉的中心溫度，確保其在攝氏63度以上，然後將肉拉出並切成薄片。放在盤子上，如果需要的話可以用蘸醬和嫩葉裝飾。"
+      ],
+      "zh_cn": [
+        "制作<调味料>。将所有蔬菜磨碎并与“Ajipon”和味醂混合。",
+        "用叉子在牛肉上刺几个洞，然后用盐和胡椒擦匀。浸泡在1中。",
+        "将肉恢复至室温，在煎锅中加热色拉油，将牛肉从腌料中取出，将表面煎至浅棕色，然后取出。",
+        "加入蘸酱，煮约1分钟。",
+        "将4和4放入带拉链的收纳袋中，排除空气，拉上拉链。放入电饭锅中，加入足够的开水盖住肉。 （如果浮起来了，就用小盘子盖住，压一下。）",
+        "盖上电饭锅盖子，设置为保温模式，保温60分钟左右。",
+        "待肉中心温度达到63度以上后，再保温30分钟。",
+        "测量肉的中心温度，确保其在63摄氏度以上，然后将肉拉出并切成薄片。放在盘子上，如果需要的话可以用蘸酱和嫩叶装饰。"
+      ],
+      "vi": [
+        "Làm <gia vị>. Nghiền tất cả các loại rau và kết hợp với ``Ajipon'' và mirin.",
+        "Dùng nĩa đâm vào thịt bò ở một vài chỗ và chà xát kỹ với muối và hạt tiêu. Ngâm trong 1.",
+        "Đưa thịt trở về nhiệt độ phòng, đun nóng dầu salad trong chảo rán, lấy thịt bò ra khỏi nước ướp và áp chảo bề mặt cho đến khi chín vàng nhạt rồi vớt ra.",
+        "Thêm nước chấm vào và đun sôi khoảng 1 phút.",
+        "Cho 4 và 4 vào túi bảo quản có khóa kéo, loại bỏ không khí và đóng khóa kéo lại. Cho vào nồi cơm điện và thêm nước sôi vừa đủ ngập thịt. (Nếu nó nổi lên thì dùng một cái đĩa nhỏ đậy lên để đè lên.)",
+        "Đậy nắp nồi cơm điện, đặt ở chế độ giữ ấm và giữ ấm trong khoảng 60 phút.",
+        "Sau khi nhiệt độ trung tâm của thịt đạt 63 độ trở lên, đun nóng ở chế độ giữ ấm thêm 30 phút.",
+        "Đo nhiệt độ trung tâm của thịt và đảm bảo trên 63 độ C, sau đó kéo thịt ra và cắt thành từng lát mỏng. Bày ra đĩa, trang trí thêm nước chấm và lá non nếu muốn."
+      ],
+      "hi": [
+        "<मसाला> बनाएं. सभी सब्जियों को कद्दूकस कर लें और ``अजिपोन'' और मिरिन के साथ मिला लें।",
+        "गोमांस को कई स्थानों पर कांटे से चुभाएं और नमक और काली मिर्च के साथ अच्छी तरह से रगड़ें। 1 में भिगोएँ.",
+        "मांस को कमरे के तापमान पर वापस लाएँ, एक फ्राइंग पैन में सलाद तेल गरम करें, बीफ़ को मैरिनेड से निकालें और सतह को हल्का भूरा होने तक भूनें, फिर हटा दें।",
+        "डिपिंग सॉस डालें और लगभग 1 मिनट तक उबालें।",
+        "4 और 4 को ज़िप वाले स्टोरेज बैग में रखें, हवा हटा दें और ज़िप बंद कर दें। चावल कुकर में रखें और मांस को ढकने के लिए पर्याप्त उबलता पानी डालें। (यदि यह तैरता है, तो इसे तौलने के लिए एक छोटी प्लेट से ढक दें।)",
+        "चावल कुकर का ढक्कन बंद करें, इसे गर्म मोड पर रखें और इसे लगभग 60 मिनट तक गर्म रखें।",
+        "मांस का केंद्रीय तापमान 63 डिग्री या उससे अधिक तक पहुंचने के बाद, इसे अतिरिक्त 30 मिनट के लिए गर्म रखें मोड में गर्म करें।",
+        "मांस के मध्य तापमान को मापें और सुनिश्चित करें कि यह 63 डिग्री सेल्सियस से ऊपर है, फिर मांस को बाहर निकालें और इसे पतले स्लाइस में काट लें। एक प्लेट में रखें, चाहें तो डिपिंग सॉस और बेबी पत्तियों से सजाएँ।"
+      ],
+      "ru": [
+        "Приготовьте <приправы>. Все овощи натереть на терке и соединить с «Аджипоном» и мирином.",
+        "Наколоть говядину вилкой в ​​нескольких местах и ​​хорошо натереть солью и перцем. Замочить 1.",
+        "Доведите мясо до комнатной температуры, нагрейте на сковороде салатное масло, выньте говядину из маринада и обжарьте ее поверхность до легкого подрумянивания, затем вытащите.",
+        "Добавьте соус для макания и варите около 1 минуты.",
+        "Положите 4 и 4 в сумку для хранения на молнии, удалите воздух и застегните молнию. Поместите в рисоварку и добавьте достаточно кипятка, чтобы покрыть мясо. (Если он плавает, накройте его небольшой тарелкой, чтобы придавить.)",
+        "Закройте крышку рисоварки, установите режим поддержания тепла и держите ее в тепле около 60 минут.",
+        "После того, как центральная температура мяса достигнет 63 градусов или выше, прогрейте его в режиме поддержания тепла еще 30 минут.",
+        "Измерьте центральную температуру мяса и убедитесь, что она выше 63 градусов по Цельсию, затем вытащите мясо и нарежьте его тонкими ломтиками. Выложите на тарелку, при желании украсьте соусом для макания и листьями ребенка."
+      ],
+      "th": [
+        "ทำ<เครื่องปรุงรส> ขูดผักทั้งหมดแล้วผสมกับ ``อาจิปอน'' และมิริน",
+        "ใช้ส้อมแทงเนื้อในหลาย ๆ ที่แล้วถูด้วยเกลือและพริกไทย แช่ใน 1.",
+        "นำเนื้อกลับไปที่อุณหภูมิห้อง ตั้งน้ำมันสลัดให้ร้อนในกระทะ นำเนื้อวัวออกจากน้ำดองและทอดจนเป็นสีน้ำตาลเล็กน้อย จากนั้นจึงนำออก",
+        "เพิ่มน้ำจิ้มและต้มประมาณ 1 นาที",
+        "ใส่ 4 และ 4 ลงในถุงซิปล็อค ไล่อากาศออก และปิดซิป วางในหม้อหุงข้าวแล้วเติมน้ำเดือดให้พอท่วมเนื้อ (หากลอยได้ให้คลุมด้วยจานเล็กๆ เพื่อชั่งน้ำหนัก)",
+        "ปิดฝาหม้อหุงข้าว ตั้งเป็นโหมดอุ่น และอุ่นไว้ประมาณ 60 นาที",
+        "หลังจากที่อุณหภูมิตรงกลางของเนื้อถึง 63 องศาหรือสูงกว่า ให้อุ่นในโหมดอุ่นต่ออีก 30 นาที",
+        "วัดอุณหภูมิตรงกลางของเนื้อสัตว์และให้แน่ใจว่าสูงกว่า 63 องศาเซลเซียส จากนั้นดึงเนื้อออกแล้วหั่นเป็นชิ้นบางๆ จัดเรียงบนจาน ตกแต่งด้วยน้ำจิ้มและใบอ่อนหากต้องการ"
+      ],
+      "id": [
+        "Buat <bumbu>. Parut semua sayuran dan kombinasikan dengan ``Ajipon'' dan mirin.",
+        "Tusuk-tusuk daging sapi di beberapa tempat dengan garpu lalu lumuri dengan garam dan merica. Rendam dalam 1.",
+        "Panaskan daging kembali ke suhu ruang, panaskan minyak salad dalam wajan, keluarkan daging dari bumbu marinasi dan bakar permukaannya hingga berwarna kecoklatan, lalu angkat.",
+        "Tambahkan saus celup dan rebus selama sekitar 1 menit.",
+        "Masukkan nomor 4 dan 4 ke dalam kantong penyimpanan berritsleting, keluarkan udaranya, dan tutup ritsletingnya. Masukkan ke dalam rice cooker dan tambahkan air mendidih secukupnya hingga menutupi daging. (Jika mengapung, tutupi dengan piring kecil untuk menimbangnya.)",
+        "Tutup penutup penanak nasi, atur ke mode tetap hangat, dan biarkan tetap hangat selama sekitar 60 menit.",
+        "Setelah suhu tengah daging mencapai 63 derajat atau lebih, panaskan daging dalam mode tetap hangat selama 30 menit lagi.",
+        "Ukur suhu tengah daging dan pastikan di atas 63 derajat Celcius, lalu keluarkan daging dan potong tipis-tipis. Tata di piring, hiasi dengan saus celup dan daun baby jika suka."
+      ],
+      "ms": [
+        "Buat <perasa>. Parut semua sayur dan satukan dengan ``Ajipon'' dan mirin.",
+        "Cucuk daging lembu di beberapa tempat dengan garpu dan gosok dengan garam dan lada. Rendam dalam 1.",
+        "Bawa kembali daging ke suhu bilik, panaskan minyak salad dalam kuali, keluarkan daging lembu dari bahan perapan dan bakar permukaannya sehingga perang sedikit, kemudian angkat.",
+        "Masukkan sos pencicah dan rebus lebih kurang 1 minit.",
+        "Masukkan 4 dan 4 ke dalam beg penyimpanan berzip, keluarkan udara dan tutup zip. Masukkan ke dalam periuk nasi dan masukkan air mendidih secukupnya hingga menutupi daging. (Jika ia terapung, tutup dengan pinggan kecil untuk menimbangnya.)",
+        "Tutup penutup periuk nasi, tetapkan pada mod kekal panas dan biarkan ia hangat selama kira-kira 60 minit.",
+        "Selepas suhu tengah daging mencapai 63 darjah atau lebih tinggi, panaskannya dalam mod simpan panas selama 30 minit tambahan.",
+        "Ukur suhu tengah daging dan pastikan ia melebihi 63 darjah Celsius, kemudian tarik daging keluar dan potong menjadi kepingan nipis. Susun di atas pinggan, hiaskan dengan sos pencicah dan daun bayi jika suka."
+      ],
+      "ko": [
+        "<조미료>를 만든다. 야채는 모두 스리오로시, 「아이폰」, 미림과 합친다.",
+        "쇠고기는 포크 등으로 여러 곳을 찔러 소금과 후추를 해서 잘 푹 끓인다. 1에 담근다.",
+        "고기를 상온으로 되돌려, 프라이팬에 샐러드유를 가열해, 절인 국물로부터 낸 쇠고기의 표면을 가볍게 구워 질 때까지 구워, 꺼낸다.",
+        "국물을 넣고 1 분 정도 끓인다.",
+        "와 4를 지퍼가 있는 보존봉투에 넣어 공기를 빼고, 지퍼를 한다. 밥솥에 넣고 끓는 물을 고기가 충분할 정도로 듬뿍 넣는다. (떠올라 버리는 경우는, 작은 접시 등을 씌워, 무거워 한다.)",
+        "밥솥 뚜껑을 닫고, 보온 모드로 하고, 60분 정도 보온한다.",
+        "고기의 중심 온도가 63도 이상이 된 후, 추가로 30분 보온 모드로 가열한다.",
+        "고기의 중심온도를 측정하여 63℃ 이상을 확인하여 고기를 인상하여 얇게 썬다. 접시에 담아 절인 국물과 취향에 아기 잎을 곁들인다."
+      ]
+    }
   }
 ]

@@ -374708,5 +374708,1046 @@
         "고기의 중심온도를 측정하여 63℃ 이상을 확인하여 고기를 인상하여 얇게 썬다. 접시에 담아 절인 국물과 취향에 아기 잎을 곁들인다."
       ]
     }
+  },
+  {
+    "id": "0a34995a",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=703964",
+    "source_site": "Mizkan",
+    "title_ja": "ゆず塩つみれ鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "つみれ",
+        "amount": "１パック（２００ｇ）",
+        "name_translated": {
+          "en": "Fishball",
+          "zh_tw": "魚丸",
+          "zh_cn": "鱼丸",
+          "vi": "Cá viên",
+          "hi": "मछ्ली की बनी गेंद",
+          "ru": "Рыбный шарик",
+          "th": "ลูกชิ้นปลา",
+          "id": "bola ikan",
+          "ms": "Bebola ikan",
+          "ko": "쓰레기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%BF%E3%82%8C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%BF%E3%82%8C/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "１／８個（正味２５０ｇ）",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "長ねぎ",
+        "amount": "１本（正味１００ｇ）",
+        "name_translated": {
+          "en": "green onion",
+          "zh_tw": "蔥",
+          "zh_cn": "葱",
+          "vi": "hành lá",
+          "hi": "हरी प्याज",
+          "ru": "зеленый лук",
+          "th": "หัวหอมสีเขียว",
+          "id": "bawang hijau",
+          "ms": "bawang hijau",
+          "ko": "장파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%95%B7%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%95%B7%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "１／３本（正味５０ｇ）",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "水菜",
+        "amount": "１／４袋（正味４０ｇ）",
+        "name_translated": {
+          "en": "Mizuna",
+          "zh_tw": "水菜",
+          "zh_cn": "水菜",
+          "vi": "mizuna",
+          "hi": "मिज़ुना",
+          "ru": "Мизуна",
+          "th": "มิซูน่า",
+          "id": "Mizuna",
+          "ms": "Mizuna",
+          "ko": "수채"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "えのきだけ",
+        "amount": "小１パック（正味１００ｇ）",
+        "name_translated": {
+          "en": "Only enoki mushrooms",
+          "zh_tw": "限金針菇",
+          "zh_cn": "仅限金针菇",
+          "vi": "Chỉ có nấm kim châm",
+          "hi": "केवल एनोकी मशरूम",
+          "ru": "Только грибы эноки",
+          "th": "เฉพาะเห็ดเอโนกิเท่านั้น",
+          "id": "Hanya jamur enoki",
+          "ms": "Hanya cendawan enoki",
+          "ko": "에노키만"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%88%E3%81%AE%E3%81%8D%E3%81%A0%E3%81%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%88%E3%81%AE%E3%81%8D%E3%81%A0%E3%81%91/?tag="
+      },
+      {
+        "name_ja": "豆腐",
+        "amount": "１／２丁（１５０ｇ）",
+        "name_translated": {
+          "en": "Tofu",
+          "zh_tw": "豆腐",
+          "zh_cn": "豆腐",
+          "vi": "Đậu phụ",
+          "hi": "टोफू",
+          "ru": "Тофу",
+          "th": "เต้าหู้",
+          "id": "Tahu",
+          "ms": "tauhu",
+          "ko": "두부"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%86%E8%85%90&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%86%E8%85%90/?tag="
+      },
+      {
+        "name_ja": "白身魚　(切り身)",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "White fish (fillet)",
+          "zh_tw": "白魚（魚片）",
+          "zh_cn": "白鱼（鱼片）",
+          "vi": "Cá trắng (phi lê)",
+          "hi": "सफेद मछली (पट्टिका)",
+          "ru": "Белая рыба (филе)",
+          "th": "ปลาเนื้อขาว (เนื้อ)",
+          "id": "Ikan putih (fillet)",
+          "ms": "Ikan putih (fillet)",
+          "ko": "흰살 생선(필레)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%BA%AB%E9%AD%9A%E3%80%80%28%E5%88%87%E3%82%8A%E8%BA%AB%29&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%BA%AB%E9%AD%9A%E3%80%80%28%E5%88%87%E3%82%8A%E8%BA%AB%29/?tag="
+      },
+      {
+        "name_ja": "〆まで美味しい　ゆず塩鍋つゆ　ストレート",
+        "amount": "１袋",
+        "name_translated": {
+          "en": "Delicious until the end - Yuzu Salt Pot Soup - Straight",
+          "zh_tw": "美味到最後 - 柚子鹽鍋湯 - 直飲",
+          "zh_cn": "美味到最后 - 柚子盐锅汤 - 直饮",
+          "vi": "Ngon đến cùng - Canh nồi muối Yuzu - Thẳng",
+          "hi": "अंत तक स्वादिष्ट - युज़ू साल्ट पॉट सूप - सीधा",
+          "ru": "Вкусно до конца - Суп Юдзу в соленой кастрюле - Прямой",
+          "th": "อร่อยจนจบ - ซุปหม้อเกลือยูซุ - เส้นตรง",
+          "id": "Lezat sampai habis - Sup Pot Garam Yuzu - Lurus",
+          "ms": "Sedap sampai habis - Sup Periuk Garam Yuzu - Lurus",
+          "ko": "〆까지 맛있는 유자 소금 냄비 츠유 스트레이트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%82%86%E3%81%9A%E5%A1%A9%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E3%82%86%E3%81%9A%E5%A1%A9%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。水菜は５ｃｍ幅に切る。えのきだけは石づきを落として小房に分ける。豆腐は一口大に切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋に「〆まで美味しい　ゆず塩鍋つゆ　ストレート」をよくふってから入れて火にかける。煮立ったら、水菜以外の具材を入れて火を通す。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "最後に水菜を入れて、軽く煮る。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "白菜は一口大に切る。長ねぎは斜め切りにする。にんじんは短冊切りにする。水菜は５ｃｍ幅に切る。えのきだけは石づきを落として小房に分ける。豆腐は一口大に切る。",
+      "鍋に「〆まで美味しい　ゆず塩鍋つゆ　ストレート」をよくふってから入れて火にかける。煮立ったら、水菜以外の具材を入れて火を通す。",
+      "最後に水菜を入れて、軽く煮る。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Yuzu salt fishball hotpot",
+      "zh_tw": "柚子鹽魚丸火鍋",
+      "zh_cn": "柚子盐鱼丸火锅",
+      "vi": "Lẩu cá viên muối Yuzu",
+      "hi": "युज़ु नमक फिशबॉल हॉटपॉट",
+      "ru": "Тушеное мясо с рыбными шариками из соли Юдзу",
+      "th": "หม้อไฟลูกชิ้นปลาเกลือยูซุ",
+      "id": "Hotpot bakso ikan garam Yuzu",
+      "ms": "Hotpot bebola ikan garam Yuzu",
+      "ko": "유자 소금 쓰미레 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the Chinese cabbage into bite-sized pieces. Slice the green onions diagonally. Cut carrots into strips. Cut mizuna into 5cm wide pieces. Remove the stones from the enoki mushrooms and separate them into small bunches. Cut tofu into bite-sized pieces.",
+        "Sprinkle the ``Delicious Yuzu Salt Nabe Tsuyu Straight'' into the pot well, then put it on the fire. When it comes to a boil, add the ingredients except the mizuna and heat through.",
+        "Finally, add the mizuna and simmer gently."
+      ],
+      "zh_tw": [
+        "将大白菜切成一口大小的块。將蔥斜切。將胡蘿蔔切成條。将水菜切成5厘米宽的块。将金针菇中的果核去掉，分成小束。将豆腐切成一口大小的块。",
+        "鍋に「〆まで美味しい　ゆず塩鍋つゆ　ストレート」をよくふってから入れて火にかける。煮立ったら、水菜以外の具材を入れて火を通す。",
+        "最後に水菜を入れて、軽く煮る。"
+      ],
+      "zh_cn": [
+        "将大白菜切成一口大小的块。将葱斜切。将胡萝卜切成条。将水菜切成5厘米宽的块。将金针菇中的果核去掉，分成小束。将豆腐切成一口大小的块。",
+        "将“美味柚子盐火锅酱油”撒入锅中，然后放在火上。煮沸后，加入除水菜以外的原料并加热。",
+        "最后，加入水菜并轻轻煮。"
+      ],
+      "vi": [
+        "Cắt bắp cải Trung Quốc thành miếng vừa ăn. Cắt hành lá theo đường chéo. Cắt cà rốt thành dải. Cắt mizuna thành miếng rộng 5 cm. Loại bỏ những viên đá khỏi nấm kim châm và tách chúng thành từng chùm nhỏ. Cắt đậu phụ thành miếng vừa ăn.",
+        "Rắc ``Muối Yuzu ngon Nabe Tsuyu thẳng'' vào nồi rồi đặt lên bếp lửa. Khi sôi, thêm các nguyên liệu trừ mizuna và đun nóng.",
+        "Cuối cùng, thêm mizuna vào và đun nhỏ lửa."
+      ],
+      "hi": [
+        "चीनी पत्तागोभी को छोटे टुकड़ों में काट लें। हरे प्याज़ को तिरछे काट लें। गाजर को स्ट्रिप्स में काटें। मिजुना को 5 सेमी चौड़े टुकड़ों में काटें। एनोकी मशरूम से गुठलियां हटा दें और उन्हें छोटे-छोटे गुच्छों में अलग कर लें। टोफू को छोटे टुकड़ों में काट लें.",
+        "``स्वादिष्ट युज़ू नमक नाबे त्सुयू स्ट्रेट'' को बर्तन में अच्छी तरह से छिड़कें, फिर इसे आग पर रख दें। जब इसमें उबाल आ जाए, तो मिजुना को छोड़कर अन्य सामग्री डालें और गर्म करें।",
+        "अंत में, मिज़ुना डालें और धीरे से उबालें।"
+      ],
+      "ru": [
+        "Китайскую капусту нарежьте некрупными кусочками. Нарезаем зеленый лук по диагонали. Морковь нарезаем соломкой. Нарежьте мизуну на кусочки шириной 5 см. Удалите косточки из грибов эноки и разделите их на небольшие пучки. Нарезаем тофу небольшими кусочками.",
+        "Посыпьте «Вкусную соль Юдзу Набэ Цую прямо» в кастрюлю и поставьте ее на огонь. Когда дело дойдет до кипения, добавьте ингредиенты, кроме мизуны, и прогрейте.",
+        "Наконец, добавьте мизуну и осторожно тушите."
+      ],
+      "th": [
+        "หั่นผักกาดขาวเป็นชิ้นพอคำ หั่นหัวหอมสีเขียวตามแนวทแยง ตัดแครอทเป็นเส้น ตัดมิซูน่าเป็นชิ้นกว้าง 5 ซม. นำก้อนหินออกจากเห็ดเอโนกิ แล้วแยกออกเป็นช่อเล็กๆ หั่นเต้าหู้เป็นชิ้นขนาดพอดีคำ",
+        "โรย ``นาเบะซึยุตรงเกลือยูซุแสนอร่อย'' ลงในหม้อให้เข้ากัน จากนั้นจึงตั้งไฟ เมื่อเดือด ให้ใส่ส่วนผสมยกเว้นมิซูน่าและตั้งไฟให้ร้อน",
+        "สุดท้ายใส่มิซูน่าลงไปและเคี่ยวเบา ๆ"
+      ],
+      "id": [
+        "Potong sawi putih menjadi potongan-potongan kecil. Iris bawang hijau secara diagonal. Potong wortel menjadi potongan-potongan. Potong mizuna menjadi potongan selebar 5cm. Keluarkan batu dari jamur enoki dan pisahkan menjadi tandan kecil. Potong tahu menjadi potongan-potongan kecil.",
+        "Taburkan ``Lezat Yuzu Garam Nabe Tsuyu Lurus'' ke dalam panci dengan baik, lalu nyalakan api. Jika sudah mendidih, masukkan bahan kecuali mizuna dan panaskan.",
+        "Terakhir, tambahkan mizuna dan biarkan mendidih perlahan."
+      ],
+      "ms": [
+        "Potong kubis Cina menjadi kepingan bersaiz gigitan. Hiris bawang hijau secara menyerong. Potong lobak merah ke dalam jalur. Potong mizuna kepada kepingan selebar 5cm. Keluarkan batu dari cendawan enoki dan pisahkan kepada tandan kecil. Potong tauhu kepada kepingan bersaiz gigitan.",
+        "Taburkan ``Delicious Yuzu Salt Nabe Tsuyu Straight'' ke dalam periuk dengan baik, kemudian letakkan di atas api. Apabila mendidih, masukkan bahan kecuali mizuna dan panaskan.",
+        "Akhir sekali, masukkan mizuna dan renehkan perlahan-lahan."
+      ],
+      "ko": [
+        "배추는 한입 크기로 자른다. 긴 파는 대각선으로 자른다. 당근은 스트립 잘라낸다. 수채는 5cm 폭으로 자른다. 에노키만은 돌을 떨어뜨려 소방으로 나눈다. 두부는 한입 크기로 자른다.",
+        "냄비에 \"〆까지 맛있는 유자 소금 냄비 츠유 스트레이트\"를 잘 넣고 넣고 불에 걸린다. 끓인다면 수채 이외의 재료를 넣고 불을 통과시킨다.",
+        "마지막으로 미즈나를 넣고 가볍게 끓인다."
+      ]
+    }
+  },
+  {
+    "id": "b7ba1c84",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=18033",
+    "source_site": "Mizkan",
+    "title_ja": "ねぎたっぷり　ねぎ塩豚バラ鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "キャベツ",
+        "amount": "１／４個（３００ｇ）",
+        "name_translated": {
+          "en": "cabbage",
+          "zh_tw": "高麗菜",
+          "zh_cn": "卷心菜",
+          "vi": "bắp cải",
+          "hi": "पत्ता गोभी",
+          "ru": "капуста",
+          "th": "กะหล่ำปลี",
+          "id": "kubis",
+          "ms": "kubis",
+          "ko": "양배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84/?tag="
+      },
+      {
+        "name_ja": "長ねぎ",
+        "amount": "２本（３３０ｇ）",
+        "name_translated": {
+          "en": "green onion",
+          "zh_tw": "蔥",
+          "zh_cn": "葱",
+          "vi": "hành lá",
+          "hi": "हरी प्याज",
+          "ru": "зеленый лук",
+          "th": "หัวหอมสีเขียว",
+          "id": "bawang hijau",
+          "ms": "bawang hijau",
+          "ko": "장파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%95%B7%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%95%B7%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "小ねぎ",
+        "amount": "１／２束（５０ｇ）",
+        "name_translated": {
+          "en": "Onion",
+          "zh_tw": "洋蔥",
+          "zh_cn": "洋葱",
+          "vi": "Củ hành",
+          "hi": "प्याज",
+          "ru": "Лук",
+          "th": "หัวหอม",
+          "id": "Bawang bombai",
+          "ms": "Bawang besar",
+          "ko": "소파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%B0%8F%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%B0%8F%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "豚バラ肉　薄切り",
+        "amount": "４００ｇ",
+        "name_translated": {
+          "en": "Thinly sliced ​​pork belly",
+          "zh_tw": "五花肉切成薄片",
+          "zh_cn": "五花肉切成薄片",
+          "vi": "Thịt ba chỉ thái mỏng",
+          "hi": "पतले कटा हुआ सूअर का मांस पेट",
+          "ru": "Тонко нарезанная свиная грудинка",
+          "th": "หมูสามชั้นหั่นบางๆ",
+          "id": "Perut babi diiris tipis",
+          "ms": "Perut babi yang dihiris nipis",
+          "ko": "돼지 장미 고기 얇게 썬다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%9A%E3%83%90%E3%83%A9%E8%82%89%E3%80%80%E8%96%84%E5%88%87%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%9A%E3%83%90%E3%83%A9%E8%82%89%E3%80%80%E8%96%84%E5%88%87%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "粗挽き黒こしょう",
+        "amount": "少々",
+        "name_translated": {
+          "en": "coarsely ground black pepper",
+          "zh_tw": "粗磨黑胡椒",
+          "zh_cn": "粗磨黑胡椒",
+          "vi": "hạt tiêu đen xay thô",
+          "hi": "दरदरी पिसी हुई काली मिर्च",
+          "ru": "черный перец грубого помола",
+          "th": "พริกไทยดำป่นหยาบ",
+          "id": "lada hitam yang digiling kasar",
+          "ms": "lada hitam yang dikisar kasar",
+          "ko": "거친 까만 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "にんにく　（薄切り）",
+        "amount": "１片",
+        "name_translated": {
+          "en": "Garlic (thinly sliced)",
+          "zh_tw": "大蒜（切成薄片）",
+          "zh_cn": "大蒜（切成薄片）",
+          "vi": "Tỏi (thái lát mỏng)",
+          "hi": "लहसुन (पतला कटा हुआ)",
+          "ru": "Чеснок (тонко нарезанный)",
+          "th": "กระเทียม (หั่นบาง ๆ )",
+          "id": "Bawang putih (iris tipis)",
+          "ms": "Bawang putih (hiris nipis)",
+          "ko": "마늘 (얇은 조각)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F%E3%80%80%EF%BC%88%E8%96%84%E5%88%87%E3%82%8A%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F%E3%80%80%EF%BC%88%E8%96%84%E5%88%87%E3%82%8A%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "〆まで美味しい　鶏うま塩鍋つゆ　ｽﾄﾚｰﾄ",
+        "amount": "１袋",
+        "name_translated": {
+          "en": "Delicious until the end - Chicken straight with salted hot pot soup",
+          "zh_tw": "〆まで美味しい　鶏うま塩鍋つゆ　ｽﾄﾚｰﾄ",
+          "zh_cn": "美味到最后——鸡肉配咸味火锅汤",
+          "vi": "Ngon đến tận cùng - Lẩu muối gà thẳng",
+          "hi": "अंत तक स्वादिष्ट - नमकीन हॉट पॉट सूप के साथ सीधे चिकन",
+          "ru": "Вкусно до конца - Куриное филе с соленым горячим супом",
+          "th": "อร่อยจนหมด - ไก่ตรงกับซุปหม้อไฟเค็ม",
+          "id": "Lezat sampai habis - Ayam langsung dengan sup hot pot asin",
+          "ms": "Sedap sampai habis - Ayam terus dengan sup periuk api masin",
+          "ko": "까지 맛있는 닭 우마 소금 냄비 츠유 스트레트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E9%B6%8F%E3%81%86%E3%81%BE%E5%A1%A9%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%EF%BD%BD%EF%BE%84%EF%BE%9A%EF%BD%B0%EF%BE%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E3%81%BE%E3%81%A7%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84%E3%80%80%E9%B6%8F%E3%81%86%E3%81%BE%E5%A1%A9%E9%8D%8B%E3%81%A4%E3%82%86%E3%80%80%EF%BD%BD%EF%BE%84%EF%BE%9A%EF%BD%B0%EF%BE%84/?tag="
+      },
+      {
+        "name_ja": "いりごま　（白）",
+        "amount": "大さじ１／２程度",
+        "name_translated": {
+          "en": "Roasted sesame seeds (white)",
+          "zh_tw": "烤芝麻（白）",
+          "zh_cn": "烤芝麻（白）",
+          "vi": "Hạt vừng rang (trắng)",
+          "hi": "भुने हुए तिल (सफेद)",
+          "ru": "Семена кунжута жареные (белые)",
+          "th": "งาคั่ว (สีขาว)",
+          "id": "Biji wijen sangrai (putih)",
+          "ms": "Bijan panggang (putih)",
+          "ko": "이리고마 (흰색)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%84%E3%82%8A%E3%81%94%E3%81%BE%E3%80%80%EF%BC%88%E7%99%BD%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%84%E3%82%8A%E3%81%94%E3%81%BE%E3%80%80%EF%BC%88%E7%99%BD%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "ミツカン　味ぽん",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "Mizkan Ajipon",
+          "zh_tw": "ミツカン　味ぽん",
+          "zh_cn": "味滋康味精",
+          "vi": "Mizkan Ajipon",
+          "hi": "मिज़कान अजिपोन",
+          "ru": "Мизкан Аджипон",
+          "th": "มิซกัน อาจิปอน",
+          "id": "Mizkan Ajipon",
+          "ms": "Mizkan Ajipon",
+          "ko": "미츠칸 미포"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E5%91%B3%E3%81%BD%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋にキャベツを盛り、その上に豚肉を１枚ずつ並べる。（豚肉が余ったら後で盛るため、重ねて盛らず取っておく）。粗挽き黒こしょうをまんべんなくふる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "の上に覆うようにのせる。余った豚肉をさらに盛り付け、にんにくを散らす。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "に注ぎ、火にかける。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "５",
+        "amount": "の具材が煮えたら、小ねぎを加え、サッと火を通す。仕上げに、粗挽き黒こしょう、いりごまをふる。",
+        "name_translated": {
+          "en": "5",
+          "zh_tw": "5",
+          "zh_cn": "5",
+          "vi": "5",
+          "hi": "5",
+          "ru": "5",
+          "th": "5",
+          "id": "5",
+          "ms": "5",
+          "ko": "5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%95/?tag="
+      }
+    ],
+    "steps_ja": [
+      "キャベツは、ザク切りにする。長ねぎ、小ねぎは、小口切りにする。",
+      "鍋にキャベツを盛り、その上に豚肉を１枚ずつ並べる。（豚肉が余ったら後で盛るため、重ねて盛らず取っておく）。粗挽き黒こしょうをまんべんなくふる。",
+      "長ねぎを２の上に覆うようにのせる。余った豚肉をさらに盛り付け、にんにくを散らす。",
+      "「〆まで美味しい　鶏うま塩鍋つゆ　ｽﾄﾚｰﾄ」を３に注ぎ、火にかける。",
+      "の具材が煮えたら、小ねぎを加え、サッと火を通す。仕上げに、粗挽き黒こしょう、いりごまをふる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Lots of green onions, salted pork belly hotpot",
+      "zh_tw": "ねぎたっぷり　ねぎ塩豚バラ鍋",
+      "zh_cn": "好多葱，咸五花肉火锅",
+      "vi": "Lẩu nhiều hành, ba chỉ muối",
+      "hi": "ढेर सारा हरा प्याज, नमकीन पोर्क बेली हॉटपॉट",
+      "ru": "Много зеленого лука, тушеное мясо с соленой свиной грудинкой.",
+      "th": "ต้นหอมเยอะๆ หม้อไฟหมูสามชั้นเค็ม",
+      "id": "Banyak daun bawang, hotpot perut babi asin",
+      "ms": "Bawang hijau banyak, hotpot perut babi masin",
+      "ko": "파 듬뿍 양파 소금 돼지 장미 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the cabbage into chunks. Cut the green onions and small onions into small pieces.",
+        "Arrange the cabbage in a pot and arrange the pork pieces one by one on top. (If you have leftover pork, set it aside to serve later.) Sprinkle evenly with coarsely ground black pepper.",
+        "Place the green onions on top of 2 to cover. Top with more leftover pork and sprinkle with garlic.",
+        "Pour ``Delicious until the end - delicious chicken salted hot pot soup straight'' into Step 3 and heat it.",
+        "When the ingredients are boiled, add the small onions and cook quickly. To finish, sprinkle with coarsely ground black pepper and toasted sesame seeds."
+      ],
+      "zh_tw": [
+        "將高麗菜切成塊狀。將蔥和小洋蔥切成小塊。",
+        "將高麗菜放入鍋中，將豬肉片一顆一顆地放在上面。 （如果你有剩餘的豬肉，請將其放在一邊稍後食用。）均勻地撒上粗磨的黑胡椒。",
+        "將蔥放在 2 的頂部以覆蓋。上面放更多剩下的猪肉，撒上大蒜。",
+        "將「美味到最後-美味的鹽雞火鍋湯」倒入步驟3中加熱。",
+        "當原料煮沸時，加入小洋蔥，快速煮。最後，撒上粗磨的黑胡椒和烤芝麻。"
+      ],
+      "zh_cn": [
+        "将卷心菜切成块。将大葱和小洋葱切成小块。",
+        "将卷心菜放入锅中，将猪肉片一颗一颗地放在上面。 （如果你有剩下的猪肉，请将其放在一边稍后食用。）均匀地撒上粗磨的黑胡椒。",
+        "将葱放在 2 的顶部以覆盖。上面放更多剩下的猪肉，撒上大蒜。",
+        "将“美味到最后-美味的盐鸡火锅汤”倒入步骤3中加热。",
+        "当原料煮沸时，加入小洋葱，快速煮。最后，撒上粗磨的黑胡椒和烤芝麻。"
+      ],
+      "vi": [
+        "Cắt bắp cải thành khối. Cắt hành lá và hành tây nhỏ thành miếng nhỏ.",
+        "Xếp bắp cải vào nồi và xếp từng miếng thịt lợn lên trên. (Nếu bạn còn dư thịt lợn, hãy để nó sang một bên để dùng sau.) Rắc đều hạt tiêu đen xay thô.",
+        "Đặt hành lá lên trên 2 để che. Đổ thêm thịt lợn còn sót lại lên trên và rắc tỏi.",
+        "Đổ thẳng ``Ngon đến hết - Lẩu gà muối thơm ngon'' vào Bước 3 và đun nóng.",
+        "Khi các nguyên liệu đã sôi thì cho hành tây nhỏ vào xào nhanh tay. Để hoàn tất, rắc hạt tiêu đen xay thô và hạt mè rang."
+      ],
+      "hi": [
+        "पत्तागोभी को टुकड़ों में काट लीजिये. हरे प्याज़ और छोटे प्याज़ को छोटे छोटे टुकड़ों में काट लीजिये.",
+        "गोभी को एक बर्तन में रखें और उसके ऊपर सूअर के मांस के टुकड़ों को एक-एक करके रखें। (यदि आपके पास सूअर का मांस बचा हुआ है, तो इसे बाद में परोसने के लिए अलग रख दें।) समान रूप से दरदरी पिसी हुई काली मिर्च छिड़कें।",
+        "हरे प्याज़ को ढकने के लिए 2 के ऊपर रखें। ऊपर से अधिक बचा हुआ सूअर का मांस डालें और लहसुन छिड़कें।",
+        "``अंत तक स्वादिष्ट - स्वादिष्ट चिकन नमकीन हॉट पॉट सूप सीधे'' चरण 3 में डालें और इसे गर्म करें।",
+        "जब सामग्री उबल जाए तो इसमें छोटे प्याज डालें और जल्दी से पकाएं। ख़त्म करने के लिए, दरदरी पिसी हुई काली मिर्च और भुने हुए तिल छिड़कें।"
+      ],
+      "ru": [
+        "Капусту нарезаем кусочками. Зеленый лук и мелкий лук нарезаем небольшими кусочками.",
+        "Выложите капусту в кастрюлю и сверху по одному разложите кусочки свинины. (Если у вас остались остатки свинины, отложите их и подавайте позже.) Равномерно посыпьте крупномолотым черным перцем.",
+        "Положите зеленый лук поверх 2 штук, чтобы он покрылся. Сверху выложите остатки свинины и посыпьте чесноком.",
+        "Налейте «Вкусно до конца — вкусный куриный соленый горячий суп в горшочке» прямо в Шаг 3 и нагрейте.",
+        "Когда ингредиенты закипят, добавьте небольшой лук и быстро готовьте. В завершение посыпьте крупномолотым черным перцем и поджаренными семенами кунжута."
+      ],
+      "th": [
+        "หั่นกะหล่ำปลีเป็นชิ้น หั่นหัวหอมสีเขียวและหัวหอมเล็กเป็นชิ้นเล็ก ๆ",
+        "จัดเรียงกะหล่ำปลีลงในหม้อและจัดเรียงชิ้นหมูไว้ด้านบนทีละชิ้น (ถ้าคุณมีเนื้อหมูเหลือ ให้พักไว้เสิร์ฟทีหลัง) โรยพริกไทยดำป่นหยาบๆ ให้เท่าๆ กัน",
+        "วางหัวหอมสีเขียวไว้ด้านบนของ 2 เพื่อปกปิด โรยหน้าด้วยหมูที่เหลือและโรยด้วยกระเทียม",
+        "เท ``อร่อยจนหมด - ซุปไก่หม้อไฟเค็มแสนอร่อย'' ลงในขั้นตอนที่ 3 แล้วตั้งไฟให้ร้อน",
+        "เมื่อส่วนผสมเดือดแล้ว ให้ใส่หัวหอมเล็กๆ แล้วปรุงอย่างรวดเร็ว เสร็จแล้วโรยด้วยพริกไทยดำป่นหยาบและงาคั่ว"
+      ],
+      "id": [
+        "Potong kubis menjadi beberapa bagian. Potong daun bawang dan bawang bombay kecil menjadi potongan-potongan kecil.",
+        "Susun kubis dalam panci dan susun potongan daging babi satu per satu di atasnya. (Jika Anda memiliki sisa daging babi, sisihkan untuk disajikan nanti.) Taburi secara merata dengan lada hitam yang digiling kasar.",
+        "Tempatkan bawang hijau di atas 2 untuk menutupi. Taburi dengan sisa daging babi dan taburi dengan bawang putih.",
+        "Tuangkan ``Lezat sampai akhir - sup hot pot ayam asin yang lezat langsung'' ke dalam Langkah 3 dan panaskan.",
+        "Jika bahan sudah mendidih, masukkan bawang bombay kecil dan masak cepat. Terakhir, taburi dengan lada hitam yang digiling kasar dan biji wijen sangrai."
+      ],
+      "ms": [
+        "Potong kubis menjadi kepingan. Potong bawang hijau dan bawang kecil menjadi kepingan kecil.",
+        "Susun kobis dalam periuk dan susun potongan daging babi satu persatu di atas. (Jika anda mempunyai lebihan daging babi, ketepikan untuk dihidangkan kemudian.) Taburkan rata dengan lada hitam yang dikisar kasar.",
+        "Letakkan bawang hijau di atas 2 untuk menutup. Teratas dengan lebihan daging babi dan taburkan dengan bawang putih.",
+        "Tuangkan ``Lazat sehingga habis - sup periuk panas masin ayam yang lazat terus'' ke dalam Langkah 3 dan panaskan.",
+        "Bila bahan dah mendidih, masukkan bawang kecil dan masak cepat. Untuk selesai, taburkan lada hitam yang dikisar kasar dan bijan yang telah dibakar."
+      ],
+      "ko": [
+        "양배추는 자쿠 자른다. 긴 양파, 양파는 작게 자른다.",
+        "냄비에 양배추를 담고 그 위에 돼지고기를 1장씩 늘어놓는다. (돼지 고기가 남으면 나중에 담기 때문에, 겹쳐서 담지 않고 취해 둔다). 거친 흑검을 골고루 흔든다.",
+        "긴 파를 2 위에 덮도록 얹는다. 남은 돼지고기를 더 담아 마늘을 뿌린다.",
+        "「〆까지 맛있는 닭 우마 소금 냄비 츠유 스트레트」를 3에 붓고 불에 걸린다.",
+        "재료가 끓인다면, 양파를 넣고 얼른 불을 통과시킨다. 마무리에, 거칠게 까만 후추, 이리참깨를 친다."
+      ]
+    }
+  },
+  {
+    "id": "e90501af",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=20209",
+    "source_site": "Mizkan",
+    "title_ja": "コク旨スペアリブ煮込み",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "豚スペアリブ",
+        "amount": "４本（２００ｇ）",
+        "name_translated": {
+          "en": "pork spare ribs",
+          "zh_tw": "豬排骨",
+          "zh_cn": "猪排骨",
+          "vi": "sườn lợn dự phòng",
+          "hi": "सूअर के मांस की अतिरिक्त पसलियाँ",
+          "ru": "свиные ребрышки",
+          "th": "ซี่โครงหมู",
+          "id": "iga babi",
+          "ms": "tulang rusuk babi",
+          "ko": "돼지 예비 갈비"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%9A%E3%82%B9%E3%83%9A%E3%82%A2%E3%83%AA%E3%83%96&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%9A%E3%82%B9%E3%83%9A%E3%82%A2%E3%83%AA%E3%83%96/?tag="
+      },
+      {
+        "name_ja": "塩・こしょう",
+        "amount": "少々",
+        "name_translated": {
+          "en": "salt and pepper",
+          "zh_tw": "鹽和胡椒",
+          "zh_cn": "盐和胡椒",
+          "vi": "muối và hạt tiêu",
+          "hi": "नमक और काली मिर्च",
+          "ru": "соль и перец",
+          "th": "เกลือและพริกไทย",
+          "id": "garam dan merica",
+          "ms": "garam dan lada sulah",
+          "ko": "소금, 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9%E3%83%BB%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9%E3%83%BB%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "ミツカン　カンタン酢",
+        "amount": "５０ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Kantan Vinegar",
+          "zh_tw": "ミツカン　カンタン酢",
+          "zh_cn": "味滋康甘丹醋",
+          "vi": "Giấm Mizkan Kantan",
+          "hi": "मिज़कान कंटन सिरका",
+          "ru": "Мизкан Кантанский уксус",
+          "th": "น้ำส้มสายชูมิซกัน กันตัน",
+          "id": "Cuka Mizkan Kantan",
+          "ms": "Cuka Mizkan Kantan",
+          "ko": "미츠칸 칸탄초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "しょうゆ",
+        "amount": "大さじ１",
+        "name_translated": {
+          "en": "soy sauce",
+          "zh_tw": "醬油",
+          "zh_cn": "酱油",
+          "vi": "nước tương",
+          "hi": "सोया सॉस",
+          "ru": "соевый соус",
+          "th": "ซอสถั่วเหลือง",
+          "id": "kecap",
+          "ms": "kicap",
+          "ko": "간장"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%97%E3%82%87%E3%81%86%E3%82%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%97%E3%82%87%E3%81%86%E3%82%86/?tag="
+      },
+      {
+        "name_ja": "水",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "water",
+          "zh_tw": "水",
+          "zh_cn": "水",
+          "vi": "Nước",
+          "hi": "पानी",
+          "ru": "вода",
+          "th": "น้ำ",
+          "id": "air",
+          "ms": "air",
+          "ko": "물"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4/?tag="
+      },
+      {
+        "name_ja": "にんにく",
+        "amount": "１かけ",
+        "name_translated": {
+          "en": "garlic",
+          "zh_tw": "蒜",
+          "zh_cn": "蒜",
+          "vi": "tỏi",
+          "hi": "लहसुन",
+          "ru": "чеснок",
+          "th": "กระเทียม",
+          "id": "bawang putih",
+          "ms": "bawang putih",
+          "ko": "마늘"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%AB%E3%81%8F/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "スペアリブは塩・こしょうをする。にんにくは軽くつぶす。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "フライパンを中火に熱し、スペアリブを焼く。両面にこんがりと焼き色がついたら、＜調味料＞を加えて、落としぶたとふたをして弱火で１５分煮込む。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "ふたと落しぶたを取り、煮汁を煮詰めてスペアリブに煮からめる。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "を器に盛り、＜お好みの付け合わせ＞を添える。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "フライパンで　やわらかチャーシュー",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Tender char siu in a frying pan",
+          "zh_tw": "嫩嫩的叉燒入鍋中煎",
+          "zh_cn": "嫩嫩的叉烧入锅中煎",
+          "vi": "Thịt xá xíu mềm trong chảo rán",
+          "hi": "एक फ्राइंग पैन में टेंडर चार सिउ",
+          "ru": "Нежный чар сиу на сковороде",
+          "th": "ชาชูเนื้อนุ่มในกระทะ",
+          "id": "Char siu empuk di penggorengan",
+          "ms": "char siu lembut dalam kuali",
+          "ko": "프라이팬으로 부드러운 차슈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%91%E3%83%B3%E3%81%A7%E3%80%80%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%83%81%E3%83%A3%E3%83%BC%E3%82%B7%E3%83%A5%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%95%E3%83%A9%E3%82%A4%E3%83%91%E3%83%B3%E3%81%A7%E3%80%80%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%83%81%E3%83%A3%E3%83%BC%E3%82%B7%E3%83%A5%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "パリッとジューシー！なんちゃって北京ダック",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Crispy and juicy! What the heck is Peking duck?",
+          "zh_tw": "酥脆多汁！北京烤鴨到底是什麼？",
+          "zh_cn": "酥脆多汁！北京烤鸭到底是什么？",
+          "vi": "Giòn và ngon ngọt! Vịt Bắc Kinh là cái quái gì vậy?",
+          "hi": "कुरकुरा और रसदार! आख़िर पेकिंग डक क्या है?",
+          "ru": "Хрустящий и сочный! Что такое утка по-пекински?",
+          "th": "กรอบและชุ่มฉ่ำ! เป็ดปักกิ่งคืออะไร?",
+          "id": "Renyah dan juicy! Apa sih bebek Peking itu?",
+          "ms": "Rangup dan juicy! Apa itu itik Peking?",
+          "ko": "파리와 육즙! 뭐야 베이징 오리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%AA%E3%83%83%E3%81%A8%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%BC%EF%BC%81%E3%81%AA%E3%82%93%E3%81%A1%E3%82%83%E3%81%A3%E3%81%A6%E5%8C%97%E4%BA%AC%E3%83%80%E3%83%83%E3%82%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%91%E3%83%AA%E3%83%83%E3%81%A8%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%BC%EF%BC%81%E3%81%AA%E3%82%93%E3%81%A1%E3%82%83%E3%81%A3%E3%81%A6%E5%8C%97%E4%BA%AC%E3%83%80%E3%83%83%E3%82%AF/?tag="
+      },
+      {
+        "name_ja": "炊飯器でローストビーフ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "roast beef in rice cooker",
+          "zh_tw": "炊飯器でローストビーフ",
+          "zh_cn": "电饭锅里烤牛肉",
+          "vi": "thịt bò nướng trong nồi cơm điện",
+          "hi": "चावल कुकर में गोमांस भूनें",
+          "ru": "ростбиф в рисоварке",
+          "th": "เนื้อย่างในหม้อหุงข้าว",
+          "id": "daging sapi panggang di rice cooker",
+          "ms": "daging lembu panggang dalam periuk nasi",
+          "ko": "밥솥에 구운 쇠고기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%82%8A%E9%A3%AF%E5%99%A8%E3%81%A7%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%82%8A%E9%A3%AF%E5%99%A8%E3%81%A7%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95/?tag="
+      }
+    ],
+    "steps_ja": [
+      "スペアリブは塩・こしょうをする。にんにくは軽くつぶす。",
+      "フライパンを中火に熱し、スペアリブを焼く。両面にこんがりと焼き色がついたら、＜調味料＞を加えて、落としぶたとふたをして弱火で１５分煮込む。",
+      "ふたと落しぶたを取り、煮汁を煮詰めてスペアリブに煮からめる。",
+      "を器に盛り、＜お好みの付け合わせ＞を添える。",
+      "フライパンで　やわらかチャーシュー",
+      "パリッとジューシー！なんちゃって北京ダック",
+      "炊飯器でローストビーフ"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Rich and delicious stew with spare ribs",
+      "zh_tw": "排骨燉得濃鬱可口",
+      "zh_cn": "排骨炖得浓郁可口",
+      "vi": "Món sườn non hầm đậm đà và thơm ngon",
+      "hi": "अतिरिक्त पसलियों के साथ समृद्ध और स्वादिष्ट स्टू",
+      "ru": "Насыщенное и вкусное рагу с ребрышками",
+      "th": "สตูว์ที่เข้มข้นและอร่อยพร้อมซี่โครงหมู",
+      "id": "Rebusan yang kaya dan lezat dengan iga",
+      "ms": "Rebus yang kaya dan lazat dengan tulang rusuk ganti",
+      "ko": "감칠맛 예비 갈비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Season the spare ribs with salt and pepper. Lightly crush the garlic.",
+        "Heat a frying pan to medium heat and fry the spare ribs. When both sides are golden brown, add the seasonings, cover with a dropper and simmer over low heat for 15 minutes.",
+        "Remove the lid and dropper, bring the broth to a boil, and add to the spare ribs.",
+        "Place in a bowl and add <your favorite garnish>.",
+        "Tender char siu in a frying pan",
+        "Crispy and juicy! What the heck is Peking duck?",
+        "roast beef in rice cooker"
+      ],
+      "zh_tw": [
+        "用鹽和胡椒調味排骨。輕輕壓碎大蒜。",
+        "將煎鍋加熱至中火，煎排骨。当两面呈金黄色时，加入调味料，用滴管盖上，小火煮15分钟。",
+        "取下蓋子和滴管，將肉湯煮沸，加入排骨。",
+        "放入碗中並添加<您最喜歡的裝飾>。",
+        "嫩嫩的叉燒入鍋中煎",
+        "酥脆多汁！北京烤鴨到底是什麼？",
+        "電鍋裡烤牛肉"
+      ],
+      "zh_cn": [
+        "用盐和胡椒调味排骨。轻轻压碎大蒜。",
+        "将煎锅加热至中火，煎排骨。当两面呈金黄色时，加入调味料，用滴管盖上，小火煮15分钟。",
+        "取下盖子和滴管，将肉汤煮沸，加入排骨。",
+        "放入碗中并添加<您最喜欢的装饰>。",
+        "嫩嫩的叉烧入锅中煎",
+        "酥脆多汁！北京烤鸭到底是什么？",
+        "电饭锅里烤牛肉"
+      ],
+      "vi": [
+        "Nêm sườn còn lại với muối và hạt tiêu. Băm nhẹ tỏi.",
+        "Làm nóng chảo rán ở lửa vừa và chiên sườn dự phòng. Khi cả hai mặt đều có màu vàng nâu, thêm gia vị, đậy nắp bằng ống nhỏ giọt và đun trên lửa nhỏ trong 15 phút.",
+        "Mở nắp và ống nhỏ giọt, đun sôi nước dùng rồi thêm vào sườn dự phòng.",
+        "Đặt vào tô và thêm <trang trí yêu thích của bạn>.",
+        "Thịt xá xíu mềm trong chảo rán",
+        "Giòn và ngon ngọt! Vịt Bắc Kinh là cái quái gì vậy?",
+        "thịt bò nướng trong nồi cơm điện"
+      ],
+      "hi": [
+        "अतिरिक्त पसलियों पर नमक और काली मिर्च छिड़कें। लहसुन को हल्का सा कुचल लें.",
+        "एक फ्राइंग पैन को मध्यम आंच पर गर्म करें और अतिरिक्त पसलियों को तलें। जब दोनों तरफ से सुनहरा भूरा हो जाए, तो मसाला डालें, ड्रॉपर से ढकें और धीमी आंच पर 15 मिनट तक पकाएं।",
+        "ढक्कन और ड्रॉपर हटा दें, शोरबा को उबाल लें और अतिरिक्त पसलियों में डालें।",
+        "एक कटोरे में रखें और <अपना पसंदीदा गार्निश> डालें।",
+        "एक फ्राइंग पैन में टेंडर चार सिउ",
+        "कुरकुरा और रसदार! आख़िर पेकिंग डक क्या है?",
+        "चावल कुकर में गोमांस भूनें"
+      ],
+      "ru": [
+        "Приправьте ребрышки солью и перцем. Слегка раздавить чеснок.",
+        "Нагрейте сковороду до средней температуры и обжарьте ребрышки. Когда обе стороны станут золотисто-коричневыми, добавьте приправы, накройте крышкой и тушите на слабом огне 15 минут.",
+        "Снимите крышку и капельницу, доведите бульон до кипения и добавьте к ребрам.",
+        "Поместите в миску и добавьте <ваш любимый гарнир>.",
+        "Нежный чар сиу на сковороде",
+        "Хрустящий и сочный! Что такое утка по-пекински?",
+        "ростбиф в рисоварке"
+      ],
+      "th": [
+        "ปรุงรสซี่โครงหมูด้วยเกลือและพริกไทย บดกระเทียมเบา ๆ",
+        "ตั้งกระทะให้ร้อนปานกลางแล้วทอดซี่โครงหมู เมื่อทั้งสองด้านเป็นสีน้ำตาลทอง ให้เติมเครื่องปรุงรส ปิดด้วยหยดและเคี่ยวด้วยไฟอ่อนเป็นเวลา 15 นาที",
+        "เปิดฝาและหลอดหยด นำน้ำซุปไปต้ม แล้วใส่ซี่โครงหมูลงไป",
+        "วางในชามแล้วเติม <เครื่องปรุงที่คุณชื่นชอบ>",
+        "ชาชูเนื้อนุ่มในกระทะ",
+        "กรอบและชุ่มฉ่ำ! เป็ดปักกิ่งคืออะไร?",
+        "เนื้อย่างในหม้อหุงข้าว"
+      ],
+      "id": [
+        "Bumbui iga dengan garam dan merica. Hancurkan sedikit bawang putih.",
+        "Panaskan wajan dengan api sedang dan goreng iga. Saat kedua sisi berwarna coklat keemasan, tambahkan bumbu, tutup dengan pipet dan didihkan dengan api kecil selama 15 menit.",
+        "Buka tutup dan penetesnya, didihkan kaldu, dan tambahkan iga.",
+        "Tempatkan dalam mangkuk dan tambahkan <hiasan favorit Anda>.",
+        "Char siu empuk di penggorengan",
+        "Renyah dan juicy! Apa sih bebek Peking itu?",
+        "daging sapi panggang di rice cooker"
+      ],
+      "ms": [
+        "Perasakan tulang rusuk ganti dengan garam dan lada sulah. Tumbuk sedikit bawang putih.",
+        "Panaskan kuali dengan api sederhana dan goreng tulang rusuk ganti. Apabila kedua-dua bahagian berwarna perang keemasan, masukkan perasa, tutup dengan penitis dan reneh dengan api perlahan selama 15 minit.",
+        "Keluarkan penutup dan penitis, masak sup sehingga mendidih, dan masukkan ke tulang rusuk ganti.",
+        "Letakkan dalam mangkuk dan tambah <hiasan kegemaran anda>.",
+        "char siu lembut dalam kuali",
+        "Rangup dan juicy! Apa itu itik Peking?",
+        "daging lembu panggang dalam periuk nasi"
+      ],
+      "ko": [
+        "예비 갈비는 소금과 후추를 만든다. 마늘은 가볍게 부서진다.",
+        "프라이팬을 중불로 가열하고 예비 갈비를 굽는다. 양면에 녹슬고 구운 색이 붙으면, <조미료>를 더해, 떨어뜨린 돼지와 뚜껑을 하고 약불로 15분 끓인다.",
+        "뚜껑과 떨어뜨리는 돼지를 끓여 삶은 국물을 끓여 스페어 리브에 끓인다.",
+        "을 그릇에 담아 <좋아하는 붙잡음>을 더한다.",
+        "프라이팬으로 부드러운 차슈",
+        "파리와 육즙! 뭐야 베이징 오리",
+        "밥솥에 구운 쇠고기"
+      ]
+    }
   }
 ]

@@ -375749,5 +375749,222 @@
         "밥솥에 구운 쇠고기"
       ]
     }
+  },
+  {
+    "id": "3f9502a1",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=14160",
+    "source_site": "Mizkan",
+    "title_ja": "りんごとキウイのデザートピクルス",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "りんご",
+        "amount": "１／２個",
+        "name_translated": {
+          "en": "apple",
+          "zh_tw": "蘋果",
+          "zh_cn": "苹果",
+          "vi": "quả táo",
+          "hi": "सेब",
+          "ru": "яблоко",
+          "th": "แอปเปิล",
+          "id": "apel",
+          "ms": "epal",
+          "ko": "사과"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%8A%E3%82%93%E3%81%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%8A%E3%82%93%E3%81%94/?tag="
+      },
+      {
+        "name_ja": "キウイフルーツ",
+        "amount": "１個",
+        "name_translated": {
+          "en": "kiwi fruit",
+          "zh_tw": "奇異果",
+          "zh_cn": "猕猴桃",
+          "vi": "quả kiwi",
+          "hi": "कीवी फल",
+          "ru": "киви",
+          "th": "ผลไม้กีวี",
+          "id": "buah kiwi",
+          "ms": "buah kiwi",
+          "ko": "키위 과일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AD%E3%82%A6%E3%82%A4%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AD%E3%82%A6%E3%82%A4%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84/?tag="
+      },
+      {
+        "name_ja": "ブルーベリー",
+        "amount": "１０粒",
+        "name_translated": {
+          "en": "blueberry",
+          "zh_tw": "藍莓",
+          "zh_cn": "蓝莓",
+          "vi": "quả việt quất",
+          "hi": "ब्लूबेरी",
+          "ru": "черника",
+          "th": "บลูเบอร์รี่",
+          "id": "blueberry",
+          "ms": "beri biru",
+          "ko": "블루베리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%AB%E3%83%BC%E3%83%99%E3%83%AA%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%99%E3%83%AA%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "ミツカン　カンタン酢",
+        "amount": "２００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan Kantan Vinegar",
+          "zh_tw": "味滋康甘丹醋",
+          "zh_cn": "味滋康甘丹醋",
+          "vi": "Giấm Mizkan Kantan",
+          "hi": "मिज़कान कंटन सिरका",
+          "ru": "Мизкан Кантанский уксус",
+          "th": "น้ำส้มสายชูมิซกัน กันตัน",
+          "id": "Cuka Mizkan Kantan",
+          "ms": "Cuka Mizkan Kantan",
+          "ko": "미츠칸 칸탄초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "保存容器にりんご、キウイ、ブルーベリーを入れ、「カンタン酢」を注ぐ。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "果物が空気に触れないようにぴったりとラップをはりつけ、一晩冷蔵庫におく。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "りんごはヘタを除き、一口大に切る。キウイは皮をむいて輪切りにする。",
+      "保存容器にりんご、キウイ、ブルーベリーを入れ、「カンタン酢」を注ぐ。",
+      "果物が空気に触れないようにぴったりとラップをはりつけ、一晩冷蔵庫におく。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Apple and kiwi dessert pickles",
+      "zh_tw": "蘋果和奇異果甜點泡菜",
+      "zh_cn": "苹果和猕猴桃甜点泡菜",
+      "vi": "Dưa chua tráng miệng táo và kiwi",
+      "hi": "सेब और कीवी मिठाई का अचार",
+      "ru": "Десертные огурцы из яблок и киви",
+      "th": "ของหวานแอปเปิ้ลและกีวีดอง",
+      "id": "Acar pencuci mulut apel dan kiwi",
+      "ms": "Acar pencuci mulut epal dan kiwi",
+      "ko": "사과와 키위의 디저트 피클"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Remove the stem from the apple and cut into bite-sized pieces. Peel the kiwi and cut into rounds.",
+        "Place apples, kiwi, and blueberries in a storage container and pour in ``simple vinegar.''",
+        "Cover the fruit tightly with plastic wrap to prevent air from coming into contact with it, and place it in the refrigerator overnight."
+      ],
+      "zh_tw": [
+        "把蘋果的莖去掉，切成一口大小的塊狀。將獼猴桃去皮並切成圓形。",
+        "將蘋果、奇異果和藍莓放入儲存容器中，然後倒入「簡單的醋」。",
+        "用保鮮膜蓋​​緊水果，防止空氣與其接觸，然後將其放入冰箱過夜。"
+      ],
+      "zh_cn": [
+        "把苹果的茎去掉，切成一口大小的块。将猕猴桃去皮并切成圆形。",
+        "将苹果、猕猴桃和蓝莓放入储存容器中，然后倒入“简单的醋”。",
+        "用保鲜膜盖紧水果，防止空气与其接触，然后将其放入冰箱过夜。"
+      ],
+      "vi": [
+        "Loại bỏ cuống táo và cắt thành miếng vừa ăn. Gọt vỏ kiwi và cắt thành từng miếng tròn.",
+        "Đặt táo, kiwi và quả việt quất vào hộp bảo quản và đổ giấm đơn giản vào.",
+        "Dùng màng bọc thực phẩm bọc kín trái cây để không khí tiếp xúc với trái cây rồi cho vào tủ lạnh qua đêm."
+      ],
+      "hi": [
+        "सेब का डंठल हटा दें और छोटे टुकड़ों में काट लें। कीवी को छीलकर गोल आकार में काट लीजिए.",
+        "सेब, कीवी और ब्लूबेरी को एक भंडारण कंटेनर में रखें और ``साधारण सिरका'' डालें।",
+        "फल को हवा के संपर्क में आने से रोकने के लिए फल को प्लास्टिक रैप से कसकर ढक दें और रात भर रेफ्रिजरेटर में रख दें।"
+      ],
+      "ru": [
+        "У яблока удалите плодоножку и нарежьте его небольшими кусочками. Киви очистите и нарежьте кружочками.",
+        "Поместите яблоки, киви и чернику в контейнер для хранения и залейте «простым уксусом».",
+        "Плотно накройте фрукты полиэтиленовой пленкой, чтобы предотвратить попадание на них воздуха, и поставьте на ночь в холодильник."
+      ],
+      "th": [
+        "เอาก้านออกจากแอปเปิ้ลแล้วหั่นเป็นชิ้นขนาดพอดีคำ ปอกกีวีแล้วหั่นเป็นวงกลม",
+        "ใส่แอปเปิ้ล กีวี และบลูเบอร์รี่ลงในภาชนะและเท ``น้ำส้มสายชูธรรมดา''",
+        "ปิดฝาผลไม้ให้แน่นด้วยแรปพลาสติกเพื่อป้องกันไม่ให้อากาศสัมผัสกับผลไม้ และนำไปแช่ในตู้เย็นข้ามคืน"
+      ],
+      "id": [
+        "Buang batang apel dan potong-potong seukuran sekali gigit. Kupas kiwi dan potong bulat.",
+        "Tempatkan apel, kiwi, dan blueberry dalam wadah penyimpanan dan tuangkan ``cuka sederhana.''",
+        "Tutup rapat buah dengan bungkus plastik agar udara tidak bersentuhan dengannya, dan masukkan ke dalam lemari es semalaman."
+      ],
+      "ms": [
+        "Keluarkan batang dari epal dan potong menjadi kepingan bersaiz gigitan. Kupas kiwi dan potong bulat.",
+        "Letakkan epal, kiwi dan beri biru dalam bekas simpanan dan tuangkan ``cuka ringkas.''",
+        "Tutup buah dengan ketat dengan bungkus plastik untuk mengelakkan udara bersentuhan dengannya, dan letakkan di dalam peti sejuk semalaman."
+      ],
+      "ko": [
+        "사과는 헤타를 제외하고 한입 크기로 자른다. 키위는 껍질을 벗기고 둥글게 한다.",
+        "보존 용기에 사과, 키위, 블루베리를 넣고 \"간단 식초\"를 붓는다.",
+        "과일이 공기에 닿지 않도록 딱 랩을 붙이고 밤새 냉장고에 둔다."
+      ]
+    }
   }
 ]

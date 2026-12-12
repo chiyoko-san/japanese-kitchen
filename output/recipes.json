@@ -378176,5 +378176,301 @@
         "밥솥에 구운 쇠고기"
       ]
     }
+  },
+  {
+    "id": "1750ac09",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=24324",
+    "source_site": "Mizkan",
+    "title_ja": "四川式ごま担々のメキシカンチーズ鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "ウインナー",
+        "amount": "８本",
+        "name_translated": {
+          "en": "Wiener",
+          "zh_tw": "維納",
+          "zh_cn": "维纳",
+          "vi": "Wiener",
+          "hi": "वीनर",
+          "ru": "Винер",
+          "th": "วีเนอร์",
+          "id": "Sosis",
+          "ms": "Wiener",
+          "ko": "윈너"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A6%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "トマト",
+        "amount": "２００ｇ",
+        "name_translated": {
+          "en": "tomato",
+          "zh_tw": "番茄",
+          "zh_cn": "番茄",
+          "vi": "cà chua",
+          "hi": "टमाटर",
+          "ru": "помидор",
+          "th": "มะเขือเทศ",
+          "id": "tomat",
+          "ms": "tomato",
+          "ko": "토마토"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%9E%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%88%E3%83%9E%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "黄パプリカ",
+        "amount": "１個",
+        "name_translated": {
+          "en": "yellow paprika",
+          "zh_tw": "黃辣椒粉",
+          "zh_cn": "黄辣椒粉",
+          "vi": "ớt bột màu vàng",
+          "hi": "पीला लाल शिमला मिर्च",
+          "ru": "желтая паприка",
+          "th": "พริกหยวกสีเหลือง",
+          "id": "paprika kuning",
+          "ms": "paprika kuning",
+          "ko": "노란 파프리카"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%BB%84%E3%83%91%E3%83%97%E3%83%AA%E3%82%AB&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%BB%84%E3%83%91%E3%83%97%E3%83%AA%E3%82%AB/?tag="
+      },
+      {
+        "name_ja": "たまねぎ",
+        "amount": "１／２個",
+        "name_translated": {
+          "en": "onion",
+          "zh_tw": "洋蔥",
+          "zh_cn": "洋葱",
+          "vi": "củ hành",
+          "hi": "प्याज",
+          "ru": "лук",
+          "th": "หัวหอม",
+          "id": "bawang bombai",
+          "ms": "bawang besar",
+          "ko": "양파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "じゃがいも",
+        "amount": "１個",
+        "name_translated": {
+          "en": "potato",
+          "zh_tw": "馬鈴薯",
+          "zh_cn": "土豆",
+          "vi": "khoai tây",
+          "hi": "आलू",
+          "ru": "картофель",
+          "th": "มันฝรั่ง",
+          "id": "kentang",
+          "ms": "kentang",
+          "ko": "감자"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82/?tag="
+      },
+      {
+        "name_ja": "ブラウンマッシュルーム",
+        "amount": "６～８個",
+        "name_translated": {
+          "en": "brown mushroom",
+          "zh_tw": "棕色蘑菇",
+          "zh_cn": "棕色蘑菇",
+          "vi": "nấm nâu",
+          "hi": "भूरा मशरूम",
+          "ru": "коричневый гриб",
+          "th": "เห็ดสีน้ำตาล",
+          "id": "jamur coklat",
+          "ms": "cendawan coklat",
+          "ko": "브라운 버섯"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%BC%E3%83%A0&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%BC%E3%83%A0/?tag="
+      },
+      {
+        "name_ja": "モッツァレラチーズ",
+        "amount": "１個",
+        "name_translated": {
+          "en": "mozzarella cheese",
+          "zh_tw": "馬蘇里拉起司",
+          "zh_cn": "马苏里拉奶酪",
+          "vi": "phô mai mozzarella",
+          "hi": "मोत्ज़रेला पनीर",
+          "ru": "сыр моцарелла",
+          "th": "มอสซาเรลล่าชีส",
+          "id": "keju mozzarella",
+          "ms": "keju mozzarella",
+          "ko": "모짜렐라 치즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%83%E3%83%84%E3%82%A1%E3%83%AC%E3%83%A9%E3%83%81%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%A2%E3%83%83%E3%83%84%E3%82%A1%E3%83%AC%E3%83%A9%E3%83%81%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "パクチー",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "Coriander",
+          "zh_tw": "香菜",
+          "zh_cn": "香菜",
+          "vi": "rau mùi",
+          "hi": "धनिया",
+          "ru": "Кориандр",
+          "th": "ผักชี",
+          "id": "Ketumbar",
+          "ms": "ketumbar",
+          "ko": "박치"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%91%E3%82%AF%E3%83%81%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%91%E3%82%AF%E3%83%81%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "トルティーヤ",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "tortilla",
+          "zh_tw": "玉米餅",
+          "zh_cn": "玉米饼",
+          "vi": "bánh ngô",
+          "hi": "टॉर्टिला",
+          "ru": "тортилья",
+          "th": "ตอร์ติญ่า",
+          "id": "tortila",
+          "ms": "tortilla",
+          "ko": "토르티야"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%88%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%88%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BC%E3%83%A4/?tag="
+      },
+      {
+        "name_ja": "〆鍋　おとなのおいしさ　手摘み花椒の四川式ごま担々鍋ｽｰﾌﾟ",
+        "amount": "１袋",
+        "name_translated": {
+          "en": "Final Hotpot: Deliciousness for adults: Sichuan-style sesame dandan hotpot soup with hand-picked peppers",
+          "zh_tw": "最後的火鍋：大人的美味：川式芝麻擔擔火鍋湯配手摘辣椒",
+          "zh_cn": "最后的火锅：大人的美味：川式芝麻担担火锅汤配手摘辣椒",
+          "vi": "Lẩu cuối cùng: Món ngon cho người lớn: Lẩu mè dandan kiểu Tứ Xuyên với ớt hái bằng tay",
+          "hi": "अंतिम हॉटपॉट: वयस्कों के लिए स्वादिष्टता: हाथ से चुनी गई मिर्च के साथ सिचुआन शैली का तिल दंडन हॉटपॉट सूप",
+          "ru": "Финальное тушеное мясо: вкусность для взрослых: суп-тушеное мясо дандан с кунжутом по-сычуаньски и собранным вручную перцем.",
+          "th": "Final Hotpot ความอร่อยสำหรับผู้ใหญ่: หม้อไฟงาดันตันสไตล์เสฉวนพร้อมพริกหยวก",
+          "id": "Hotpot Terakhir: Kelezatan untuk orang dewasa: Sup hotpot wijen dandan ala Sichuan dengan paprika pilihan",
+          "ms": "Hotpot Akhir: Keenakan untuk orang dewasa: Sup hotpot dandan bijan gaya Sichuan dengan lada yang dipetik tangan",
+          "ko": "냄비 어른의 맛"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E9%8D%8B%E3%80%80%E3%81%8A%E3%81%A8%E3%81%AA%E3%81%AE%E3%81%8A%E3%81%84%E3%81%97%E3%81%95%E3%80%80%E6%89%8B%E6%91%98%E3%81%BF%E8%8A%B1%E6%A4%92%E3%81%AE%E5%9B%9B%E5%B7%9D%E5%BC%8F%E3%81%94%E3%81%BE%E6%8B%85%E3%80%85%E9%8D%8B%EF%BD%BD%EF%BD%B0%EF%BE%8C%EF%BE%9F&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E9%8D%8B%E3%80%80%E3%81%8A%E3%81%A8%E3%81%AA%E3%81%AE%E3%81%8A%E3%81%84%E3%81%97%E3%81%95%E3%80%80%E6%89%8B%E6%91%98%E3%81%BF%E8%8A%B1%E6%A4%92%E3%81%AE%E5%9B%9B%E5%B7%9D%E5%BC%8F%E3%81%94%E3%81%BE%E6%8B%85%E3%80%85%E9%8D%8B%EF%BD%BD%EF%BD%B0%EF%BE%8C%EF%BE%9F/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "鍋に「〆鍋　おとなのおいしさ　手摘み花椒の四川式ごま担々鍋ｽｰﾌﾟ」をよくふって入れ、火にかける。煮立ったら、ウインナー、トマト、パプリカ、たまねぎ、じゃがいも、ブラウンマッシュルームを入れ、具材に火を通す。最後にモッツァレラチーズを加えて、ひと煮立ちさせて溶かす。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      }
+    ],
+    "steps_ja": [
+      "トマト、パプリカ、たまねぎはくし形切りにする。じゃがいもは乱切りにし、耐熱皿に入れ、ラップをして電子レンジ（６００Ｗ）３分加熱する。ブラウンマッシュルームは食べやすい大きさに切る。モッツァレラチーズは薄切りにする。",
+      "鍋に「〆鍋　おとなのおいしさ　手摘み花椒の四川式ごま担々鍋ｽｰﾌﾟ」をよくふって入れ、火にかける。煮立ったら、ウインナー、トマト、パプリカ、たまねぎ、じゃがいも、ブラウンマッシュルームを入れ、具材に火を通す。最後にモッツァレラチーズを加えて、ひと煮立ちさせて溶かす。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Sichuan style sesame dandan mexican cheese hotpot",
+      "zh_tw": "四川式ごま担々のメキシカンチーズ鍋",
+      "zh_cn": "川味芝麻担担墨西哥芝士火锅",
+      "vi": "Lẩu phô mai mexican vừng dandan kiểu Tứ Xuyên",
+      "hi": "सिचुआन शैली तिल डंडन मैक्सिकन पनीर हॉटपॉट",
+      "ru": "Тушеное мясо с мексиканским сыром и кунжутом дандан по-сычуаньски",
+      "th": "หม้อไฟชีสเม็กซิกันสไตล์เสฉวนดันดัน",
+      "id": "Hotpot keju Meksiko dan wijen ala Sichuan",
+      "ms": "Hotpot keju mexican bijan dandan gaya Sichuan",
+      "ko": "쓰촨 식 참깨의 멕시칸 치즈 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut tomatoes, bell peppers, and onions into wedges. Cut the potatoes into chunks, place in a heat-resistant dish, cover with plastic wrap, and heat in the microwave (600W) for 3 minutes. Cut the brown mushrooms into bite-sized pieces. Slice the mozzarella cheese into thin slices.",
+        "Shake well and add ``Adult Delicious Sichuan-style Sesame Dandan Hot Pot Soup with Hand-Picked Peppers'' to the pot and turn on the heat. When it boils, add sausages, tomatoes, paprika, onions, potatoes, and brown mushrooms, and let the ingredients cook through. Finally, add the mozzarella cheese and bring to a boil to melt."
+      ],
+      "zh_tw": [
+        "將番茄、青椒和洋蔥切成楔形。將馬鈴薯切成塊，放入耐熱盤中，蓋上保鮮膜，放入微波爐（600W）加熱3分鐘。將棕色蘑菇切成一口大小的塊狀。將馬蘇里拉起司切成薄片。",
+        "搖勻，加入“大人美味川式芝麻擔擔火鍋湯”，放入鍋中，開火。當水沸騰時，加入香腸、番茄、辣椒粉、洋蔥、馬鈴薯和棕色蘑菇，讓食材煮透。最後，加入馬蘇里拉起司並煮沸至融化。"
+      ],
+      "zh_cn": [
+        "将西红柿、青椒和洋葱切成楔形。将土豆切成块，放入耐热盘中，盖上保鲜膜，放入微波炉（600W）加热3分钟。将棕色蘑菇切成一口大小的块。将马苏里拉奶酪切成薄片。",
+        "摇匀，加入“大人美味川式芝麻担担火锅汤”，放入锅中，开火。当水沸腾时，加入香肠、西红柿、辣椒粉、洋葱、土豆和棕色蘑菇，让配料煮透。最后，加入马苏里拉奶酪并煮沸至融化。"
+      ],
+      "vi": [
+        "Cắt cà chua, ớt chuông và hành tây thành miếng vuông. Cắt khoai tây thành từng miếng, cho vào đĩa chịu nhiệt, dùng màng bọc thực phẩm bọc lại và hâm nóng trong lò vi sóng (600W) trong 3 phút. Cắt nấm nâu thành miếng vừa ăn. Cắt phô mai mozzarella thành từng lát mỏng.",
+        "Lắc đều và thêm ''Súp Lẩu Mè Dandan kiểu Tứ Xuyên thơm ngon dành cho người lớn với ớt hái bằng tay'' vào nồi rồi bật lửa. Khi sôi, cho xúc xích, cà chua, ớt bột, hành tây, khoai tây và nấm nâu vào rồi đun chín các nguyên liệu. Cuối cùng, cho phô mai mozzarella vào đun sôi cho tan chảy."
+      ],
+      "hi": [
+        "टमाटर, शिमला मिर्च और प्याज को वेजेज में काट लें। आलू को टुकड़ों में काटें, गर्मी प्रतिरोधी डिश में रखें, प्लास्टिक रैप से ढकें और माइक्रोवेव (600W) में 3 मिनट के लिए गर्म करें। भूरे मशरूम को छोटे टुकड़ों में काट लें। मोत्ज़ारेला चीज़ को पतले स्लाइस में काटें।",
+        "अच्छी तरह से हिलाएं और बर्तन में ``हाथ से चुनी हुई मिर्च के साथ वयस्क स्वादिष्ट सिचुआन-शैली तिल डंडन हॉट पॉट सूप'' डालें और आंच चालू कर दें। जब यह उबल जाए तो इसमें सॉसेज, टमाटर, पेपरिका, प्याज, आलू और ब्राउन मशरूम डालें और सामग्री को पकने दें। अंत में, मोत्ज़ारेला चीज़ डालें और पिघलने के लिए उबाल लें।"
+      ],
+      "ru": [
+        "Помидоры, болгарский перец и лук нарезаем дольками. Нарежьте картофель ломтиками, положите в жаропрочную посуду, накройте полиэтиленовой пленкой и разогрейте в микроволновой печи (600 Вт) в течение 3 минут. Нарезаем коричневые грибы небольшими кусочками. Нарезаем сыр моцарелла тонкими ломтиками.",
+        "Хорошо встряхните, добавьте в кастрюлю «Вкусный суп с кунжутом и данданом по-сычуаньски для взрослых и собранным вручную перцем» и включите огонь. Когда он закипит, добавьте колбасы, помидоры, перец, лук, картофель и коричневые грибы и дайте ингредиентам приготовиться. Наконец, добавьте сыр моцарелла и доведите до кипения, чтобы он расплавился."
+      ],
+      "th": [
+        "หั่นมะเขือเทศ พริกหยวก และหัวหอมเป็นชิ้น หั่นมันฝรั่งเป็นชิ้นๆ แล้วใส่ในจานทนความร้อน ปิดด้วยพลาสติกแร็ป แล้วนำไปให้ความร้อนในไมโครเวฟ (600W) เป็นเวลา 3 นาที หั่นเห็ดสีน้ำตาลเป็นชิ้นขนาดพอดีคำ หั่นมอสซาเรลลาชีสเป็นชิ้นบางๆ",
+        "เขย่าขวดให้เข้ากันแล้วเติม ``ซุปหม้อไฟงาดันดันสไตล์เสฉวนสำหรับผู้ใหญ่พร้อมพริกเก็บมือ'' ลงในหม้อแล้วเปิดไฟ เมื่อเดือด ให้ใส่ไส้กรอก มะเขือเทศ ปาปริก้า หัวหอม มันฝรั่ง และเห็ดสีน้ำตาล แล้วปล่อยให้ส่วนผสมสุก สุดท้ายใส่มอสซาเรลลาชีสลงไปและนำไปต้มให้ละลาย"
+      ],
+      "id": [
+        "Potong tomat, paprika, dan bawang bombay menjadi irisan. Potong kentang menjadi beberapa bagian, masukkan ke dalam wadah tahan panas, tutup dengan plastik wrap, dan panaskan dalam microwave (600W) selama 3 menit. Potong jamur coklat menjadi potongan-potongan kecil. Iris keju mozzarella menjadi irisan tipis.",
+        "Kocok rata dan tambahkan ``Sup Hot Pot Wijen Dandan Ala Sichuan Lezat Dewasa dengan Paprika Pilihan Tangan'' ke dalam panci dan nyalakan api. Jika sudah mendidih, masukkan sosis, tomat, paprika, bawang bombay, kentang, dan jamur coklat, lalu biarkan bahan matang. Terakhir, tambahkan keju mozzarella dan didihkan hingga meleleh."
+      ],
+      "ms": [
+        "Potong tomato, lada benggala, dan bawang menjadi kepingan. Potong kentang menjadi kepingan, letakkan dalam pinggan tahan panas, tutup dengan bungkus plastik, dan panaskan dalam ketuhar gelombang mikro (600W) selama 3 minit. Potong cendawan perang menjadi kepingan bersaiz gigitan. Potong keju mozzarella menjadi kepingan nipis.",
+        "Goncang sebati dan masukkan ``Sup Hot Pot Bijan Dandan ala Sichuan Lazat Dewasa dengan Lada Petik Tangan'' ke dalam periuk dan hidupkan api. Apabila mendidih, masukkan sosej, tomato, paprika, bawang, kentang, dan cendawan perang, dan biarkan bahan masak. Akhir sekali, masukkan keju mozzarella dan biarkan mendidih hingga cair."
+      ],
+      "ko": [
+        "토마토, 파프리카, 양파는 빗 모양으로 자른다. 감자를 방해하고 내열 접시에 넣고 랩을 넣고 전자 레인지 (600W) 3 분 동안 가열합니다. 브라운 버섯은 먹기 쉬운 크기로 자른다. 모짜렐라 치즈는 얇게 썬다.",
+        "냄비에 \"〆냄비 어른의 맛\" 손으로 따기 꽃초의 사천식 참깨 담배 냄비 수프\"를 잘 넣고 불에 걸린다. 끓인다면, 윈너, 토마토, 파프리카, 양파, 감자, 브라운 버섯을 넣고 재료에 불을 통한다. 마지막으로 모짜렐라 치즈를 넣고 끓여서 녹인다."
+      ]
+    }
   }
 ]

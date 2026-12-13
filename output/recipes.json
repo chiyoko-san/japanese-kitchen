@@ -378472,5 +378472,886 @@
         "냄비에 \"〆냄비 어른의 맛\" 손으로 따기 꽃초의 사천식 참깨 담배 냄비 수프\"를 잘 넣고 불에 걸린다. 끓인다면, 윈너, 토마토, 파프리카, 양파, 감자, 브라운 버섯을 넣고 재료에 불을 통한다. 마지막으로 모짜렐라 치즈를 넣고 끓여서 녹인다."
       ]
     }
+  },
+  {
+    "id": "73b82242",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/704642/",
+    "source_site": "Ajinomoto",
+    "title_ja": "あんこう鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "エネルギー",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "energy",
+          "zh_tw": "活力",
+          "zh_cn": "活力",
+          "vi": "năng lượng",
+          "hi": "ऊर्जा",
+          "ru": "энергия",
+          "th": "พลังงาน",
+          "id": "energi",
+          "ms": "tenaga",
+          "ko": "에너지"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "307",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "307",
+          "zh_tw": "307",
+          "zh_cn": "307",
+          "vi": "307",
+          "hi": "307",
+          "ru": "307",
+          "th": "307",
+          "id": "307",
+          "ms": "307",
+          "ko": "307"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=307&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/307/?tag="
+      },
+      {
+        "name_ja": "塩分",
+        "amount": "g",
+        "name_translated": {
+          "en": "salt",
+          "zh_tw": "鹽",
+          "zh_cn": "盐",
+          "vi": "muối",
+          "hi": "नमक",
+          "ru": "соль",
+          "th": "เกลือ",
+          "id": "garam",
+          "ms": "garam",
+          "ko": "염분"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9%E5%88%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9%E5%88%86/?tag="
+      },
+      {
+        "name_ja": "4.7",
+        "amount": "g",
+        "name_translated": {
+          "en": "4.7",
+          "zh_tw": "4.7",
+          "zh_cn": "4.7",
+          "vi": "4,7",
+          "hi": "4.7",
+          "ru": "4.7",
+          "th": "4.7",
+          "id": "4.7",
+          "ms": "4.7",
+          "ko": "4.7"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=4.7&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/4.7/?tag="
+      },
+      {
+        "name_ja": "たんぱく質",
+        "amount": "g",
+        "name_translated": {
+          "en": "protein",
+          "zh_tw": "蛋白質",
+          "zh_cn": "蛋白质",
+          "vi": "chất đạm",
+          "hi": "प्रोटीन",
+          "ru": "белок",
+          "th": "โปรตีน",
+          "id": "protein",
+          "ms": "protein",
+          "ko": "단백질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "23.3",
+        "amount": "g",
+        "name_translated": {
+          "en": "23.3",
+          "zh_tw": "23.3",
+          "zh_cn": "23.3",
+          "vi": "23.3",
+          "hi": "23.3",
+          "ru": "23,3",
+          "th": "23.3",
+          "id": "23.3",
+          "ms": "23.3",
+          "ko": "23.3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=23.3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/23.3/?tag="
+      },
+      {
+        "name_ja": "脂質",
+        "amount": "g",
+        "name_translated": {
+          "en": "lipid",
+          "zh_tw": "脂質",
+          "zh_cn": "脂质",
+          "vi": "chất béo",
+          "hi": "लिपिड",
+          "ru": "липид",
+          "th": "ไขมัน",
+          "id": "lipid",
+          "ms": "lipid",
+          "ko": "지질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%84%82%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%84%82%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "15.7",
+        "amount": "g",
+        "name_translated": {
+          "en": "15.7",
+          "zh_tw": "15.7",
+          "zh_cn": "15.7",
+          "vi": "15,7",
+          "hi": "15.7",
+          "ru": "15,7",
+          "th": "15.7",
+          "id": "15.7",
+          "ms": "15.7",
+          "ko": "15.7"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=15.7&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/15.7/?tag="
+      },
+      {
+        "name_ja": "もっと見る",
+        "amount": "適量",
+        "name_translated": {
+          "en": "See more",
+          "zh_tw": "看更多",
+          "zh_cn": "查看更多",
+          "vi": "Xem thêm",
+          "hi": "और देखें",
+          "ru": "Посмотреть больше",
+          "th": "ดูเพิ่มเติม",
+          "id": "Lihat selengkapnya",
+          "ms": "Lihat lagi",
+          "ko": "더 보기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B/?tag="
+      },
+      {
+        "name_ja": "マイレシピにも保存！",
+        "amount": "LINEに保存",
+        "name_translated": {
+          "en": "Save it to my recipes too!",
+          "zh_tw": "マイレシピにも保存！",
+          "zh_cn": "也将它保存到我的食谱中！",
+          "vi": "Lưu nó vào công thức nấu ăn của tôi nữa!",
+          "hi": "इसे मेरे व्यंजनों में भी सहेजें!",
+          "ru": "Сохраняйте и вы в мои рецепты!",
+          "th": "บันทึกลงในสูตรของฉันด้วย!",
+          "id": "Simpan ke resep saya juga!",
+          "ms": "Simpan ke resipi saya juga!",
+          "ko": "마이 레시피에도 저장!"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81/?tag="
+      },
+      {
+        "name_ja": "マイレシピに保存",
+        "amount": "-",
+        "name_translated": {
+          "en": "Save to My Recipe",
+          "zh_tw": "儲存到我的食譜",
+          "zh_cn": "保存到我的食谱",
+          "vi": "Lưu vào Công thức của tôi",
+          "hi": "मेरी रेसिपी में सहेजें",
+          "ru": "Сохранить в мой рецепт",
+          "th": "บันทึกลงในสูตรของฉัน",
+          "id": "Simpan ke Resep Saya",
+          "ms": "Simpan ke Resipi Saya",
+          "ko": "내 조리법에 저장"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98/?tag="
+      },
+      {
+        "name_ja": "リンク",
+        "amount": "外部タブで開く",
+        "name_translated": {
+          "en": "link",
+          "zh_tw": "關聯",
+          "zh_cn": "关联",
+          "vi": "liên kết",
+          "hi": "जोड़ना",
+          "ru": "связь",
+          "th": "ลิงค์",
+          "id": "link",
+          "ms": "pautan",
+          "ko": "링크"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AA%E3%83%B3%E3%82%AF/?tag="
+      },
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "1",
+        "amount": "あんこうは沸騰した湯で１０秒ほど湯引きし、氷水につけてザルに上げ、水気をきる。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/1/?tag="
+      },
+      {
+        "name_ja": "2",
+        "amount": "あんきもは蒸し器で１０分～２５分蒸し、５ｍｍ幅に切る。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/2/?tag="
+      },
+      {
+        "name_ja": "3",
+        "amount": "にする。春菊は根元を切り、長さを３等分に切る。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/3/?tag="
+      },
+      {
+        "name_ja": "4",
+        "amount": "しいたけは石づきを取り、表面に飾り包丁を入れる。えのきだけは根元を切り、大きめにほぐす。ねぎは５ｍｍ幅の斜め切りにし、白菜は５ｃｍ角に切る。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/4/?tag="
+      },
+      {
+        "name_ja": "5",
+        "amount": "焼き豆腐は８等分に切り、しらたきは水で洗い、サッとゆでて５ｃｍ長さに切る。",
+        "name_translated": {
+          "en": "5",
+          "zh_tw": "5",
+          "zh_cn": "5",
+          "vi": "5",
+          "hi": "5",
+          "ru": "5",
+          "th": "5",
+          "id": "5",
+          "ms": "5",
+          "ko": "5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/5/?tag="
+      },
+      {
+        "name_ja": "6",
+        "amount": "土鍋を熱し、（２）のあんきも１／３量を入れ、弱火で丁寧にそぼろ状にからいりする。少し焦げ目がつき、脂が出てきたら、みそを少しずつ加えてさらによくいる。",
+        "name_translated": {
+          "en": "6",
+          "zh_tw": "6",
+          "zh_cn": "6",
+          "vi": "6",
+          "hi": "6",
+          "ru": "6",
+          "th": "6",
+          "id": "6",
+          "ms": "6",
+          "ko": "6"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=6&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/6/?tag="
+      },
+      {
+        "name_ja": "7",
+        "amount": "を加えて味を調える。",
+        "name_translated": {
+          "en": "7",
+          "zh_tw": "7",
+          "zh_cn": "7",
+          "vi": "7",
+          "hi": "7",
+          "ru": "7",
+          "th": "7",
+          "id": "7",
+          "ms": "7",
+          "ko": "7"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=7&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/7/?tag="
+      },
+      {
+        "name_ja": "8",
+        "amount": "にしたにんじん、（４）、（５）を加え、強火にかけ、煮立ったら残りのあんきもを加え、アクを取りながらさらに煮る。",
+        "name_translated": {
+          "en": "8",
+          "zh_tw": "8",
+          "zh_cn": "8",
+          "vi": "8",
+          "hi": "8",
+          "ru": "8",
+          "th": "8",
+          "id": "8",
+          "ms": "8",
+          "ko": "8"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/8/?tag="
+      },
+      {
+        "name_ja": "9",
+        "amount": "具材に火が通ったら、（３）の春菊・飾り用のにんじんを加える。",
+        "name_translated": {
+          "en": "9",
+          "zh_tw": "9",
+          "zh_cn": "9",
+          "vi": "9",
+          "hi": "9",
+          "ru": "9",
+          "th": "9",
+          "id": "9",
+          "ms": "9",
+          "ko": "9"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/9/?tag="
+      },
+      {
+        "name_ja": "＊",
+        "amount": "茨城県の郷土料理",
+        "name_translated": {
+          "en": "*",
+          "zh_tw": "*",
+          "zh_cn": "*",
+          "vi": "*",
+          "hi": "*",
+          "ru": "*",
+          "th": "*",
+          "id": "*",
+          "ms": "*",
+          "ko": "＊"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%8A/?tag="
+      },
+      {
+        "name_ja": "＊",
+        "amount": "水１カップは、２００ｍｌです。",
+        "name_translated": {
+          "en": "*",
+          "zh_tw": "*",
+          "zh_cn": "*",
+          "vi": "*",
+          "hi": "*",
+          "ru": "*",
+          "th": "*",
+          "id": "*",
+          "ms": "*",
+          "ko": "＊"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%8A/?tag="
+      },
+      {
+        "name_ja": "野菜たっぷり",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Lots of vegetables",
+          "zh_tw": "很多蔬菜",
+          "zh_cn": "很多蔬菜",
+          "vi": "Rất nhiều rau",
+          "hi": "बहुत सारी सब्जियाँ",
+          "ru": "Много овощей",
+          "th": "ผักมากมาย",
+          "id": "Banyak sayuran",
+          "ms": "Banyakkan sayur",
+          "ko": "야채 듬뿍"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "こだわり手作り",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Handmade with special care",
+          "zh_tw": "手工製作，經過特殊精心呵護",
+          "zh_cn": "手工制作，经过特殊精心呵护",
+          "vi": "Được làm thủ công với sự chăm sóc đặc biệt",
+          "hi": "विशेष देखभाल के साथ हस्तनिर्मित",
+          "ru": "Ручная работа с особой тщательностью",
+          "th": "ทำด้วยมือด้วยความเอาใจใส่เป็นพิเศษ",
+          "id": "Buatan tangan dengan perawatan khusus",
+          "ms": "Buatan tangan dengan penjagaan khas",
+          "ko": "엄선한 수제"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E6%89%8B%E4%BD%9C%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E6%89%8B%E4%BD%9C%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "家族で囲む",
+        "amount": "適量",
+        "name_translated": {
+          "en": "surround with family",
+          "zh_tw": "與家人圍繞",
+          "zh_cn": "与家人围绕",
+          "vi": "vây quanh gia đình",
+          "hi": "परिवार से घिरे रहें",
+          "ru": "окружить семьей",
+          "th": "ล้อมรอบไปด้วยครอบครัว",
+          "id": "kelilingi bersama keluarga",
+          "ms": "mengelilingi keluarga",
+          "ko": "가족으로 둘러싸다"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%AE%B6%E6%97%8F%E3%81%A7%E5%9B%B2%E3%82%80&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%AE%B6%E6%97%8F%E3%81%A7%E5%9B%B2%E3%82%80/?tag="
+      },
+      {
+        "name_ja": "栄養バランス",
+        "amount": "適量",
+        "name_translated": {
+          "en": "nutritional balance",
+          "zh_tw": "營養平衡",
+          "zh_cn": "营养平衡",
+          "vi": "cân bằng dinh dưỡng",
+          "hi": "पोषण संतुलन",
+          "ru": "баланс питания",
+          "th": "ความสมดุลทางโภชนาการ",
+          "id": "keseimbangan nutrisi",
+          "ms": "keseimbangan pemakanan",
+          "ko": "영양 균형"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9/?tag="
+      },
+      {
+        "name_ja": "カラダぽかぽか",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Body warm",
+          "zh_tw": "身體溫暖",
+          "zh_cn": "身体温暖",
+          "vi": "Cơ thể ấm áp",
+          "hi": "शरीर गर्म",
+          "ru": "Тело теплое",
+          "th": "ร่างกายอบอุ่น",
+          "id": "Tubuh hangat",
+          "ms": "Badan hangat",
+          "ko": "몸 따끈따끈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%AB%E3%83%A9%E3%83%80%E3%81%BD%E3%81%8B%E3%81%BD%E3%81%8B&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%AB%E3%83%A9%E3%83%80%E3%81%BD%E3%81%8B%E3%81%BD%E3%81%8B/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "適量",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "鍋物",
+        "amount": "適量",
+        "name_translated": {
+          "en": "hotpot",
+          "zh_tw": "火鍋",
+          "zh_cn": "火锅",
+          "vi": "Lẩu",
+          "hi": "मांस और सब्जी मिश्रित पकवान",
+          "ru": "тушеное мясо с овощами",
+          "th": "หม้อไฟ",
+          "id": "makanan daging dan sayur",
+          "ms": "hotpot",
+          "ko": "냄비"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%8D%8B%E7%89%A9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%8D%8B%E7%89%A9/?tag="
+      },
+      {
+        "name_ja": "メイン料理",
+        "amount": "適量",
+        "name_translated": {
+          "en": "main dish",
+          "zh_tw": "主菜",
+          "zh_cn": "主菜",
+          "vi": "món chính",
+          "hi": "मुख्य पकवान",
+          "ru": "основное блюдо",
+          "th": "อาหารจานหลัก",
+          "id": "hidangan utama",
+          "ms": "hidangan utama",
+          "ko": "메인 요리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%A1%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86/?tag="
+      },
+      {
+        "name_ja": "和風",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Japanese style",
+          "zh_tw": "日式風格",
+          "zh_cn": "日式风格",
+          "vi": "phong cách Nhật Bản",
+          "hi": "जापानी शैली में",
+          "ru": "Японский стиль",
+          "th": "สไตล์ญี่ปุ่น",
+          "id": "gaya Jepang",
+          "ms": "gaya Jepun",
+          "ko": "일본식"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%92%8C%E9%A2%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%92%8C%E9%A2%A8/?tag="
+      },
+      {
+        "name_ja": "冬レシピ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "winter recipes",
+          "zh_tw": "冬季食譜",
+          "zh_cn": "冬季食谱",
+          "vi": "công thức nấu ăn mùa đông",
+          "hi": "शीतकालीन व्यंजन",
+          "ru": "зимние рецепты",
+          "th": "สูตรฤดูหนาว",
+          "id": "resep musim dingin",
+          "ms": "resipi musim sejuk",
+          "ko": "겨울 조리법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%86%AC%E3%83%AC%E3%82%B7%E3%83%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%86%AC%E3%83%AC%E3%82%B7%E3%83%94/?tag="
+      },
+      {
+        "name_ja": "ほんだし®",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Hondashi®",
+          "zh_tw": "本達志®",
+          "zh_cn": "本达志®",
+          "vi": "Hondashi®",
+          "hi": "होंडाशी®",
+          "ru": "Хондаши®",
+          "th": "ฮอนดาชิ®",
+          "id": "Hondashi®",
+          "ms": "Hondashi®",
+          "ko": "혼다시®"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BB%E3%82%93%E3%81%A0%E3%81%97%C2%AE&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BB%E3%82%93%E3%81%A0%E3%81%97%C2%AE/?tag="
+      }
+    ],
+    "steps_ja": [
+      "あんこうは沸騰した湯で１０秒ほど湯引きし、氷水につけてザルに上げ、水気をきる。",
+      "あんきもは蒸し器で１０分～２５分蒸し、５ｍｍ幅に切る。",
+      "にんじんは飾り用に７～８枚、５ｍｍ幅の薄切りにし、花型で抜いて下ゆでし、残りは半月切りにする。春菊は根元を切り、長さを３等分に切る。",
+      "しいたけは石づきを取り、表面に飾り包丁を入れる。えのきだけは根元を切り、大きめにほぐす。ねぎは５ｍｍ幅の斜め切りにし、白菜は５ｃｍ角に切る。",
+      "焼き豆腐は８等分に切り、しらたきは水で洗い、サッとゆでて５ｃｍ長さに切る。",
+      "土鍋を熱し、（２）のあんきも１／３量を入れ、弱火で丁寧にそぼろ状にからいりする。少し焦げ目がつき、脂が出てきたら、みそを少しずつ加えてさらによくいる。",
+      "分量の水を少しずつかき混ぜながら加え、Ａを加えて味を調える。",
+      "（１）のあんこう、（３）の半月切りにしたにんじん、（４）、（５）を加え、強火にかけ、煮立ったら残りのあんきもを加え、アクを取りながらさらに煮る。",
+      "具材に火が通ったら、（３）の春菊・飾り用のにんじんを加える。",
+      "＊茨城県の郷土料理",
+      "＊水１カップは、２００ｍｌです。"
+    ],
+    "image_url": "https://images.weserv.nl/?url=https://images.microcms-assets.io/assets/3834bb6c71eb4fdd912121537b20e72d/6699a91fe5da47219285c10c98dbb7ee/recipe_main_image_704642.jpg?fm=webp&q=60&fit=min&w=600&output=jpg",
+    "title": {
+      "en": "Monkfish hot pot",
+      "zh_tw": "安康魚火鍋",
+      "zh_cn": "安康鱼火锅",
+      "vi": "Lẩu cá chày",
+      "hi": "मॉन्कफिश हॉट पॉट",
+      "ru": "Горшок с морским чертом",
+      "th": "หม้อไฟปลามังค์",
+      "id": "Panci panas ikan biksu",
+      "ms": "Periuk panas monkfish",
+      "ko": "안코 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Blanch the monkfish in boiling water for about 10 seconds, then soak in ice water and drain in a colander.",
+        "Steam the Ankimo in a steamer for 10 to 25 minutes, then cut into 5mm pieces.",
+        "For decoration, cut 7 to 8 carrots into 5mm-wide slices, cut them out in a flower shape, parboil them, and cut the rest into half-moons. Cut the roots of the garland chrysanthemums and cut them lengthwise into thirds.",
+        "Remove the stones from the shiitake mushrooms and insert a decorative knife into the surface. Cut the roots of the enoki mushrooms and loosen them into large pieces. Slice the green onions diagonally into 5mm pieces, and cut the Chinese cabbage into 5cm cubes.",
+        "Cut the grilled tofu into 8 equal pieces, wash the shirataki mushrooms with water, boil them briefly, and cut them into 5cm lengths.",
+        "Heat a clay pot, add 1/3 of the anki from (2), and stir carefully over low heat until crumbly. Once it's browned a little and the fat has come out, add the miso little by little until it's even better.",
+        "Add the appropriate amount of water little by little while stirring, then add A and adjust the taste.",
+        "Add the monkfish from (1), the half-moon-cut carrots from (3), and (4) and (5), heat over high heat, and when it comes to a boil, add the remaining monkfish and simmer further while removing the scum.",
+        "Once the ingredients are cooked, add the garland chrysanthemums and carrots from (3) for decoration.",
+        "*Local cuisine of Ibaraki Prefecture",
+        "*1 cup of water is 200ml."
+      ],
+      "zh_tw": [
+        "將安康魚放入沸水中汆燙約10秒，然後放入冰水中浸泡，並用漏杓瀝乾。",
+        "將紅豆放入蒸籠中蒸10至25分鐘，然後切成5毫米的塊狀。",
+        "にんじんは飾り用に７～８枚、５ｍｍ幅の薄切りにし、花型で抜いて下ゆでし、残りは半月切りにする。春菊は根元を切り、長さを３等分に切る。",
+        "去除香菇上的石頭，並將裝飾刀插入表面。將金針菇的根部切掉，然後切成大塊。大蔥斜切成5毫米的片，大白菜切成5公分的方塊。",
+        "將烤豆腐切成8等份，白瀧蘑菇用水洗淨，稍煮一下，切成5公分長。",
+        "加熱砂鍋，加入 (2) 中 1/3 的 anki，小火小心攪拌至易碎。當它稍微變成棕色並且脂肪已經出來時，一點一點地加入味噌，直到它變得更好。",
+        "邊攪拌邊慢慢加入適量的水，然後加入A並調節口味。",
+        "加入(1)的安康魚、(3)、(4)、(5)的半月形紅蘿蔔，大火煮沸，加入剩餘的安康魚，繼續煮，同時去除浮渣。",
+        "材料煮熟後，加入（3）的菊花和胡蘿蔔裝飾。",
+        "*茨城縣的鄉土料理",
+        "*1杯水為200毫升。"
+      ],
+      "zh_cn": [
+        "将安康鱼放​​入沸水中焯约10秒，然后放入冰水中浸泡，并用漏勺沥干。",
+        "将红豆放入蒸锅中蒸10至25分钟，然后切成5毫米的块。",
+        "装饰时，将7至8根胡萝卜切成5毫米宽的片，切成花朵形状，煮至半月形，其余的切成半月形。将花环菊花的根切掉，然后纵向切成三等分。",
+        "去除香菇上的石头，并将装饰刀插入表面。将金针菇的根部切掉，然后切成大块。大葱斜切成5毫米的片，大白菜切成5厘米的方块。",
+        "将烤豆腐切成8等份，白泷蘑菇用水洗净，稍煮一下，切成5厘米长。",
+        "加热砂锅，加入 (2) 中 1/3 的 anki，小火小心搅拌至易碎。当它稍微变成棕色并且脂肪已经出来时，一点一点地加入味噌，直到它变得更好。",
+        "边搅拌边慢慢加入适量的水，然后加入A并调节口味。",
+        "加入(1)的安康鱼、(3)、(4)、(5)的半月形胡萝卜，大火烧开，加入剩余的安康鱼，继续煮，同时去掉浮渣。",
+        "材料煮熟后，加入（3）的菊花和胡萝卜装饰。",
+        "*茨城县的乡土料理",
+        "*1杯水为200毫升。"
+      ],
+      "vi": [
+        "Chần cá chày trong nước sôi khoảng 10 giây, sau đó ngâm vào nước đá và để ráo nước.",
+        "Hấp Ankimo trong nồi hấp trong 10 đến 25 phút, sau đó cắt thành miếng 5mm.",
+        "Để trang trí, cắt 7 đến 8 củ cà rốt thành từng lát rộng 5 mm, cắt thành hình bông hoa, luộc chín và cắt phần còn lại thành hình bán nguyệt. Cắt rễ của hoa cúc vòng hoa và cắt chúng thành ba phần theo chiều dọc.",
+        "Loại bỏ những viên đá khỏi nấm hương và cắm một con dao trang trí vào bề mặt. Cắt rễ nấm kim châm rồi thái thành từng miếng lớn. Cắt hành lá theo đường chéo thành từng miếng 5mm và cắt bắp cải thành khối 5cm.",
+        "Cắt đậu phụ nướng thành 8 miếng bằng nhau, rửa sạch nấm shirataki với nước, luộc sơ rồi cắt thành từng đoạn dài 5cm.",
+        "Đun nóng nồi đất, thêm 1/3 anki từ (2) vào và khuấy cẩn thận trên lửa nhỏ cho đến khi vụn. Khi nó hơi ngả sang màu nâu và hết mỡ, hãy thêm từng chút miso vào cho đến khi ngon hơn.",
+        "Thêm từng chút một lượng nước thích hợp đồng thời khuấy đều, sau đó thêm A và điều chỉnh khẩu vị.",
+        "Thêm cá chày ở (1), cà rốt cắt hình nửa vầng trăng ở (3), (4) và (5), đun trên lửa lớn, khi sôi thì cho cá chày còn lại vào và đun nhỏ lửa thêm trong khi loại bỏ cặn.",
+        "Sau khi các nguyên liệu đã chín, thêm hoa cúc vòng hoa và cà rốt từ (3) để trang trí.",
+        "*Ẩm thực địa phương của tỉnh Ibaraki",
+        "*1 cốc nước là 200ml."
+      ],
+      "hi": [
+        "लगभग 10 सेकंड के लिए उबलते पानी में मोनकफिश को ब्लांच करें, फिर बर्फ के पानी में भिगोएँ और एक कोलंडर में निकाल लें।",
+        "एंकिमो को स्टीमर में 10 से 25 मिनट तक भाप में पकाएं, फिर 5 मिमी के टुकड़ों में काट लें।",
+        "सजावट के लिए, 7 से 8 गाजरों को 5 मिमी चौड़े स्लाइस में काटें, उन्हें फूल के आकार में काटें, हल्का उबाल लें और बाकी को आधे-आधे टुकड़ों में काट लें। माला गुलदाउदी की जड़ों को काट लें और उन्हें लंबाई में तिहाई टुकड़ों में काट लें।",
+        "शीटाके मशरूम से पत्थर हटा दें और सतह पर एक सजावटी चाकू डालें। एनोकी मशरूम की जड़ों को काटें और उन्हें बड़े टुकड़ों में तोड़ लें। हरे प्याज को तिरछे 5 मिमी टुकड़ों में काटें, और चीनी गोभी को 5 सेमी क्यूब्स में काटें।",
+        "ग्रिल्ड टोफू को 8 बराबर टुकड़ों में काटें, शिराताकी मशरूम को पानी से धो लें, कुछ देर उबालें और 5 सेमी लंबाई में काट लें।",
+        "एक मिट्टी के बर्तन को गर्म करें, उसमें (2) से 1/3 अंकी डालें, और धीमी आंच पर सावधानी से हिलाएं जब तक कि वह भुरभुरा न हो जाए। एक बार जब यह थोड़ा भूरा हो जाए और चर्बी बाहर आ जाए, तो मिसो को थोड़ा-थोड़ा करके डालें जब तक कि यह और भी बेहतर न हो जाए।",
+        "हिलाते समय थोड़ा-थोड़ा करके उचित मात्रा में पानी डालें, फिर ए डालें और स्वाद समायोजित करें।",
+        "(1) से मोनकफिश, (3), और (4) और (5) से आधी-चाँद कटी हुई गाजर डालें, तेज़ आंच पर गरम करें, और जब उबाल आ जाए, तो बची हुई मोनकफिश डालें और मैल हटाते हुए और धीमी आंच पर पकाएं।",
+        "एक बार जब सामग्री पक जाए, तो सजावट के लिए (3) से गुलदाउदी और गाजर डालें।",
+        "*इबाराकी प्रान्त का स्थानीय व्यंजन",
+        "*1 कप पानी 200ml है."
+      ],
+      "ru": [
+        "Бланшируйте морского черта в кипящей воде около 10 секунд, затем замочите в ледяной воде и откиньте на дуршлаг.",
+        "Готовьте Анкимо на пару в течение 10–25 минут, затем нарежьте на кусочки толщиной 5 мм.",
+        "Для украшения нарежьте 7–8 морковок ломтиками шириной 5 мм, вырежьте их в форме цветка, пропарьте, а остальную нарежьте полумесяцами. Отрежьте корни хризантем-гирлянд и разрежьте их вдоль на трети.",
+        "Удалите косточки из грибов шиитаке и вставьте в поверхность декоративный нож. Нарежьте корни грибов эноки и нарежьте их крупными кусочками. Зеленый лук нарежьте по диагонали кусочками по 5 мм, а пекинскую капусту нарежьте кубиками по 5 см.",
+        "Разрежьте жареный тофу на 8 равных частей, грибы ширатаки промойте водой, немного отварите и нарежьте на кусочки длиной 5 см.",
+        "Нагрейте глиняный горшок, добавьте 1/3 анки из (2) и осторожно перемешайте на слабом огне до получения крошки. Как только он немного подрумянится и вытечет жир, постепенно добавляйте мисо, пока оно не станет еще лучше.",
+        "Понемногу добавляйте необходимое количество воды, помешивая, затем добавьте А и отрегулируйте вкус.",
+        "Добавьте морского черта из (1), нарезанную полумесяцем морковь из (3), (4) и (5), нагрейте на сильном огне, а когда он закипит, добавьте оставшегося морского черта и варите дальше, удаляя накипь.",
+        "Когда ингредиенты будут готовы, добавьте для украшения гирлянду из хризантем и моркови (3).",
+        "*Местная кухня префектуры Ибараки.",
+        "*1 стакан воды — 200 мл."
+      ],
+      "th": [
+        "ลวกปลามังค์ฟิชในน้ำเดือดประมาณ 10 วินาที จากนั้นแช่ในน้ำเย็นแล้วสะเด็ดน้ำในกระชอน",
+        "นึ่งอังคิโมในหม้อนึ่งประมาณ 10 ถึง 25 นาที จากนั้นหั่นเป็นชิ้นขนาด 5 มม.",
+        "สำหรับการตกแต่ง ให้หั่นแครอท 7 ถึง 8 หัวเป็นชิ้นกว้าง 5 มม. แล้วหั่นเป็นรูปดอกไม้ นึ่งแล้วหั่นส่วนที่เหลือเป็นพระจันทร์ครึ่งเสี้ยว ตัดรากของดอกเบญจมาศมาลัยแล้วตัดตามยาวออกเป็นสามส่วน",
+        "นำก้อนหินออกจากเห็ดหอมแล้วสอดมีดตกแต่งลงบนพื้นผิว ตัดรากของเห็ดเอโนกิแล้วคลายออกเป็นชิ้นใหญ่ หั่นหัวหอมสีเขียวตามแนวทแยงเป็นชิ้นขนาด 5 มม. และหั่นกะหล่ำปลีจีนเป็นก้อนขนาด 5 ซม.",
+        "หั่นเต้าหู้ย่างออกเป็น 8 ชิ้นเท่าๆ กัน ล้างเห็ดชิราตากิด้วยน้ำ ต้มให้เดือดสักครู่ แล้วหั่นเป็นชิ้นยาว 5 ซม.",
+        "ตั้งหม้อดินให้ร้อน ใส่อังกิ 1/3 จาก (2) แล้วคนอย่างระมัดระวังโดยใช้ไฟอ่อนจนร่วน เมื่อสีน้ำตาลเล็กน้อยและมีไขมันออกมาแล้ว ให้เติมมิโซะทีละน้อยจนอร่อยยิ่งขึ้น",
+        "เติมน้ำในปริมาณที่เหมาะสมทีละน้อยขณะคนให้เข้ากัน จากนั้นเติม A และปรับรสชาติ",
+        "ใส่ปลามังค์ฟิชจาก (1) แครอทผ่าครึ่งจาก (3) และ (4) และ (5) ตั้งไฟให้ร้อน และเมื่อเดือด ให้ใส่ปลามังค์ฟิชที่เหลือลงไป เคี่ยวต่อโดยเอาฝาออก",
+        "เมื่อส่วนผสมสุกแล้ว ให้ใส่พวงมาลัยเบญจมาศและแครอทจาก (3) สำหรับตกแต่ง",
+        "*อาหารท้องถิ่นของจังหวัดอิบารากิ",
+        "*น้ำ 1 ถ้วยมีปริมาณ 200 มล."
+      ],
+      "id": [
+        "Rebus ikan biksu dalam air mendidih selama kurang lebih 10 detik, lalu rendam dalam air es dan tiriskan dalam saringan.",
+        "Kukus Ankimo dalam kukusan selama 10 hingga 25 menit, lalu potong-potong berukuran 5 mm.",
+        "Untuk hiasan, potong 7 hingga 8 wortel menjadi irisan selebar 5 mm, potong menjadi bentuk bunga, rebus setengah matang, dan potong sisanya menjadi setengah bulan. Potong akar karangan bunga krisan dan potong memanjang menjadi tiga bagian.",
+        "Keluarkan batu dari jamur shiitake dan masukkan pisau dekoratif ke permukaannya. Potong akar jamur enoki dan potong menjadi potongan besar. Iris daun bawang secara diagonal menjadi potongan berukuran 5 mm, dan potong sawi putih menjadi kubus berukuran 5 cm.",
+        "Potong tahu bakar menjadi 8 bagian sama besar, cuci jamur shirataki dengan air, rebus sebentar, lalu potong sepanjang 5cm.",
+        "Panaskan panci tanah liat, tambahkan 1/3 anki dari (2), lalu aduk perlahan dengan api kecil hingga berbutir. Setelah agak kecoklatan dan lemaknya sudah keluar, masukkan miso sedikit demi sedikit hingga lebih enak.",
+        "Tambahkan air secukupnya sedikit demi sedikit sambil diaduk, lalu tambahkan A dan sesuaikan selera.",
+        "Tambahkan ikan biksu dari (1), wortel potong setengah bulan dari (3), dan (4) dan (5), panaskan dengan api besar, dan jika sudah mendidih, tambahkan sisa ikan biksu dan biarkan mendidih lagi sambil membuang buihnya.",
+        "Setelah bahan matang, tambahkan karangan bunga krisan dan wortel dari (3) sebagai hiasan.",
+        "*Masakan lokal Prefektur Ibaraki",
+        "*1 gelas air sama dengan 200ml."
+      ],
+      "ms": [
+        "Blanch monkfish dalam air mendidih selama kira-kira 10 saat, kemudian rendam dalam air ais dan toskan dalam colander.",
+        "Kukus Ankimo dalam pengukus selama 10 hingga 25 minit, kemudian potong menjadi kepingan 5mm.",
+        "Untuk hiasan, potong 7 hingga 8 lobak merah menjadi kepingan selebar 5mm, potong dalam bentuk bunga, rebus dan potong selebihnya menjadi separuh bulan. Potong akar bunga kekwa kalungan dan potong memanjang menjadi tiga.",
+        "Keluarkan batu dari cendawan shiitake dan masukkan pisau hiasan ke permukaan. Potong akar cendawan enoki dan longgarkan menjadi kepingan besar. Potong bawang hijau secara menyerong kepada kepingan 5mm, dan potong kubis Cina menjadi kiub 5cm.",
+        "Potong tauhu bakar kepada 8 bahagian yang sama, basuh cendawan shirataki dengan air, rebus sebentar, dan potong sepanjang 5cm.",
+        "Panaskan periuk tanah liat, tambah 1/3 daripada anki dari (2), dan kacau dengan teliti dengan api perlahan sehingga lumat. Bila dah keperangan sikit dan lemak dah keluar, masukkan miso sedikit demi sedikit hingga elok.",
+        "Masukkan jumlah air yang sesuai sedikit demi sedikit sambil dikacau, kemudian masukkan A dan sesuaikan rasa.",
+        "Masukkan monkfish daripada (1), lobak merah yang dipotong separuh bulan daripada (3), dan (4) dan (5), panaskan dengan api yang tinggi, dan apabila ia mendidih, masukkan baki monkfish dan renehkan lagi sambil mengeluarkan buih.",
+        "Setelah bahan-bahan masak, masukkan bunga kekwa kalungan dan lobak merah dari (3) untuk hiasan.",
+        "*Masakan tempatan Prefektur Ibaraki",
+        "*1 cawan air ialah 200ml."
+      ],
+      "ko": [
+        "앙코는 끓는 물로 10초 정도 물을 끌어 얼음물에 넣고 원숭이로 올려 물기를 든다.",
+        "앙키모는 찜으로 10분~25분 찐 5mm 폭으로 자른다.",
+        "당근은 장식용으로 7~8장, 5mm 폭의 얇게 썬다. 봄국화는 뿌리를 자르고 길이를 3등분으로 자른다.",
+        "표고버섯은 돌을 찍고 표면에 장식 부엌칼을 넣는다. 에노키만은 뿌리를 자르고 크게 풀어준다. 파는 5mm 폭의 대각선으로 자르고 배추는 5cm 각으로 자른다.",
+        "구운 두부는 8등분으로 자르고, 시라타키는 물로 헹구고 얼른 삶아서 5cm 길이로 자른다.",
+        "흙냄비를 가열하고, (2)의 팥소도 1/3량을 넣고, 약한 불로 정성스럽게 쏟아져 나온다. 조금 탄력이 있고, 지방이 나오면, 된장을 조금씩 더해 더욱 좋다.",
+        "분량의 물을 조금씩 저어하면서 첨가하고, A를 첨가하여 맛을 낸다.",
+        "(1)의 팥소, (3)의 반월절로 한 당근, (4), (5)를 더해, 강불에 걸고, 끓인다면 나머지의 팥소를 넣고, 악을 취하면서 더욱 끓인다.",
+        "재료에 불이 지나면, (3)의 봄 국화·장식용 당근을 더한다.",
+        "＊이바라키현의 향토 요리",
+        "* 물 1컵은 200ml입니다."
+      ]
+    }
   }
 ]

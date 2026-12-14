@@ -379353,5 +379353,345 @@
         "* 물 1컵은 200ml입니다."
       ]
     }
+  },
+  {
+    "id": "5bf5143b",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=16087",
+    "source_site": "Mizkan",
+    "title_ja": "花型伊達巻",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "卵",
+        "amount": "２個",
+        "name_translated": {
+          "en": "egg",
+          "zh_tw": "蛋",
+          "zh_cn": "蛋",
+          "vi": "trứng",
+          "hi": "अंडा",
+          "ru": "яйцо",
+          "th": "ไข่",
+          "id": "telur",
+          "ms": "telur",
+          "ko": "계란"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%8D%B5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%8D%B5/?tag="
+      },
+      {
+        "name_ja": "はんぺん",
+        "amount": "１／２枚（５０ｇ）",
+        "name_translated": {
+          "en": "Hanpen",
+          "zh_tw": "漢盆",
+          "zh_cn": "汉盆",
+          "vi": "Hanpen",
+          "hi": "हनपेन",
+          "ru": "Ханпен",
+          "th": "ฮันเปน",
+          "id": "Hanpen",
+          "ms": "Hanpen",
+          "ko": "한판"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%82%93%E3%81%BA%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AF%E3%82%93%E3%81%BA%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "みりん",
+        "amount": "小さじ２",
+        "name_translated": {
+          "en": "Mirin",
+          "zh_tw": "味醂",
+          "zh_cn": "味醂",
+          "vi": "Mirin",
+          "hi": "मिरिन",
+          "ru": "Мирин",
+          "th": "มิริน",
+          "id": "Mirin",
+          "ms": "Mirin",
+          "ko": "미린"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BF%E3%82%8A%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BF%E3%82%8A%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "ミツカン　プロが使う味　白だし",
+        "amount": "大さじ１／２",
+        "name_translated": {
+          "en": "Mizkan - Flavor used by professionals - White dashi",
+          "zh_tw": "口味滋康 - 專業人士使用的風味 - 白高湯",
+          "zh_cn": "味滋康 - 专业人士使用的风味 - 白高汤",
+          "vi": "Mizkan - Hương vị được giới chuyên môn sử dụng - Dashi trắng",
+          "hi": "मिज़कान - पेशेवरों द्वारा उपयोग किया जाने वाला स्वाद - सफेद दशी",
+          "ru": "Мизкан - Аромат, используемый профессионалами - Белый даси",
+          "th": "มิซคาน - รสชาติที่มืออาชีพใช้ - ดาชิสีขาว",
+          "id": "Mizkan - Rasa yang digunakan oleh para profesional - Dashi putih",
+          "ms": "Mizkan - Perisa yang digunakan oleh profesional - Dashi putih",
+          "ko": "미츠칸 프로가 사용하는 맛 흰색입니다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%83%97%E3%83%AD%E3%81%8C%E4%BD%BF%E3%81%86%E5%91%B3%E3%80%80%E7%99%BD%E3%81%A0%E3%81%97&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%83%97%E3%83%AD%E3%81%8C%E4%BD%BF%E3%81%86%E5%91%B3%E3%80%80%E7%99%BD%E3%81%A0%E3%81%97/?tag="
+      },
+      {
+        "name_ja": "砂糖",
+        "amount": "大さじ１と１／２",
+        "name_translated": {
+          "en": "sugar",
+          "zh_tw": "糖",
+          "zh_cn": "糖",
+          "vi": "đường",
+          "hi": "चीनी",
+          "ru": "сахар",
+          "th": "น้ำตาล",
+          "id": "gula",
+          "ms": "gula",
+          "ko": "설탕"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%A0%82%E7%B3%96&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%A0%82%E7%B3%96/?tag="
+      },
+      {
+        "name_ja": "サラダ油",
+        "amount": "大さじ１",
+        "name_translated": {
+          "en": "salad oil",
+          "zh_tw": "沙拉油",
+          "zh_cn": "色拉油",
+          "vi": "dầu trộn salad",
+          "hi": "वनस्पति - तेल",
+          "ru": "салатное масло",
+          "th": "น้ำมันสลัด",
+          "id": "minyak salad",
+          "ms": "minyak salad",
+          "ko": "샐러드 오일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%B5%E3%83%A9%E3%83%80%E6%B2%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%B5%E3%83%A9%E3%83%80%E6%B2%B9/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "フードプロセッサーに卵を割り入れ、ちぎったはんぺん、＜調味料＞を加え、なめらかになるまで回す。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "１６×１２ｃｍ程度の卵焼き器にサラダ油を入れ、よく熱し、ペーパータオルでふいて馴染ませる。卵液を全て流し込み、卵焼き器全体に広げ、ふたをして表面が乾くまで弱火で３～４分程度焼き、ふたをあけて裏返して２０秒ほど焼き、取り出す。熱いうちに、色の濃い方を下にしてラップにのせ、手前からしっかり巻く。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "をおき、巻く。均等に菜ばしが配置されているか確認し、両端を輪ゴムで止める。巻き終わりを下にして、そのまま冷ます。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "１．５ｃｍ幅に切り分け、器に盛る。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "レンジで簡単！のし鶏",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Easy to use in the microwave! Noshi chicken",
+          "zh_tw": "方便在微波爐中使用！能志雞",
+          "zh_cn": "方便在微波炉中使用！能志鸡",
+          "vi": "Dễ dàng sử dụng trong lò vi sóng! gà noshi",
+          "hi": "माइक्रोवेव में उपयोग करना आसान! नोशी चिकन",
+          "ru": "Удобно использовать в микроволновке! Ноши курица",
+          "th": "ใช้งานง่ายในไมโครเวฟ! ไก่โนชิ",
+          "id": "Mudah digunakan dalam microwave! ayam noshi",
+          "ms": "Mudah digunakan dalam ketuhar gelombang mikro! ayam noshi",
+          "ko": "레인지로 간단! 닭 닭"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A7%E7%B0%A1%E5%8D%98%EF%BC%81%E3%81%AE%E3%81%97%E9%B6%8F&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A7%E7%B0%A1%E5%8D%98%EF%BC%81%E3%81%AE%E3%81%97%E9%B6%8F/?tag="
+      },
+      {
+        "name_ja": "菊花かぶ（かぶの甘酢漬け）",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Chrysanthemum turnip (pickled turnip)",
+          "zh_tw": "菊花蘿蔔（醃蘿蔔）",
+          "zh_cn": "菊花萝卜（腌萝卜）",
+          "vi": "Củ cải hoa cúc (củ cải muối)",
+          "hi": "गुलदाउदी शलजम (मसालेदार शलजम)",
+          "ru": "Хризантема-репка (маринованная репа)",
+          "th": "หัวผักกาดเก๊กฮวย (หัวผักกาดดอง)",
+          "id": "Lobak krisan (acar lobak)",
+          "ms": "Lobak kekwa (acar lobak)",
+          "ko": "국화꽃 쓰레기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%8F%8A%E8%8A%B1%E3%81%8B%E3%81%B6%EF%BC%88%E3%81%8B%E3%81%B6%E3%81%AE%E7%94%98%E9%85%A2%E6%BC%AC%E3%81%91%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%8F%8A%E8%8A%B1%E3%81%8B%E3%81%B6%EF%BC%88%E3%81%8B%E3%81%B6%E3%81%AE%E7%94%98%E9%85%A2%E6%BC%AC%E3%81%91%EF%BC%89/?tag="
+      }
+    ],
+    "steps_ja": [
+      "フードプロセッサーに卵を割り入れ、ちぎったはんぺん、＜調味料＞を加え、なめらかになるまで回す。",
+      "×１２ｃｍ程度の卵焼き器にサラダ油を入れ、よく熱し、ペーパータオルでふいて馴染ませる。卵液を全て流し込み、卵焼き器全体に広げ、ふたをして表面が乾くまで弱火で３～４分程度焼き、ふたをあけて裏返して２０秒ほど焼き、取り出す。熱いうちに、色の濃い方を下にしてラップにのせ、手前からしっかり巻く。",
+      "別のラップを広げ、菜ばしを５本均等に並べる。一番手前の菜ばしの上に２をおき、巻く。均等に菜ばしが配置されているか確認し、両端を輪ゴムで止める。巻き終わりを下にして、そのまま冷ます。",
+      "．５ｃｍ幅に切り分け、器に盛る。",
+      "レンジで簡単！のし鶏",
+      "菊花かぶ（かぶの甘酢漬け）"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Flower-shaped date roll",
+      "zh_tw": "花形棗卷",
+      "zh_cn": "花形枣卷",
+      "vi": "Cuộn chà là hình bông hoa",
+      "hi": "फूल के आकार का खजूर रोल",
+      "ru": "Рулет из фиников в форме цветка",
+      "th": "ม้วนวันที่เป็นรูปดอกไม้",
+      "id": "Gulungan kurma berbentuk bunga",
+      "ms": "Gulungan kurma berbentuk bunga",
+      "ko": "꽃형 다테마키"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Crack the eggs into a food processor, add the torn hanpen and seasonings, and process until smooth.",
+        "Pour salad oil into a 12cm egg fryer, heat it well, and wipe it with a paper towel to coat it. Pour in all of the egg mixture and spread it over the entire omelette pan, cover and cook over low heat for about 3 to 4 minutes until the surface is dry, then open the lid, turn over and cook for about 20 seconds, then remove. While it's still hot, place it on a sheet of plastic wrap, dark side down, and wrap tightly starting from the front.",
+        "Spread out another piece of plastic wrap and arrange 5 pickles evenly. Place 2 on top of the chopsticks closest to you and roll it up. Make sure the chopsticks are evenly spaced, and secure both ends with rubber bands. Place the rolled end down and let it cool.",
+        "．． Cut into 5cm wide pieces and place in a bowl.",
+        "Easy to use in the microwave! Noshi chicken",
+        "Chrysanthemum turnip (pickled turnip)"
+      ],
+      "zh_tw": [
+        "將雞蛋打入料理機中，加入撕碎的雞蛋餅和調味料，攪拌至光滑。",
+        "將沙拉油倒入12公分的煎蛋鍋中，充分加熱，用紙巾擦拭，使其沾上油。倒入全部雞蛋液，鋪滿整個煎蛋盤，蓋上鍋蓋，小火煮約3至4分鐘，直到表面乾燥，然後打開蓋子，翻面煮約20秒，然後取出。當它仍然很熱時，將其放在一張保鮮膜上，深色面朝下，然後從前面開始緊緊包裹。",
+        "再鋪上一塊保鮮膜，均勻地擺上5個泡菜。將2個放在離你最近的筷子上，然後捲起來。確保筷子間距均勻，並用橡皮筋固定兩端。將捲起的一端朝下放置並讓它冷卻。",
+        "． ．切成5公分寬的塊，放入碗中。",
+        "方便在微波爐中使用！能志雞",
+        "菊花蘿蔔（醃蘿蔔）"
+      ],
+      "zh_cn": [
+        "将鸡蛋打入料理机中，加入撕碎的鸡蛋饼和调味料，搅拌至光滑。",
+        "将色拉油倒入12厘米的煎蛋锅中，充分加热，用纸巾擦拭，使其沾上油。倒入全部鸡蛋液，铺满整个煎蛋盘，盖上锅盖，小火煮约3至4分钟，直至表面干燥，然后打开盖子，翻面煮约20秒，然后取出。当它仍然很热时，将其放在一张保鲜膜上，深色面朝下，然后从前面开始紧紧包裹。",
+        "再铺上一块保鲜膜，均匀地摆上5个泡菜。将2个放在离你最近的筷子上，然后卷起来。确保筷子间距均匀，并用橡皮筋固定两端。将卷起的一端朝下放置并让它冷却。",
+        "．．切成5厘米宽的块，放入碗中。",
+        "方便在微波炉中使用！能志鸡",
+        "菊花萝卜（腌萝卜）"
+      ],
+      "vi": [
+        "Đập trứng vào máy xay thực phẩm, thêm thịt đã xé và gia vị vào rồi xay cho đến khi mịn.",
+        "Đổ dầu salad vào nồi chiên trứng 12 cm, đun nóng kỹ và lau bằng khăn giấy cho dầu phủ đều. Đổ hết hỗn hợp trứng vào dàn đều khắp chảo trứng tráng, đậy nắp và nấu trên lửa nhỏ khoảng 3 đến 4 phút cho đến khi bề mặt khô thì mở nắp, lật lại và nấu khoảng 20 giây thì lấy ra. Trong khi nó vẫn còn nóng, đặt nó lên một tấm bọc nhựa, mặt tối màu hướng xuống và quấn chặt bắt đầu từ phía trước.",
+        "Trải một miếng màng bọc thực phẩm khác ra và xếp đều 5 quả dưa chua. Đặt 2 chiếc lên trên chiếc đũa gần bạn nhất và cuộn nó lại. Đảm bảo các đôi đũa cách đều nhau và buộc chặt cả hai đầu bằng dây cao su. Đặt đầu cuộn xuống và để nguội.",
+        "．． Cắt thành từng miếng rộng 5cm và cho vào tô.",
+        "Dễ dàng sử dụng trong lò vi sóng! gà noshi",
+        "Củ cải hoa cúc (củ cải muối)"
+      ],
+      "hi": [
+        "एक खाद्य प्रोसेसर में अंडे फोड़ें, फटे हुए हैनपेन और मसाला डालें और चिकना होने तक प्रक्रिया करें।",
+        "12 सेमी अंडे फ्रायर में सलाद तेल डालें, इसे अच्छी तरह गर्म करें और इसे कागज़ के तौलिये से पोंछकर लपेट दें। अंडे का पूरा मिश्रण डालें और पूरे ऑमलेट पैन पर फैलाएं, ढककर धीमी आंच पर लगभग 3 से 4 मिनट तक पकाएं जब तक कि सतह सूख न जाए, फिर ढक्कन खोलें, पलट दें और लगभग 20 सेकंड तक पकाएं, फिर हटा दें। जबकि यह अभी भी गर्म है, इसे प्लास्टिक रैप की एक शीट पर रखें, नीचे की ओर अंधेरा रखें, और सामने से शुरू करते हुए कसकर लपेटें।",
+        "प्लास्टिक रैप का एक और टुकड़ा फैलाएं और 5 अचारों को समान रूप से व्यवस्थित करें। 2 को अपने निकटतम चॉपस्टिक के ऊपर रखें और इसे रोल करें। सुनिश्चित करें कि चॉपस्टिक समान दूरी पर हैं, और दोनों सिरों को रबर बैंड से सुरक्षित करें। बेले हुए सिरे को नीचे रखें और ठंडा होने दें।",
+        "．． 5 सेमी चौड़े टुकड़ों में काटें और एक कटोरे में रखें।",
+        "माइक्रोवेव में उपयोग करना आसान! नोशी चिकन",
+        "गुलदाउदी शलजम (मसालेदार शलजम)"
+      ],
+      "ru": [
+        "Разбейте яйца в кухонный комбайн, добавьте порванный ханпен и приправы и перемешайте до получения однородной массы.",
+        "Налейте салатное масло во фритюрницу диаметром 12 см, хорошо нагрейте и протрите бумажным полотенцем, чтобы покрыть его. Вылейте всю яичную смесь и распределите ее по всей форме для омлета, накройте крышкой и готовьте на слабом огне примерно 3–4 минуты, пока поверхность не высохнет, затем откройте крышку, переверните и готовьте около 20 секунд, затем снимите. Пока он еще горячий, положите его на лист полиэтиленовой пленки темной стороной вниз и плотно заверните, начиная с лицевой стороны.",
+        "Расстелите еще один кусок полиэтиленовой пленки и равномерно разложите 5 соленых огурцов. Положите 2 палочки на ближайшие к вам палочки и сверните их. Убедитесь, что палочки для еды расположены на равном расстоянии друг от друга, и закрепите оба конца резинками. Положите свернутый конец вниз и дайте ему остыть.",
+        "．． Нарезаем кусочками шириной 5 см и выкладываем в миску.",
+        "Удобно использовать в микроволновке! Ноши курица",
+        "Хризантема-репка (маринованная репа)"
+      ],
+      "th": [
+        "ตอกไข่ลงในเครื่องเตรียมอาหาร ใส่ฮันเพนที่ฉีกขาดและเครื่องปรุงรส แล้วปั่นจนเนียน",
+        "เทน้ำมันสลัดลงในหม้อทอดไข่ขนาด 12 ซม. ตั้งไฟให้ร้อน แล้วเช็ดด้วยกระดาษชำระเพื่อเคลือบ เทส่วนผสมไข่ทั้งหมดลงไปแล้วเกลี่ยให้ทั่วกระทะไข่เจียว ปิดฝาและปรุงโดยใช้ไฟอ่อนประมาณ 3 ถึง 4 นาทีจนพื้นผิวแห้ง จากนั้นเปิดฝา พลิกกลับและปรุงเป็นเวลาประมาณ 20 วินาที จากนั้นจึงนำออก ขณะที่ยังร้อนอยู่ ให้วางลงบนแผ่นพลาสติกแรปโดยคว่ำด้านมืดลง และพันให้แน่นโดยเริ่มจากด้านหน้า",
+        "กางแร็ปพลาสติกอีกชิ้นแล้วจัดเรียงผักดอง 5 ชิ้นเท่าๆ กัน วาง 2 อันไว้บนตะเกียบที่อยู่ใกล้คุณที่สุดแล้วม้วนขึ้น ตรวจสอบให้แน่ใจว่าตะเกียบเว้นระยะห่างเท่ากัน และยึดปลายทั้งสองข้างด้วยหนังยาง วางปลายที่รีดไว้แล้วปล่อยให้เย็น",
+        ".. ตัดเป็นชิ้นกว้าง 5 ซม. แล้วใส่ในชาม",
+        "ใช้งานง่ายในไมโครเวฟ! ไก่โนชิ",
+        "หัวผักกาดเก๊กฮวย (หัวผักกาดดอง)"
+      ],
+      "id": [
+        "Pecahkan telur ke dalam food processor, tambahkan hanpen sobek dan bumbu, lalu proses hingga halus.",
+        "Tuang minyak salad ke dalam penggoreng telur berukuran 12 cm, panaskan dengan baik, dan lap dengan handuk kertas untuk melapisinya. Tuang seluruh adonan telur dan ratakan ke seluruh wajan omelet, tutup dan masak dengan api kecil selama kurang lebih 3 sampai 4 menit hingga permukaannya kering, lalu buka tutupnya, balikkan dan masak sekitar 20 detik, lalu angkat. Selagi masih panas, letakkan di atas selembar plastik wrap dengan sisi gelap menghadap ke bawah, lalu bungkus rapat mulai dari depan.",
+        "Sebarkan satu bungkus plastik lagi dan susun 5 buah acar secara merata. Letakkan 2 di atas sumpit yang paling dekat dengan Anda dan gulung. Pastikan jarak sumpit sama rata, dan kencangkan kedua ujungnya dengan karet gelang. Tempatkan ujung gulungan ke bawah dan biarkan dingin.",
+        "．． Potong-potong selebar 5cm dan masukkan ke dalam mangkuk.",
+        "Mudah digunakan dalam microwave! ayam noshi",
+        "Lobak krisan (acar lobak)"
+      ],
+      "ms": [
+        "Pecahkan telur ke dalam food processor, masukkan hanpen yang koyak dan perasa, dan proses sehingga halus.",
+        "Tuangkan minyak salad ke dalam penggoreng telur 12cm, panaskan dengan baik, dan lap dengan tuala kertas untuk menyalutnya. Tuangkan semua adunan telur dan ratakan ke atas keseluruhan kuali telur dadar, tutup dan masak dengan api perlahan selama kira-kira 3 hingga 4 minit sehingga permukaannya kering, kemudian buka penutup, balikkan dan masak selama kira-kira 20 saat, kemudian angkat. Semasa masih panas, letakkan pada helaian pembalut plastik, sisi gelap ke bawah, dan balut rapat bermula dari hadapan.",
+        "Bentangkan sekeping lagi bungkus plastik dan susun 5 acar sama rata. Letakkan 2 di atas penyepit yang paling hampir dengan anda dan gulungkannya. Pastikan jarak penyepit sama rata, dan kencangkan kedua-dua hujungnya dengan gelang getah. Letakkan hujung yang digulung ke bawah dan biarkan ia sejuk.",
+        ".. Potong selebar 5cm dan masukkan ke dalam mangkuk.",
+        "Mudah digunakan dalam ketuhar gelombang mikro! ayam noshi",
+        "Lobak kekwa (acar lobak)"
+      ],
+      "ko": [
+        "푸드프로세서에 계란을 끼워넣고, 찢어진 밥, <조미료>를 더해, 매끄러워질 때까지 돌린다.",
+        "× 12cm 정도의 달걀 구이기에 샐러드유를 넣고 잘 가열하고 종이 타월로 닦아 익숙해진다. 달걀액을 모두 흘려 넣고, 계란구이기 전체에 펼쳐, 뚜껑을 하고 표면이 마를 때까지 약화로 3~4분 정도 구워, 뚜껑을 열어 뒤집어 20초 정도 구워, 꺼낸다. 뜨거울 때, 색이 진한 쪽을 아래로 하여 랩에 얹고, 앞에서 제대로 감는다.",
+        "다른 랩을 펼치고 유채를 5개 균등하게 늘어놓는다. 가장 앞의 유채 위에 2를 두고 감는다. 균등하게 채소가 배치되어 있는지 확인하고 양단을 고무 고무로 멈춘다. 감기 끝을 아래로 하고 그대로 식힌다.",
+        ". 5cm 폭으로 잘라서 그릇에 담는다.",
+        "레인지로 간단! 닭 닭",
+        "국화꽃 쓰레기"
+      ]
+    }
   }
 ]

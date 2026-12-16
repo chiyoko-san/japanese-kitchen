@@ -379693,5 +379693,258 @@
         "국화꽃 쓰레기"
       ]
     }
+  },
+  {
+    "id": "f041f2d1",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=14027",
+    "source_site": "Mizkan",
+    "title_ja": "りんごのジンジャーピクルス",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "りんご",
+        "amount": "１個",
+        "name_translated": {
+          "en": "apple",
+          "zh_tw": "蘋果",
+          "zh_cn": "苹果",
+          "vi": "quả táo",
+          "hi": "सेब",
+          "ru": "яблоко",
+          "th": "แอปเปิล",
+          "id": "apel",
+          "ms": "epal",
+          "ko": "사과"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%8A%E3%82%93%E3%81%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%8A%E3%82%93%E3%81%94/?tag="
+      },
+      {
+        "name_ja": "しょうが",
+        "amount": "１かけ",
+        "name_translated": {
+          "en": "ginger",
+          "zh_tw": "薑",
+          "zh_cn": "姜",
+          "vi": "gừng",
+          "hi": "अदरक",
+          "ru": "имбирь",
+          "th": "ขิง",
+          "id": "jahe",
+          "ms": "halia",
+          "ko": "생강"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%97%E3%82%87%E3%81%86%E3%81%8C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%97%E3%82%87%E3%81%86%E3%81%8C/?tag="
+      },
+      {
+        "name_ja": "はちみつ",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "honey",
+          "zh_tw": "蜂蜜",
+          "zh_cn": "蜂蜜",
+          "vi": "Mật ong",
+          "hi": "शहद",
+          "ru": "мед",
+          "th": "น้ำผึ้ง",
+          "id": "Sayang",
+          "ms": "sayang",
+          "ko": "꿀"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4/?tag="
+      },
+      {
+        "name_ja": "ミツカン　純リンゴ酢",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan pure apple cider vinegar",
+          "zh_tw": "滋康純蘋果醋",
+          "zh_cn": "味滋康纯苹果醋",
+          "vi": "Giấm táo nguyên chất Mizkan",
+          "hi": "मिज़कान शुद्ध सेब साइडर सिरका",
+          "ru": "Мизкан чистый яблочный уксус",
+          "th": "มิซคาน น้ำส้มสายชูหมักจากแอปเปิ้ลบริสุทธิ์",
+          "id": "Mizkan cuka sari apel murni",
+          "ms": "Mizkan cuka epal tulen",
+          "ko": "미츠칸 순 사과 식초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E7%B4%94%E3%83%AA%E3%83%B3%E3%82%B4%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E7%B4%94%E3%83%AA%E3%83%B3%E3%82%B4%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "または",
+        "amount": "適量",
+        "name_translated": {
+          "en": "or",
+          "zh_tw": "或者",
+          "zh_cn": "或者",
+          "vi": "hoặc",
+          "hi": "या",
+          "ru": "или",
+          "th": "หรือ",
+          "id": "atau",
+          "ms": "atau",
+          "ko": "또는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BE%E3%81%9F%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BE%E3%81%9F%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "ミツカン　リンゴ酢",
+        "amount": "１００ｍｌ",
+        "name_translated": {
+          "en": "Mizkan apple cider vinegar",
+          "zh_tw": "口味滋康蘋果醋",
+          "zh_cn": "味滋康苹果醋",
+          "vi": "Giấm táo Mizkan",
+          "hi": "मिज़कान सेब साइडर सिरका",
+          "ru": "Мизкан яблочный уксус",
+          "th": "น้ำส้มสายชูหมักจากแอปเปิ้ล Mizkan",
+          "id": "Mizkan cuka sari apel",
+          "ms": "Mizkan cuka epal",
+          "ko": "미츠칸 사과 식초"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%83%AA%E3%83%B3%E3%82%B4%E9%85%A2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%83%AA%E3%83%B3%E3%82%B4%E9%85%A2/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "はちみつと「純リンゴ酢」または「リンゴ酢」を混ぜ、はちみつをよく溶かす。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "を入れ、半日程度漬けてからいただく。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "りんごは芯を取り、皮付きのまま２ｃｍ幅のいちょう切りにする。しょうがは皮をむいて薄切りにする。",
+      "はちみつと「純リンゴ酢」または「リンゴ酢」を混ぜ、はちみつをよく溶かす。",
+      "深めの容器に１、２を入れ、半日程度漬けてからいただく。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "apple ginger pickle",
+      "zh_tw": "蘋果薑泡菜",
+      "zh_cn": "苹果姜泡菜",
+      "vi": "táo gừng ngâm",
+      "hi": "सेब अदरक का अचार",
+      "ru": "яблочно-имбирный маринад",
+      "th": "ดองแอปเปิ้ลขิง",
+      "id": "acar apel jahe",
+      "ms": "acar halia epal",
+      "ko": "사과의 생강 피클"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Core the apples and cut them into 2cm wide pieces, leaving the skin on. Peel the ginger and cut it into thin slices.",
+        "Mix honey and \"pure apple cider vinegar\" or \"apple cider vinegar\" and dissolve the honey well.",
+        "Place 1 and 2 in a deep container and soak for about half a day before serving."
+      ],
+      "zh_tw": [
+        "蘋果去核，切成2公分寬的塊，保留蘋果皮。將生薑去皮，切成薄片。",
+        "はちみつと「純リンゴ酢」または「リンゴ酢」を混ぜ、はちみつをよく溶かす。",
+        "將 1 和 2 放入深容器中，浸泡約半天後再食用。"
+      ],
+      "zh_cn": [
+        "苹果去核，切成2厘米宽的块，保留苹果皮。将生姜去皮，切成薄片。",
+        "将蜂蜜与“纯苹果醋”或“苹果醋”混合，将蜂蜜充分溶解。",
+        "将 1 和 2 放入深容器中，浸泡约半天后再食用。"
+      ],
+      "vi": [
+        "Bỏ lõi táo và cắt chúng thành miếng rộng 2 cm, để lại vỏ. Gọt vỏ gừng và cắt thành lát mỏng.",
+        "Trộn mật ong và \"giấm táo nguyên chất\" hoặc \"giấm táo\" rồi hòa tan mật ong.",
+        "Đặt 1 và 2 vào hộp sâu và ngâm khoảng nửa ngày trước khi dùng."
+      ],
+      "hi": [
+        "सेब को कोर कर लें और छिलका छोड़कर 2 सेमी चौड़े टुकड़ों में काट लें। -अदरक को छीलकर पतले-पतले टुकड़ों में काट लीजिए.",
+        "शहद और \"शुद्ध सेब साइडर सिरका\" या \"सेब साइडर सिरका\" मिलाएं और शहद को अच्छी तरह से घोल लें।",
+        "1 और 2 को एक गहरे कंटेनर में रखें और परोसने से पहले लगभग आधे दिन के लिए भिगो दें।"
+      ],
+      "ru": [
+        "Яблоки очистите от сердцевины и разрежьте на кусочки шириной 2 см, не удаляя кожицу. Очистите имбирь и нарежьте его тонкими ломтиками.",
+        "Смешайте мед и «чистый яблочный уксус» или «яблочный уксус» и хорошо растворите мед.",
+        "Поместите 1 и 2 в глубокую емкость и выдержите около половины дня перед подачей на стол."
+      ],
+      "th": [
+        "คว้านแอปเปิ้ลแล้วหั่นเป็นชิ้นกว้าง 2 ซม. โดยเหลือแต่เปลือกไว้ ปอกขิงแล้วหั่นเป็นชิ้นบาง ๆ",
+        "ผสมน้ำผึ้งกับ \"น้ำส้มสายชูหมักจากแอปเปิ้ลบริสุทธิ์\" หรือ \"น้ำส้มสายชูหมักจากแอปเปิ้ล\" แล้วละลายน้ำผึ้งให้เข้ากัน",
+        "วาง 1 และ 2 ลงในภาชนะทรงลึกและแช่ไว้ประมาณครึ่งวันก่อนเสิร์ฟ"
+      ],
+      "id": [
+        "Masukkan bagian tengah apel dan potong menjadi potongan selebar 2 cm, sisakan kulitnya. Kupas jahe dan potong menjadi irisan tipis.",
+        "Campurkan madu dan \"cuka sari apel murni\" atau \"cuka sari apel\" dan larutkan madu dengan baik.",
+        "Tempatkan 1 dan 2 dalam wadah yang dalam dan rendam sekitar setengah hari sebelum disajikan."
+      ],
+      "ms": [
+        "Iriskan epal dan potong menjadi kepingan selebar 2cm, biarkan kulitnya. Kupas halia dan potong menjadi kepingan nipis.",
+        "Campurkan madu dan \"pure apple cider vinegar\" atau \"apple cider vinegar\" dan larutkan madu dengan baik.",
+        "Letakkan 1 dan 2 dalam bekas yang dalam dan rendam selama kira-kira setengah hari sebelum dihidangkan."
+      ],
+      "ko": [
+        "사과는 응어리를 꺼내 껍질이 붙은 채로 2cm 너비로 자른다. 생강은 껍질을 벗기고 얇게 썬다.",
+        "꿀과 \"순수 사과 식초\"또는 \"사과 식초\"를 섞어 꿀을 잘 녹인다.",
+        "깊은 용기에 1, 2를 넣고 반나절 정도 절인 후."
+      ]
+    }
   }
 ]

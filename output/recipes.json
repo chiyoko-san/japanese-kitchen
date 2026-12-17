@@ -379946,5 +379946,464 @@
         "깊은 용기에 1, 2를 넣고 반나절 정도 절인 후."
       ]
     }
+  },
+  {
+    "id": "b0f707d6",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=23707",
+    "source_site": "Mizkan",
+    "title_ja": "餃子の皮で簡単キッシュ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "ぎょうざの皮",
+        "amount": "（大判）６枚",
+        "name_translated": {
+          "en": "Gyoza skin",
+          "zh_tw": "餃子皮",
+          "zh_cn": "饺子皮",
+          "vi": "Da gyoza",
+          "hi": "ग्योज़ा त्वचा",
+          "ru": "Скин Гёзы",
+          "th": "หนังเกี๊ยวซ่า",
+          "id": "Kulit gyoza",
+          "ms": "Kulit Gyoza",
+          "ko": "간장 껍질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8E%E3%82%87%E3%81%86%E3%81%96%E3%81%AE%E7%9A%AE&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8E%E3%82%87%E3%81%86%E3%81%96%E3%81%AE%E7%9A%AE/?tag="
+      },
+      {
+        "name_ja": "ほうれんそう　（冷凍）",
+        "amount": "４０ｇ",
+        "name_translated": {
+          "en": "Spinach (frozen)",
+          "zh_tw": "菠菜（冷凍）",
+          "zh_cn": "菠菜（冷冻）",
+          "vi": "Rau bina (đông lạnh)",
+          "hi": "पालक (जमे हुए)",
+          "ru": "Шпинат (замороженный)",
+          "th": "ผักโขม (แช่แข็ง)",
+          "id": "Bayam (beku)",
+          "ms": "Bayam (beku)",
+          "ko": "시금치 (냉동)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BB%E3%81%86%E3%82%8C%E3%82%93%E3%81%9D%E3%81%86%E3%80%80%EF%BC%88%E5%86%B7%E5%87%8D%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BB%E3%81%86%E3%82%8C%E3%82%93%E3%81%9D%E3%81%86%E3%80%80%EF%BC%88%E5%86%B7%E5%87%8D%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "たまねぎ",
+        "amount": "１／５個",
+        "name_translated": {
+          "en": "onion",
+          "zh_tw": "洋蔥",
+          "zh_cn": "洋葱",
+          "vi": "củ hành",
+          "hi": "प्याज",
+          "ru": "лук",
+          "th": "หัวหอม",
+          "id": "bawang bombai",
+          "ms": "bawang besar",
+          "ko": "양파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "ベーコン",
+        "amount": "（ハーフ）４枚",
+        "name_translated": {
+          "en": "bacon",
+          "zh_tw": "培根",
+          "zh_cn": "熏肉",
+          "vi": "thịt xông khói",
+          "hi": "बेकन",
+          "ru": "бекон",
+          "th": "เบคอน",
+          "id": "daging babi asap",
+          "ms": "bacon",
+          "ko": "베이컨"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%99%E3%83%BC%E3%82%B3%E3%83%B3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%99%E3%83%BC%E3%82%B3%E3%83%B3/?tag="
+      },
+      {
+        "name_ja": "ミツカン　追いがつおつゆ２倍",
+        "amount": "大さじ１",
+        "name_translated": {
+          "en": "Mizkan Oigatsu Otsuyu x2",
+          "zh_tw": "味滋館大月大津 x2",
+          "zh_cn": "味滋馆大月大津 x2",
+          "vi": "Mizkan Oigatsu Otsuyu x2",
+          "hi": "मिज़कान ओइगात्सु ओत्सुयु x2",
+          "ru": "Мизкан Ойгацу Оцую x2",
+          "th": "มิซคัง โออิงัตสึ โอทสึยุ x2",
+          "id": "Mizkan Oigatsu Otsuyu x2",
+          "ms": "Mizkan Oigatsu Otsuyu x2",
+          "ko": "미쓰칸 쫓는 츠츠유 2배"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D/?tag="
+      },
+      {
+        "name_ja": "卵",
+        "amount": "１個",
+        "name_translated": {
+          "en": "egg",
+          "zh_tw": "蛋",
+          "zh_cn": "蛋",
+          "vi": "trứng",
+          "hi": "अंडा",
+          "ru": "яйцо",
+          "th": "ไข่",
+          "id": "telur",
+          "ms": "telur",
+          "ko": "계란"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%8D%B5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%8D%B5/?tag="
+      },
+      {
+        "name_ja": "牛乳",
+        "amount": "５０ｍｌ",
+        "name_translated": {
+          "en": "milk",
+          "zh_tw": "牛奶",
+          "zh_cn": "牛奶",
+          "vi": "sữa",
+          "hi": "दूध",
+          "ru": "молоко",
+          "th": "น้ำนม",
+          "id": "susu",
+          "ms": "susu",
+          "ko": "우유"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%89%9B%E4%B9%B3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%89%9B%E4%B9%B3/?tag="
+      },
+      {
+        "name_ja": "マヨネーズ",
+        "amount": "小さじ１",
+        "name_translated": {
+          "en": "mayonnaise",
+          "zh_tw": "美乃滋",
+          "zh_cn": "蛋黄酱",
+          "vi": "sốt mayonnaise",
+          "hi": "मेयोनेज़",
+          "ru": "майонез",
+          "th": "มายองเนส",
+          "id": "mayones",
+          "ms": "mayonis",
+          "ko": "마요네즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%83%A8%E3%83%8D%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%83%A8%E3%83%8D%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "ミツカン　追いがつおつゆ２倍",
+        "amount": "小さじ１",
+        "name_translated": {
+          "en": "Mizkan Oigatsu Otsuyu x2",
+          "zh_tw": "味滋館大月大津 x2",
+          "zh_cn": "味滋馆大月大津 x2",
+          "vi": "Mizkan Oigatsu Otsuyu x2",
+          "hi": "मिज़कान ओइगात्सु ओत्सुयु x2",
+          "ru": "Мизкан Ойгацу Оцую x2",
+          "th": "มิซคัง โออิงัตสึ โอทสึยุ x2",
+          "id": "Mizkan Oigatsu Otsuyu x2",
+          "ms": "Mizkan Oigatsu Otsuyu x2",
+          "ko": "미쓰칸 쫓는 츠츠유 2배"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D/?tag="
+      },
+      {
+        "name_ja": "ピザ用チーズ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "cheese for pizza",
+          "zh_tw": "披薩用起司",
+          "zh_cn": "披萨用奶酪",
+          "vi": "phô mai cho pizza",
+          "hi": "पिज्जा के लिए पनीर",
+          "ru": "сыр для пиццы",
+          "th": "ชีสสำหรับพิซซ่า",
+          "id": "keju untuk pizza",
+          "ms": "keju untuk pizza",
+          "ko": "피자용 치즈"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%94%E3%82%B6%E7%94%A8%E3%83%81%E3%83%BC%E3%82%BA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%94%E3%82%B6%E7%94%A8%E3%83%81%E3%83%BC%E3%82%BA/?tag="
+      },
+      {
+        "name_ja": "粗挽き黒こしょう",
+        "amount": "お好みで",
+        "name_translated": {
+          "en": "coarsely ground black pepper",
+          "zh_tw": "粗磨黑胡椒",
+          "zh_cn": "粗磨黑胡椒",
+          "vi": "hạt tiêu đen xay thô",
+          "hi": "दरदरी पिसी हुई काली मिर्च",
+          "ru": "черный перец грубого помола",
+          "th": "พริกไทยดำป่นหยาบ",
+          "id": "lada hitam yang digiling kasar",
+          "ms": "lada hitam yang dikisar kasar",
+          "ko": "거친 까만 후추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%97%E6%8C%BD%E3%81%8D%E9%BB%92%E3%81%93%E3%81%97%E3%82%87%E3%81%86/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "耐熱容器に、ほうれんそう（冷凍）、スライサーでスライスしたたまねぎ、キッチンバサミで１ｃｍ幅に切ったベーコンを入れ、「追いがつおつゆ２倍」をかけ、ふんわりとラップをし、電子レンジ（６００Ｗ）で２分加熱する。加熱後、軽く混ぜ、さらに電子レンジ（６００Ｗ）で１分加熱し、混ぜ合わせる。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "をのせる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "に注ぐ。（注ぎ口のある計量カップがおすすめです）",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      },
+      {
+        "name_ja": "４",
+        "amount": "にピザ用チーズをのせ、オーブントースター（約１０００Ｗ）で１０～１２分加熱する。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%94&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%94/?tag="
+      },
+      {
+        "name_ja": "にんじんとツナと豆腐のキッシュ風",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Carrot, tuna and tofu quiche style",
+          "zh_tw": "胡蘿蔔、鮪魚和豆腐乳蛋餅風格",
+          "zh_cn": "胡萝卜、金枪鱼和豆腐乳蛋饼风格",
+          "vi": "Bánh quiche cà rốt, cá ngừ và đậu phụ",
+          "hi": "गाजर, ट्यूना और टोफू जैसी शैली",
+          "ru": "Запеканка из моркови, тунца и тофу",
+          "th": "สไตล์คีชแครอท ทูน่า และเต้าหู้",
+          "id": "Gaya quiche wortel, tuna, dan tahu",
+          "ms": "Lobak merah, tuna dan gaya quiche tauhu",
+          "ko": "당근과 참치와 두부의 키시 스타일"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%81%A8%E3%83%84%E3%83%8A%E3%81%A8%E8%B1%86%E8%85%90%E3%81%AE%E3%82%AD%E3%83%83%E3%82%B7%E3%83%A5%E9%A2%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93%E3%81%A8%E3%83%84%E3%83%8A%E3%81%A8%E8%B1%86%E8%85%90%E3%81%AE%E3%82%AD%E3%83%83%E3%82%B7%E3%83%A5%E9%A2%A8/?tag="
+      },
+      {
+        "name_ja": "レンジでお手軽！スコップ餃子",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Easy to use in the microwave! scoop gyoza",
+          "zh_tw": "方便在微波爐中使用！舀餃子",
+          "zh_cn": "方便在微波炉中使用！舀饺子",
+          "vi": "Dễ dàng sử dụng trong lò vi sóng! múc gyoza",
+          "hi": "माइक्रोवेव में उपयोग करना आसान! स्कूप ग्योज़ा",
+          "ru": "Удобно использовать в микроволновке! совок гёдза",
+          "th": "ใช้งานง่ายในไมโครเวฟ! ตักเกี๊ยวซ่า",
+          "id": "Mudah digunakan dalam microwave! sendok gyoza",
+          "ms": "Mudah digunakan dalam ketuhar gelombang mikro! scoop gyoza",
+          "ko": "레인지로 간편! 국자 만두"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A7%E3%81%8A%E6%89%8B%E8%BB%BD%EF%BC%81%E3%82%B9%E3%82%B3%E3%83%83%E3%83%97%E9%A4%83%E5%AD%90&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A7%E3%81%8A%E6%89%8B%E8%BB%BD%EF%BC%81%E3%82%B9%E3%82%B3%E3%83%83%E3%83%97%E9%A4%83%E5%AD%90/?tag="
+      },
+      {
+        "name_ja": "フライパンで！包まないカンタン小籠包",
+        "amount": "適量",
+        "name_translated": {
+          "en": "In a frying pan! Easy no-wrapping xiao long bao",
+          "zh_tw": "在煎鍋裡！簡易免包裝小籠包",
+          "zh_cn": "在煎锅里！简易免包装小笼包",
+          "vi": "Trong một cái chảo rán! Tiểu long bao dễ dàng không cần gói",
+          "hi": "एक फ्राइंग पैन में! आसान नो-रैपिंग जिओ लॉन्ग बाओ",
+          "ru": "На сковороде! Легкий Сяо Лонг Бао без упаковки",
+          "th": "ในกระทะ! เสี่ยวหลงเปาง่ายๆ ไม่ต้องห่อ",
+          "id": "Di penggorengan! Xiao long bao yang mudah tanpa pembungkus",
+          "ms": "Dalam kuali! Mudah tanpa pembalut xiao long bao",
+          "ko": "프라이팬에! 싸지 않는 간단 小包包"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%91%E3%83%B3%E3%81%A7%EF%BC%81%E5%8C%85%E3%81%BE%E3%81%AA%E3%81%84%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E5%B0%8F%E7%B1%A0%E5%8C%85&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%95%E3%83%A9%E3%82%A4%E3%83%91%E3%83%B3%E3%81%A7%EF%BC%81%E5%8C%85%E3%81%BE%E3%81%AA%E3%81%84%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%B3%E5%B0%8F%E7%B1%A0%E5%8C%85/?tag="
+      }
+    ],
+    "steps_ja": [
+      "耐熱容器に、ほうれんそう（冷凍）、スライサーでスライスしたたまねぎ、キッチンバサミで１ｃｍ幅に切ったベーコンを入れ、「追いがつおつゆ２倍」をかけ、ふんわりとラップをし、電子レンジ（６００Ｗ）で２分加熱する。加熱後、軽く混ぜ、さらに電子レンジ（６００Ｗ）で１分加熱し、混ぜ合わせる。",
+      "アルミカップにぎょうざの皮を１枚ずつしき、１をのせる。",
+      "器に<Ａ>を入れよく混ぜ、２に注ぐ。（注ぎ口のある計量カップがおすすめです）",
+      "にピザ用チーズをのせ、オーブントースター（約１０００Ｗ）で１０～１２分加熱する。",
+      "にんじんとツナと豆腐のキッシュ風",
+      "レンジでお手軽！スコップ餃子",
+      "フライパンで！包まないカンタン小籠包"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Easy quiche with gyoza wrappers",
+      "zh_tw": "簡單的乳蛋餅配餃子皮",
+      "zh_cn": "简单的乳蛋饼配饺子皮",
+      "vi": "Quiche dễ dàng với giấy gói gyoza",
+      "hi": "ग्योज़ा रैपर के साथ आसान quiche",
+      "ru": "Легкий киш с обертками гёдза",
+      "th": "คีชง่ายๆ ด้วยห่อเกี๊ยวซ่า",
+      "id": "Quiche mudah dengan bungkus gyoza",
+      "ms": "Quiche mudah dengan pembalut gyoza",
+      "ko": "만두 껍질로 간편한 키시"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "In a heat-resistant container, put spinach (frozen), onion sliced ​​with a slicer, and bacon cut into 1cm-wide pieces with kitchen scissors, pour over 2x Oigatsuotsuyu, wrap loosely in plastic wrap, and heat in the microwave (600W) for 2 minutes. After heating, mix gently, then heat in the microwave (600W) for 1 minute and mix.",
+        "Place one layer of gyoza skin on an aluminum cup and place 1 on top.",
+        "Add <A> to a bowl, mix well, and pour into 2. (We recommend a measuring cup with a spout.)",
+        "Top with pizza cheese and heat in a toaster oven (approx. 1000W) for 10 to 12 minutes.",
+        "Carrot, tuna and tofu quiche style",
+        "Easy to use in the microwave! scoop gyoza",
+        "In a frying pan! Easy no-wrapping xiao long bao"
+      ],
+      "zh_tw": [
+        "在耐熱容器中放入菠菜（冷凍）、用切片機切成片的洋蔥、用廚房剪刀切成1厘米寬的培根，倒在2x Oigatsuotsuyu上，鬆散地用保鮮膜包起來，然後在微波爐（600W）中加熱2分鐘。加熱後輕輕混合，然後在微波爐（600W）中加熱1分鐘並混合。",
+        "將一層餃子皮放在鋁杯上，然後將 1 個放在上面。",
+        "將<A>加入碗中，攪拌均勻，然後倒入2中。 （我們建議使用有噴嘴的量杯。）",
+        "在上面放上披薩乳酪，然後在烤箱（約 1000W）中加熱 10 至 12 分鐘。",
+        "胡蘿蔔、鮪魚和豆腐乳蛋餅風格",
+        "方便在微波爐中使用！舀餃子",
+        "在煎鍋裡！簡易免包裝小籠包"
+      ],
+      "zh_cn": [
+        "在耐热容器中放入菠菜（冷冻）、用切片机切成片的洋葱、用厨房剪刀切成1厘米宽的培根，倒在2x Oigatsuotsuyu上，松散地用保鲜膜包起来，然后在微波炉（600W）中加热2分钟。加热后轻轻混合，然后在微波炉（600W）中加热1分钟并混合。",
+        "将一层饺子皮放在铝杯上，然后将 1 个放在上面。",
+        "将<A>加入碗中，搅拌均匀，然后倒入2中。（我们建议使用带喷嘴的量杯。）",
+        "在上面放上披萨奶酪，然后在烤箱（约 1000W）中加热 10 至 12 分钟。",
+        "胡萝卜、金枪鱼和豆腐乳蛋饼风格",
+        "方便在微波炉中使用！舀饺子",
+        "在煎锅里！简易免包装小笼包"
+      ],
+      "vi": [
+        "Trong hộp chịu nhiệt, cho rau bina (đông lạnh), hành tây thái lát bằng máy thái và thịt xông khói cắt thành từng miếng rộng 1cm bằng kéo nhà bếp, đổ lên 2x Oigatsuotsuyu, bọc lỏng trong màng bọc thực phẩm và hâm nóng trong lò vi sóng (600W) trong 2 phút. Sau khi đun nóng, trộn nhẹ nhàng rồi cho vào lò vi sóng (600W) đun trong 1 phút rồi trộn đều.",
+        "Đặt một lớp vỏ gyoza lên cốc nhôm và đặt 1 lớp lên trên.",
+        "Thêm <A> vào tô, trộn đều và đổ vào 2. (Chúng tôi khuyên dùng cốc đong có vòi.)",
+        "Phủ phô mai pizza lên trên và đun nóng trong lò nướng bánh mì (khoảng 1000W) trong 10 đến 12 phút.",
+        "Bánh quiche cà rốt, cá ngừ và đậu phụ",
+        "Dễ dàng sử dụng trong lò vi sóng! múc gyoza",
+        "Trong một cái chảo rán! Tiểu long bao dễ dàng không cần gói"
+      ],
+      "hi": [
+        "एक गर्मी प्रतिरोधी कंटेनर में, पालक (जमे हुए), एक स्लाइसर के साथ कटा हुआ प्याज, और रसोई कैंची के साथ 1 सेमी चौड़े टुकड़ों में कटा हुआ बेकन डालें, 2x ओइगात्सुओत्सुयू डालें, प्लास्टिक की चादर में ढीला लपेटें, और 2 मिनट के लिए माइक्रोवेव (600W) में गर्म करें। गर्म करने के बाद धीरे-धीरे मिलाएं, फिर माइक्रोवेव (600W) में 1 मिनट तक गर्म करें और मिलाएं।",
+        "एल्युमिनियम कप पर ग्योज़ा त्वचा की एक परत रखें और उसके ऊपर एक परत रखें।",
+        "एक कटोरे में <ए> डालें, अच्छी तरह मिलाएं, और 2 में डालें। (हम टोंटी के साथ मापने वाले कप की सलाह देते हैं।)",
+        "ऊपर पिज़्ज़ा चीज़ डालें और 10 से 12 मिनट के लिए टोस्टर ओवन (लगभग 1000W) में गरम करें।",
+        "गाजर, ट्यूना और टोफू जैसी शैली",
+        "माइक्रोवेव में उपयोग करना आसान! स्कूप ग्योज़ा",
+        "एक फ्राइंग पैन में! आसान नो-रैपिंग जिओ लॉन्ग बाओ"
+      ],
+      "ru": [
+        "В термостойкий контейнер положите шпинат (замороженный), нарезанный слайсером лук и нарезанный кухонными ножницами бекон на кусочки шириной 1 см, залейте 2x Oigatsuotsuyu, неплотно заверните в пищевую пленку и разогрейте в микроволновой печи (600 Вт) в течение 2 минут. После нагрева аккуратно перемешайте, затем нагрейте в микроволновой печи (600 Вт) в течение 1 минуты и перемешайте.",
+        "Положите один слой кожицы гёдза на алюминиевую чашку и положите еще один сверху.",
+        "Добавьте <A> в миску, хорошо перемешайте и перелейте в 2. (Мы рекомендуем использовать мерный стакан с носиком.)",
+        "Сверху посыпьте пиццу сыром и разогрейте в тостере (около 1000 Вт) в течение 10–12 минут.",
+        "Запеканка из моркови, тунца и тофу",
+        "Удобно использовать в микроволновке! совок гёдза",
+        "На сковороде! Легкий Сяо Лонг Бао без упаковки"
+      ],
+      "th": [
+        "ในภาชนะทนความร้อน ใส่ผักโขม (แช่แข็ง) หัวหอมหั่นด้วยเครื่องสไลด์ และเบคอนหั่นเป็นชิ้นกว้าง 1 ซม. ด้วยกรรไกรทำครัว เท Oigatsuotsuyu ลงไป 2 รอบ ห่ออย่างหลวมๆ ในแรปพลาสติก แล้วนำไปให้ความร้อนในไมโครเวฟ (600W) เป็นเวลา 2 นาที หลังจากทำความร้อนแล้ว ให้ผสมเบาๆ แล้วนำไปให้ความร้อนในไมโครเวฟ (600W) เป็นเวลา 1 นาที แล้วคนให้เข้ากัน",
+        "วางเปลือกเกี๊ยวซ่า 1 ชั้นลงบนถ้วยอลูมิเนียมแล้ววาง 1 ชั้นไว้ด้านบน",
+        "เพิ่ม <A> ลงในชาม ผสมให้เข้ากัน แล้วเทลงใน 2 (เราขอแนะนำถ้วยตวงที่มีพวยกา)",
+        "โรยหน้าด้วยพิซซ่าชีสและนำไปอุ่นในเตาปิ้งขนมปัง (ประมาณ 1,000 วัตต์) เป็นเวลา 10 ถึง 12 นาที",
+        "สไตล์คีชแครอท ทูน่า และเต้าหู้",
+        "ใช้งานง่ายในไมโครเวฟ! ตักเกี๊ยวซ่า",
+        "ในกระทะ! เสี่ยวหลงเปาง่ายๆ ไม่ต้องห่อ"
+      ],
+      "id": [
+        "Dalam wadah tahan panas, masukkan bayam (beku), bawang bombay yang diiris dengan alat pengiris, dan bacon dipotong selebar 1 cm dengan gunting dapur, tuang 2x Oigatsuotsuyu, bungkus longgar dengan plastik wrap, dan panaskan dalam microwave (600W) selama 2 menit. Setelah dipanaskan, aduk perlahan, lalu panaskan dalam microwave (600W) selama 1 menit dan aduk.",
+        "Tempatkan satu lapisan kulit gyoza pada cangkir aluminium dan letakkan 1 di atasnya.",
+        "Tambahkan <A> ke dalam mangkuk, aduk rata, dan tuangkan ke dalam 2. (Kami merekomendasikan gelas ukur dengan cerat.)",
+        "Taburi dengan keju pizza dan panaskan dalam oven pemanggang roti (kira-kira 1000W) selama 10 hingga 12 menit.",
+        "Gaya quiche wortel, tuna, dan tahu",
+        "Mudah digunakan dalam microwave! sendok gyoza",
+        "Di penggorengan! Xiao long bao yang mudah tanpa pembungkus"
+      ],
+      "ms": [
+        "Dalam bekas tahan panas, letakkan bayam (beku), bawang yang dihiris dengan penghiris, dan bacon dipotong menjadi kepingan selebar 1cm dengan gunting dapur, tuangkan 2x Oigatsuotsuyu, bungkus dengan longgar dalam bungkus plastik, dan panaskan dalam ketuhar gelombang mikro (600W) selama 2 minit. Selepas dipanaskan, gaul perlahan-lahan, kemudian panaskan dalam ketuhar gelombang mikro (600W) selama 1 minit dan gaul.",
+        "Letakkan satu lapisan kulit gyoza pada cawan aluminium dan letakkan 1 di atas.",
+        "Masukkan <A> ke dalam mangkuk, gaul rata dan tuangkan ke dalam 2. (Kami mengesyorkan cawan penyukat dengan muncung.)",
+        "Teratas dengan keju piza dan panaskan dalam ketuhar pembakar roti (lebih kurang 1000W) selama 10 hingga 12 minit.",
+        "Lobak merah, tuna dan gaya quiche tauhu",
+        "Mudah digunakan dalam ketuhar gelombang mikro! scoop gyoza",
+        "Dalam kuali! Mudah tanpa pembalut xiao long bao"
+      ],
+      "ko": [
+        "내열 용기에 시금치(냉동), 슬라이서로 슬라이스한 양파, 키친 바사미로 1cm 폭으로 자른 베이컨을 넣고, \"추월 가루 2배\"를 걸고 부드럽게 랩을 하고, 전자레인지(600W)로 2분 가열한다. 가열 후, 가볍게 혼합하고, 또한 전자 레인지(600W)로 1분 가열하고, 혼합한다.",
+        "알루미늄 컵에 간장 껍질을 1장씩 넣고 1을 얹는다.",
+        "그릇에 <A>를 넣고 잘 섞고 2에 붓는다. (주문이 있는 계량 컵을 추천합니다)",
+        "에 피자용 치즈를 얹고 오븐 토스터(약 1000W)로 10~12분 가열한다.",
+        "당근과 참치와 두부의 키시 스타일",
+        "레인지로 간편! 국자 만두",
+        "프라이팬에! 싸지 않는 간단 小包包"
+      ]
+    }
   }
 ]

@@ -380405,5 +380405,258 @@
         "프라이팬에! 싸지 않는 간단 小包包"
       ]
     }
+  },
+  {
+    "id": "64a52cd5",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=24236",
+    "source_site": "Mizkan",
+    "title_ja": "果実とゼリーの「フルーティス　シャインマスカット」ソーダ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "フルーティス　シャインマスカット",
+        "amount": "２５ｍｌ",
+        "name_translated": {
+          "en": "Fruitis Shine Muscat",
+          "zh_tw": "果香閃耀玫瑰香",
+          "zh_cn": "果香闪耀玫瑰香",
+          "vi": "Fruitis Shine Muscat",
+          "hi": "फ्रूटाइटिस शाइन मस्कट",
+          "ru": "Фрутис Шайн Мускат",
+          "th": "ฟรุ๊ตติส ชายน์ มัสกัต",
+          "id": "Buah-buahan Bersinar Muscat",
+          "ms": "Fruitis Shine Muscat",
+          "ko": "과일 샤인 무스카트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%80%80%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%95%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%80%80%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "水",
+        "amount": "５０ｍｌ",
+        "name_translated": {
+          "en": "water",
+          "zh_tw": "水",
+          "zh_cn": "水",
+          "vi": "Nước",
+          "hi": "पानी",
+          "ru": "вода",
+          "th": "น้ำ",
+          "id": "air",
+          "ms": "air",
+          "ko": "물"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4/?tag="
+      },
+      {
+        "name_ja": "粉ゼラチン",
+        "amount": "１．５ｇ",
+        "name_translated": {
+          "en": "powdered gelatin",
+          "zh_tw": "明膠粉",
+          "zh_cn": "明胶粉",
+          "vi": "gelatin dạng bột",
+          "hi": "पाउडर जिलेटिन",
+          "ru": "порошкообразный желатин",
+          "th": "เจลาตินผง",
+          "id": "agar-agar bubuk",
+          "ms": "serbuk gelatin",
+          "ko": "분말 젤라틴"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B2%89%E3%82%BC%E3%83%A9%E3%83%81%E3%83%B3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B2%89%E3%82%BC%E3%83%A9%E3%83%81%E3%83%B3/?tag="
+      },
+      {
+        "name_ja": "フルーティス　シャインマスカット",
+        "amount": "５０ｍｌ",
+        "name_translated": {
+          "en": "Fruitis Shine Muscat",
+          "zh_tw": "果香閃耀玫瑰香",
+          "zh_cn": "果香闪耀玫瑰香",
+          "vi": "Fruitis Shine Muscat",
+          "hi": "फ्रूटाइटिस शाइन मस्कट",
+          "ru": "Фрутис Шайн Мускат",
+          "th": "ฟรุ๊ตติส ชายน์ มัสกัต",
+          "id": "Buah-buahan Bersinar Muscat",
+          "ms": "Fruitis Shine Muscat",
+          "ko": "과일 샤인 무스카트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%95%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%80%80%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%95%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%80%80%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "炭酸水　（無糖）",
+        "amount": "１５０ｍｌ",
+        "name_translated": {
+          "en": "Carbonated water (unsweetened)",
+          "zh_tw": "碳酸水（不加糖）",
+          "zh_cn": "碳酸水（不加糖）",
+          "vi": "Nước có ga (không đường)",
+          "hi": "कार्बोनेटेड पानी (बिना मीठा)",
+          "ru": "Газированная вода (несладкая)",
+          "th": "น้ำอัดลม (ไม่หวาน)",
+          "id": "Air berkarbonasi (tanpa pemanis)",
+          "ms": "Air berkarbonat (tanpa gula)",
+          "ko": "탄산수(무당)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%82%AD%E9%85%B8%E6%B0%B4%E3%80%80%EF%BC%88%E7%84%A1%E7%B3%96%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%82%AD%E9%85%B8%E6%B0%B4%E3%80%80%EF%BC%88%E7%84%A1%E7%B3%96%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "マスカット",
+        "amount": "３粒",
+        "name_translated": {
+          "en": "muscat",
+          "zh_tw": "馬斯喀特",
+          "zh_cn": "马斯喀特",
+          "vi": "xạ hương",
+          "hi": "मस्कट",
+          "ru": "Мускат",
+          "th": "มัสกัต",
+          "id": "otot",
+          "ms": "muscat",
+          "ko": "무스카트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "小鍋に「フルーティス　シャインマスカット」と水を入れて、火にかけ、粉ゼラチンを入れてよくとかす。粗熱が取れたら、バットに移し冷蔵庫で冷やし固める。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "固まったら、フォークなどでくずし、グラスに入れる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "に「フルーティス　シャインマスカット」と炭酸水を入れてよく混ぜ、マスカットを入れる。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "小鍋に「フルーティス　シャインマスカット」と水を入れて、火にかけ、粉ゼラチンを入れてよくとかす。粗熱が取れたら、バットに移し冷蔵庫で冷やし固める。",
+      "固まったら、フォークなどでくずし、グラスに入れる。",
+      "に「フルーティス　シャインマスカット」と炭酸水を入れてよく混ぜ、マスカットを入れる。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Fruit and jelly “Fruitis Shine Muscat” soda",
+      "zh_tw": "果実とゼリーの「フルーティス　シャインマスカット」ソーダ",
+      "zh_cn": "水果和果冻“Fruitis Shine Muscat”苏打水",
+      "vi": "Soda thạch trái cây “Fruitis Shine Muscat”",
+      "hi": "फल और जेली \"फ्रूइटिस शाइन मस्कट\" सोडा",
+      "ru": "Фруктово-желейная газировка «Fruitis Shine Muscat»",
+      "th": "ผลไม้และเยลลี่โซดา “Fruitis Shine Muscat”",
+      "id": "Soda buah dan jeli “Fruitis Shine Muscat”.",
+      "ms": "Buah dan jeli soda \"Fruitis Shine Muscat\".",
+      "ko": "과일과 젤리의 \"프루티스 샤인 무스카트\"소다"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Put ``Fruitis Shine Muscat'' and water in a small pot, heat, add powdered gelatin and stir well. Once it has cooled down, transfer it to a vat and let it cool and harden in the refrigerator.",
+        "When it hardens, break it up with a fork and pour it into a glass.",
+        "Add ``Fruitis Shine Muscat'' and carbonated water, mix well, and add Muscat."
+      ],
+      "zh_tw": [
+        "將「Fruitis Shine Muscat」和水放入小鍋中，加熱，加入吉利丁粉攪拌均勻。冷卻後，將其轉移到大桶中，並在冰箱中冷卻並硬化。",
+        "當它變硬時，用叉子將其打碎並倒入玻璃杯中。",
+        "に「フルーティス　シャインマスカット」と炭酸水を入れてよく混ぜ、マスカットを入れる。"
+      ],
+      "zh_cn": [
+        "将“Fruitis Shine Muscat”和水放入小锅中，加热，加入吉利丁粉搅拌均匀。冷却后，将其转移到大桶中，并在冰箱中冷却并硬化。",
+        "当它变硬时，用叉子将其打碎并倒入玻璃杯中。",
+        "添加“Fruitis Shine Muscat”和碳酸水，搅拌均匀，然后添加玫瑰香。"
+      ],
+      "vi": [
+        "Cho ``Fruitis Shine Muscat'' và nước vào nồi nhỏ, đun nóng, thêm gelatin dạng bột vào và khuấy đều. Sau khi nguội, chuyển nó vào thùng và để nguội và cứng lại trong tủ lạnh.",
+        "Khi nó cứng lại, dùng nĩa bẻ nhỏ và đổ vào ly.",
+        "Thêm ``Fruitis Shine Muscat'' và nước có ga, trộn đều rồi thêm Muscat."
+      ],
+      "hi": [
+        "एक छोटे बर्तन में ``फ्रूइटिस शाइन मस्कट'' और पानी डालें, गरम करें, पाउडर जिलेटिन डालें और अच्छी तरह हिलाएँ। एक बार जब यह ठंडा हो जाए, तो इसे एक बर्तन में स्थानांतरित करें और इसे रेफ्रिजरेटर में ठंडा और सख्त होने दें।",
+        "जब यह सख्त हो जाए तो इसे कांटे से तोड़ें और एक गिलास में डालें।",
+        "``फ्रूइटिस शाइन मस्कट'' और कार्बोनेटेड पानी डालें, अच्छी तरह मिलाएँ और मस्कट डालें।"
+      ],
+      "ru": [
+        "Поместите «Fruitis Shine Muscat» и воду в небольшую кастрюлю, нагрейте, добавьте порошкообразный желатин и хорошо перемешайте. Как только он остынет, переложите его в чан и дайте ему остыть и затвердеть в холодильнике.",
+        "Когда он затвердеет, разломите его вилкой и перелейте в стакан.",
+        "Добавьте «Fruitis Shine Muscat» и газированную воду, хорошо перемешайте и добавьте Мускат."
+      ],
+      "th": [
+        "ใส่ ``Fruitis Shine Muscat'' และน้ำลงในหม้อขนาดเล็ก ตั้งไฟให้ร้อน ใส่ผงเจลาตินลงไป คนให้เข้ากัน เมื่อเย็นลงแล้ว ให้นำไปแช่ในถัง ปล่อยให้เย็นและแข็งตัวในตู้เย็น",
+        "เมื่อแข็งตัวแล้วให้ใช้ส้อมทุบแล้วเทใส่แก้ว",
+        "เติม ``Fruitis Shine Muscat'' และน้ำอัดลม ผสมให้เข้ากัน และเพิ่ม Muscat"
+      ],
+      "id": [
+        "Masukkan ``Fruitis Shine Muscat'' dan air ke dalam panci kecil, panaskan, tambahkan bubuk gelatin dan aduk rata. Setelah dingin, pindahkan ke dalam tong dan biarkan dingin dan mengeras di lemari es.",
+        "Jika sudah mengeras, pecahkan dengan garpu dan tuang ke dalam gelas.",
+        "Tambahkan ``Fruitis Shine Muscat'' dan air berkarbonasi, aduk rata, lalu tambahkan Muscat."
+      ],
+      "ms": [
+        "Masukkan ``Fruitis Shine Muscat'' dan air dalam periuk kecil, panaskan, masukkan serbuk gelatin dan kacau rata. Setelah ia sejuk, pindahkan ke dalam tong dan biarkan ia sejuk dan mengeras di dalam peti sejuk.",
+        "Apabila ia mengeras, pecahkan dengan garpu dan tuangkan ke dalam gelas.",
+        "Masukkan ``Fruitis Shine Muscat'' dan air berkarbonat, gaul rata, dan masukkan Muscat."
+      ],
+      "ko": [
+        "작은 냄비에 \"프루티스 샤인 무스카트\"와 물을 넣고 불에 넣고 가루 젤라틴을 넣어 잘 빗어. 조열이 취해지면, 배트에 옮기고 냉장고에서 식히고 굳힌다.",
+        "굳어지면, 포크 등으로 찌그러뜨리고, 글라스에 넣는다.",
+        "에 \"프루티스 샤인 무스카트\"와 탄산수를 넣고 잘 섞어 무스카트를 넣는다."
+      ]
+    }
   }
 ]

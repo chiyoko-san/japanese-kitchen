@@ -382333,5 +382333,1542 @@
         "그릇에 담고 있으면 굽고 시시토 등을 장식한다."
       ]
     }
+  },
+  {
+    "id": "383ca141",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/706346/",
+    "source_site": "Ajinomoto",
+    "title_ja": "かぼちゃのそぼろ煮",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "エネルギー",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "energy",
+          "zh_tw": "活力",
+          "zh_cn": "活力",
+          "vi": "năng lượng",
+          "hi": "ऊर्जा",
+          "ru": "энергия",
+          "th": "พลังงาน",
+          "id": "energi",
+          "ms": "tenaga",
+          "ko": "에너지"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "282",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "282",
+          "zh_tw": "第282章",
+          "zh_cn": "第282章",
+          "vi": "282",
+          "hi": "282",
+          "ru": "282",
+          "th": "282",
+          "id": "282",
+          "ms": "282",
+          "ko": "282"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=282&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/282/?tag="
+      },
+      {
+        "name_ja": "塩分",
+        "amount": "g",
+        "name_translated": {
+          "en": "salt",
+          "zh_tw": "鹽",
+          "zh_cn": "盐",
+          "vi": "muối",
+          "hi": "नमक",
+          "ru": "соль",
+          "th": "เกลือ",
+          "id": "garam",
+          "ms": "garam",
+          "ko": "염분"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9%E5%88%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9%E5%88%86/?tag="
+      },
+      {
+        "name_ja": "1.5",
+        "amount": "g",
+        "name_translated": {
+          "en": "1.5",
+          "zh_tw": "1.5",
+          "zh_cn": "1.5",
+          "vi": "1,5",
+          "hi": "1.5",
+          "ru": "1,5",
+          "th": "1.5",
+          "id": "1.5",
+          "ms": "1.5",
+          "ko": "1.5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=1.5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/1.5/?tag="
+      },
+      {
+        "name_ja": "たんぱく質",
+        "amount": "g",
+        "name_translated": {
+          "en": "protein",
+          "zh_tw": "蛋白質",
+          "zh_cn": "蛋白质",
+          "vi": "chất đạm",
+          "hi": "प्रोटीन",
+          "ru": "белок",
+          "th": "โปรตีน",
+          "id": "protein",
+          "ms": "protein",
+          "ko": "단백질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "12.5",
+        "amount": "g",
+        "name_translated": {
+          "en": "12.5",
+          "zh_tw": "12.5",
+          "zh_cn": "12.5",
+          "vi": "12,5",
+          "hi": "12.5",
+          "ru": "12,5",
+          "th": "12.5",
+          "id": "12.5",
+          "ms": "12.5",
+          "ko": "12.5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=12.5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/12.5/?tag="
+      },
+      {
+        "name_ja": "脂質",
+        "amount": "g",
+        "name_translated": {
+          "en": "lipid",
+          "zh_tw": "脂質",
+          "zh_cn": "脂质",
+          "vi": "chất béo",
+          "hi": "लिपिड",
+          "ru": "липид",
+          "th": "ไขมัน",
+          "id": "lipid",
+          "ms": "lipid",
+          "ko": "지질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%84%82%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%84%82%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "11.4",
+        "amount": "g",
+        "name_translated": {
+          "en": "11.4",
+          "zh_tw": "11.4",
+          "zh_cn": "11.4",
+          "vi": "11.4",
+          "hi": "11.4",
+          "ru": "11.4",
+          "th": "11.4",
+          "id": "11.4",
+          "ms": "11.4",
+          "ko": "11.4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=11.4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/11.4/?tag="
+      },
+      {
+        "name_ja": "もっと見る",
+        "amount": "適量",
+        "name_translated": {
+          "en": "See more",
+          "zh_tw": "看更多",
+          "zh_cn": "查看更多",
+          "vi": "Xem thêm",
+          "hi": "और देखें",
+          "ru": "Посмотреть больше",
+          "th": "ดูเพิ่มเติม",
+          "id": "Lihat selengkapnya",
+          "ms": "Lihat lagi",
+          "ko": "더 보기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B/?tag="
+      },
+      {
+        "name_ja": "マイレシピにも保存！",
+        "amount": "LINEに保存",
+        "name_translated": {
+          "en": "Save it to my recipes too!",
+          "zh_tw": "也將它保存到我的食譜中！",
+          "zh_cn": "也将它保存到我的食谱中！",
+          "vi": "Lưu nó vào công thức nấu ăn của tôi nữa!",
+          "hi": "इसे मेरे व्यंजनों में भी सहेजें!",
+          "ru": "Сохраняйте и вы в мои рецепты!",
+          "th": "บันทึกลงในสูตรของฉันด้วย!",
+          "id": "Simpan ke resep saya juga!",
+          "ms": "Simpan ke resipi saya juga!",
+          "ko": "마이 레시피에도 저장!"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81/?tag="
+      },
+      {
+        "name_ja": "マイレシピに保存",
+        "amount": "-",
+        "name_translated": {
+          "en": "Save to My Recipe",
+          "zh_tw": "儲存到我的食譜",
+          "zh_cn": "保存到我的食谱",
+          "vi": "Lưu vào Công thức của tôi",
+          "hi": "मेरी रेसिपी में सहेजें",
+          "ru": "Сохранить в мой рецепт",
+          "th": "บันทึกลงในสูตรของฉัน",
+          "id": "Simpan ke Resep Saya",
+          "ms": "Simpan ke Resipi Saya",
+          "ko": "내 조리법에 저장"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98/?tag="
+      },
+      {
+        "name_ja": "リンク",
+        "amount": "外部タブで開く",
+        "name_translated": {
+          "en": "link",
+          "zh_tw": "關聯",
+          "zh_cn": "关联",
+          "vi": "liên kết",
+          "hi": "जोड़ना",
+          "ru": "связь",
+          "th": "ลิงค์",
+          "id": "link",
+          "ms": "pautan",
+          "ko": "링크"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AA%E3%83%B3%E3%82%AF/?tag="
+      },
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "1",
+        "amount": "かぼちゃは種とワタを取り除き、３ｃｍ角に切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/1/?tag="
+      },
+      {
+        "name_ja": "2",
+        "amount": "鍋に油を熱し、ひき肉を入れ、菜ばし３～４本でかき混ぜそぼろを作る。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/2/?tag="
+      },
+      {
+        "name_ja": "3",
+        "amount": "を加えて味をつけ、落としぶたをしてかぼちゃがやわらかくなるまで５分ほど煮る。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/3/?tag="
+      },
+      {
+        "name_ja": "4",
+        "amount": "の水溶き片栗粉を加え、とろみをつける。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/4/?tag="
+      },
+      {
+        "name_ja": "＊",
+        "amount": "水１カップは、２００ｍｌです。",
+        "name_translated": {
+          "en": "*",
+          "zh_tw": "*",
+          "zh_cn": "*",
+          "vi": "*",
+          "hi": "*",
+          "ru": "*",
+          "th": "*",
+          "id": "*",
+          "ms": "*",
+          "ko": "＊"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%8A/?tag="
+      },
+      {
+        "name_ja": "20分以内",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Within 20 minutes",
+          "zh_tw": "20分鐘內",
+          "zh_cn": "20分钟内",
+          "vi": "Trong vòng 20 phút",
+          "hi": "20 मिनट के अंदर",
+          "ru": "В течение 20 минут",
+          "th": "ภายใน 20 นาที",
+          "id": "Dalam waktu 20 menit",
+          "ms": "Dalam masa 20 minit",
+          "ko": "20분 이내"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=20%E5%88%86%E4%BB%A5%E5%86%85&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/20%E5%88%86%E4%BB%A5%E5%86%85/?tag="
+      },
+      {
+        "name_ja": "簡単・時短",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Easy and time saving",
+          "zh_tw": "簡單又省時",
+          "zh_cn": "简单又省时",
+          "vi": "Dễ dàng và tiết kiệm thời gian",
+          "hi": "आसान और समय की बचत",
+          "ru": "Легко и экономит время",
+          "th": "ง่ายและประหยัดเวลา",
+          "id": "Mudah dan menghemat waktu",
+          "ms": "Mudah dan menjimatkan masa",
+          "ko": "간단・시단"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%B0%A1%E5%8D%98%E3%83%BB%E6%99%82%E7%9F%AD&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%B0%A1%E5%8D%98%E3%83%BB%E6%99%82%E7%9F%AD/?tag="
+      },
+      {
+        "name_ja": "野菜たっぷり",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Lots of vegetables",
+          "zh_tw": "很多蔬菜",
+          "zh_cn": "很多蔬菜",
+          "vi": "Rất nhiều rau",
+          "hi": "बहुत सारी सब्जियाँ",
+          "ru": "Много овощей",
+          "th": "ผักมากมาย",
+          "id": "Banyak sayuran",
+          "ms": "Banyak sayur",
+          "ko": "야채 듬뿍"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "栄養バランス",
+        "amount": "適量",
+        "name_translated": {
+          "en": "nutritional balance",
+          "zh_tw": "營養平衡",
+          "zh_cn": "营养平衡",
+          "vi": "cân bằng dinh dưỡng",
+          "hi": "पोषण संतुलन",
+          "ru": "баланс питания",
+          "th": "ความสมดุลทางโภชนาการ",
+          "id": "keseimbangan nutrisi",
+          "ms": "keseimbangan pemakanan",
+          "ko": "영양 균형"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%A0%84%E9%A4%8A%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9/?tag="
+      },
+      {
+        "name_ja": "ひき肉",
+        "amount": "適量",
+        "name_translated": {
+          "en": "minced meat",
+          "zh_tw": "碎肉",
+          "zh_cn": "碎肉",
+          "vi": "thịt băm",
+          "hi": "कीमा",
+          "ru": "фарш",
+          "th": "เนื้อสับ",
+          "id": "daging cincang",
+          "ms": "daging cincang",
+          "ko": "갈고리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%B2%E3%81%8D%E8%82%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%B2%E3%81%8D%E8%82%89/?tag="
+      },
+      {
+        "name_ja": "かぼちゃ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "pumpkin",
+          "zh_tw": "南瓜",
+          "zh_cn": "南瓜",
+          "vi": "bí ngô",
+          "hi": "कद्दू",
+          "ru": "тыква",
+          "th": "ฟักทอง",
+          "id": "labu kuning",
+          "ms": "labu",
+          "ko": "호박"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8B%E3%81%BC%E3%81%A1%E3%82%83&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8B%E3%81%BC%E3%81%A1%E3%82%83/?tag="
+      },
+      {
+        "name_ja": "メイン料理",
+        "amount": "適量",
+        "name_translated": {
+          "en": "main dish",
+          "zh_tw": "主菜",
+          "zh_cn": "主菜",
+          "vi": "món chính",
+          "hi": "मुख्य पकवान",
+          "ru": "основное блюдо",
+          "th": "อาหารจานหลัก",
+          "id": "hidangan utama",
+          "ms": "hidangan utama",
+          "ko": "메인 요리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%A1%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86/?tag="
+      },
+      {
+        "name_ja": "和風",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Japanese style",
+          "zh_tw": "日式風格",
+          "zh_cn": "日式风格",
+          "vi": "phong cách Nhật Bản",
+          "hi": "जापानी शैली में",
+          "ru": "Японский стиль",
+          "th": "和風",
+          "id": "gaya Jepang",
+          "ms": "gaya Jepun",
+          "ko": "일본식"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%92%8C%E9%A2%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%92%8C%E9%A2%A8/?tag="
+      },
+      {
+        "name_ja": "ほんだし®",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Hondashi®",
+          "zh_tw": "Hondashi®",
+          "zh_cn": "Hondashi®",
+          "vi": "Hondashi®",
+          "hi": "होंडाशी®",
+          "ru": "Хондаши®",
+          "th": "ほんだし®",
+          "id": "Hondashi®",
+          "ms": "Hondashi®",
+          "ko": "혼다시®"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BB%E3%82%93%E3%81%A0%E3%81%97%C2%AE&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BB%E3%82%93%E3%81%A0%E3%81%97%C2%AE/?tag="
+      },
+      {
+        "name_ja": "作り置き",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Pre-made",
+          "zh_tw": "預製的",
+          "zh_cn": "预制的",
+          "vi": "làm sẵn",
+          "hi": "पूर्व निर्मित",
+          "ru": "Готовые",
+          "th": "ทำไว้ล่วงหน้า",
+          "id": "Sudah jadi",
+          "ms": "pra-dibuat",
+          "ko": "만들기 두어"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E4%BD%9C%E3%82%8A%E7%BD%AE%E3%81%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E4%BD%9C%E3%82%8A%E7%BD%AE%E3%81%8D/?tag="
+      }
+    ],
+    "steps_ja": [
+      "かぼちゃは種とワタを取り除き、３ｃｍ角に切る。",
+      "鍋に油を熱し、ひき肉を入れ、菜ばし３～４本でかき混ぜそぼろを作る。",
+      "（１）のかぼちゃ、分量の水を加えて煮立ったら、出てきたアクを取り除き、「ほんだし」、Ａを加えて味をつけ、落としぶたをしてかぼちゃがやわらかくなるまで５分ほど煮る。",
+      "Ｂの水溶き片栗粉を加え、とろみをつける。",
+      "＊水１カップは、２００ｍｌです。"
+    ],
+    "image_url": "https://images.weserv.nl/?url=https://images.microcms-assets.io/assets/3834bb6c71eb4fdd912121537b20e72d/70f873b303d445a58d6e7f9e5fb25abd/recipe_main_image_706346.jpg?fm=webp&q=60&fit=min&w=600&output=jpg",
+    "title": {
+      "en": "Boiled pumpkin",
+      "zh_tw": "煮南瓜",
+      "zh_cn": "煮南瓜",
+      "vi": "Bí ngô luộc",
+      "hi": "उबला हुआ कद्दू",
+      "ru": "Тыква вареная",
+      "th": "ฟักทองต้ม",
+      "id": "Labu rebus",
+      "ms": "Labu rebus",
+      "ko": "호박 소보로 조림"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Remove the seeds and pulp from the pumpkin and cut into 3cm cubes.",
+        "Heat oil in a pot, add minced meat and stir with 3 to 4 chopsticks to make minced meat.",
+        "(1) Add the pumpkin and enough water and bring to a boil. Remove the scum that comes out, add ``Hondashi'' and A to taste, cover with a dropper and simmer for about 5 minutes until the pumpkin becomes soft.",
+        "Add the water-soluble potato starch from B to thicken it.",
+        "*1 cup of water is 200ml."
+      ],
+      "zh_tw": [
+        "南瓜去掉籽和果肉，切成3公分見方的方塊。",
+        "鍋中熱油，放入肉末，用3至4根筷子攪拌成肉末。",
+        "(1)加入南瓜和足夠的水，煮沸。除去浮沫，加入「本田」和A調味，蓋上滴管，煮約5分鐘，直到南瓜變軟。",
+        "加入B中的水溶性馬鈴薯澱粉勾芡。",
+        "*1杯水為200毫升。"
+      ],
+      "zh_cn": [
+        "南瓜去掉籽和果肉，切成3厘米见方的方块。",
+        "锅中热油，放入肉末，用3至4根筷子搅拌成肉末。",
+        "(1)加入南瓜和足够的水，煮沸。除去浮沫，加入“本田”和A调味，盖上滴管，煮约5分钟，直至南瓜变软。",
+        "加入B中的水溶性马铃薯淀粉勾芡。",
+        "*1杯水为200毫升。"
+      ],
+      "vi": [
+        "Loại bỏ hạt và cùi từ bí ngô và cắt thành khối 3 cm.",
+        "Đun nóng dầu trong chảo, cho thịt băm vào và dùng 3 đến 4 chiếc đũa đảo đều để làm thịt băm.",
+        "(1) Thêm bí ngô và đủ nước vào rồi đun sôi. Loại bỏ váng bọt, thêm ``Hondashi'' và A cho vừa ăn, đậy nắp bằng ống nhỏ giọt và đun nhỏ lửa trong khoảng 5 phút cho đến khi bí đỏ mềm.",
+        "Thêm tinh bột khoai tây hòa tan trong nước từ B để làm đặc.",
+        "*1 cốc nước là 200ml."
+      ],
+      "hi": [
+        "कद्दू से बीज और गूदा हटा दें और 3 सेमी क्यूब्स में काट लें।",
+        "एक बर्तन में तेल गरम करें, उसमें कीमा डालें और 3 से 4 चॉपस्टिक से हिलाकर कीमा बना लें।",
+        "(1) कद्दू और पर्याप्त पानी डालें और उबाल लें। बाहर आने वाले मैल को हटा दें, स्वाद के लिए ``होंडाशी'' और ए डालें, ड्रॉपर से ढकें और लगभग 5 मिनट तक धीमी आंच पर पकाएं जब तक कि कद्दू नरम न हो जाए।",
+        "इसे गाढ़ा करने के लिए बी से पानी में घुलनशील आलू स्टार्च मिलाएं।",
+        "*1 कप पानी 200ml है."
+      ],
+      "ru": [
+        "Удалите из тыквы семена и мякоть и нарежьте кубиками по 3 см.",
+        "Нагрейте масло в кастрюле, добавьте фарш и перемешайте 3-4 палочками, чтобы получился фарш.",
+        "(1) Добавьте тыкву, достаточно воды и доведите до кипения. Удалите выступившую накипь, добавьте «Хондаши» и А по вкусу, накройте пипеткой и тушите около 5 минут, пока тыква не станет мягкой.",
+        "Добавьте водорастворимый картофельный крахмал из пункта Б, чтобы загустить.",
+        "*1 стакан воды — 200 мл."
+      ],
+      "th": [
+        "นำเมล็ดและเนื้อออกจากฟักทอง แล้วหั่นเป็นก้อนขนาด 3 ซม.",
+        "ตั้งน้ำมันให้ร้อนในหม้อ ใส่เนื้อสับแล้วคนด้วยตะเกียบ 3 ถึง 4 อันเพื่อทำเนื้อสับ",
+        "(1) ใส่ฟักทองและน้ำให้พอเดือด เอาฝาที่ออกมาออก ใส่ ``ฮอนดาชิ'' และ A ตามชอบ ปิดด้วยหยดและเคี่ยวประมาณ 5 นาทีจนฟักทองนิ่ม",
+        "เพิ่มแป้งมันฝรั่งที่ละลายน้ำได้จาก B เพื่อให้ข้นขึ้น",
+        "*น้ำ 1 ถ้วยมีปริมาณ 200 มล."
+      ],
+      "id": [
+        "Buang biji dan daging buah dari labu, lalu potong dadu berukuran 3 cm.",
+        "Panaskan minyak dalam panci, masukkan daging cincang dan aduk dengan 3 hingga 4 sumpit untuk membuat daging cincang.",
+        "(1) Tambahkan labu kuning dan air secukupnya, lalu didihkan. Buang ampas yang keluar, tambahkan ``Hondashi'' dan A secukupnya, tutup dengan pipet dan biarkan mendidih selama kurang lebih 5 menit hingga labu menjadi empuk.",
+        "Tambahkan tepung kentang yang larut dalam air dari B untuk mengentalkannya.",
+        "*1 gelas air sama dengan 200ml."
+      ],
+      "ms": [
+        "Keluarkan biji dan pulpa dari labu dan potong kepada kiub 3cm.",
+        "Panaskan minyak dalam periuk, masukkan daging cincang dan kacau dengan 3 hingga 4 penyepit untuk membuat daging cincang.",
+        "(1) Masukkan labu dan air secukupnya dan biarkan mendidih. Keluarkan buih yang keluar, masukkan ``Hondashi'' dan A secukup rasa, tutup dengan penitis dan reneh selama lebih kurang 5 minit sehingga labu menjadi lembut.",
+        "Masukkan kanji kentang larut air dari B untuk memekatkannya.",
+        "*1 cawan air ialah 200ml."
+      ],
+      "ko": [
+        "호박은 종과 면화를 제거하고 3cm 각으로 자른다.",
+        "냄비에 기름을 가열하고, 갈고기를 넣고, 나바시 3~4개로 저어 끓인다.",
+        "(1)의 호박, 분량의 물을 더해 끓인다면, 나온 아크를 없애고, 「볶다」, A를 더해 맛을 내고, 떨어뜨리는 돼지를 해 호박이 부드러워질 때까지 5분 정도 끓인다.",
+        "B의 물 녹은 밤나무 가루를 넣고 짠다.",
+        "* 물 1컵은 200ml입니다."
+      ]
+    }
+  },
+  {
+    "id": "65dc82f6",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/706067/",
+    "source_site": "Ajinomoto",
+    "title_ja": "かぼちゃのレンジ煮",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "エネルギー",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "energy",
+          "zh_tw": "活力",
+          "zh_cn": "活力",
+          "vi": "năng lượng",
+          "hi": "ऊर्जा",
+          "ru": "энергия",
+          "th": "พลังงาน",
+          "id": "energi",
+          "ms": "tenaga",
+          "ko": "에너지"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "173",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "173",
+          "zh_tw": "173",
+          "zh_cn": "173",
+          "vi": "173",
+          "hi": "173",
+          "ru": "173",
+          "th": "173",
+          "id": "173",
+          "ms": "173",
+          "ko": "173"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=173&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/173/?tag="
+      },
+      {
+        "name_ja": "塩分",
+        "amount": "g",
+        "name_translated": {
+          "en": "salt",
+          "zh_tw": "鹽",
+          "zh_cn": "盐",
+          "vi": "muối",
+          "hi": "नमक",
+          "ru": "соль",
+          "th": "เกลือ",
+          "id": "garam",
+          "ms": "garam",
+          "ko": "염분"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9%E5%88%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9%E5%88%86/?tag="
+      },
+      {
+        "name_ja": "1.1",
+        "amount": "g",
+        "name_translated": {
+          "en": "1.1",
+          "zh_tw": "1.1",
+          "zh_cn": "1.1",
+          "vi": "1.1",
+          "hi": "1.1",
+          "ru": "1.1",
+          "th": "1.1",
+          "id": "1.1",
+          "ms": "1.1",
+          "ko": "1.1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=1.1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/1.1/?tag="
+      },
+      {
+        "name_ja": "たんぱく質",
+        "amount": "g",
+        "name_translated": {
+          "en": "protein",
+          "zh_tw": "蛋白質",
+          "zh_cn": "蛋白质",
+          "vi": "chất đạm",
+          "hi": "प्रोटीन",
+          "ru": "белок",
+          "th": "โปรตีน",
+          "id": "protein",
+          "ms": "protein",
+          "ko": "단백질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "4",
+        "amount": "g",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/4/?tag="
+      },
+      {
+        "name_ja": "脂質",
+        "amount": "g",
+        "name_translated": {
+          "en": "lipid",
+          "zh_tw": "脂質",
+          "zh_cn": "脂质",
+          "vi": "chất béo",
+          "hi": "लिपिड",
+          "ru": "липид",
+          "th": "ไขมัน",
+          "id": "lipid",
+          "ms": "lipid",
+          "ko": "지질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%84%82%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%84%82%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "0.5",
+        "amount": "g",
+        "name_translated": {
+          "en": "0.5",
+          "zh_tw": "0.5",
+          "zh_cn": "0.5",
+          "vi": "0,5",
+          "hi": "0.5",
+          "ru": "0,5",
+          "th": "0.5",
+          "id": "0,5",
+          "ms": "0.5",
+          "ko": "0.5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=0.5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/0.5/?tag="
+      },
+      {
+        "name_ja": "もっと見る",
+        "amount": "適量",
+        "name_translated": {
+          "en": "See more",
+          "zh_tw": "看更多",
+          "zh_cn": "查看更多",
+          "vi": "Xem thêm",
+          "hi": "और देखें",
+          "ru": "Посмотреть больше",
+          "th": "ดูเพิ่มเติม",
+          "id": "Lihat selengkapnya",
+          "ms": "Lihat lagi",
+          "ko": "더 보기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B/?tag="
+      },
+      {
+        "name_ja": "マイレシピにも保存！",
+        "amount": "LINEに保存",
+        "name_translated": {
+          "en": "Save it to my recipes too!",
+          "zh_tw": "也將它保存到我的食譜中！",
+          "zh_cn": "也将它保存到我的食谱中！",
+          "vi": "Lưu nó vào công thức nấu ăn của tôi nữa!",
+          "hi": "इसे मेरे व्यंजनों में भी सहेजें!",
+          "ru": "Сохраняйте и вы в мои рецепты!",
+          "th": "บันทึกลงในสูตรของฉันด้วย!",
+          "id": "Simpan ke resep saya juga!",
+          "ms": "Simpan ke resipi saya juga!",
+          "ko": "마이 레시피에도 저장!"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81/?tag="
+      },
+      {
+        "name_ja": "マイレシピに保存",
+        "amount": "-",
+        "name_translated": {
+          "en": "Save to My Recipe",
+          "zh_tw": "儲存到我的食譜",
+          "zh_cn": "保存到我的食谱",
+          "vi": "Lưu vào Công thức của tôi",
+          "hi": "मेरी रेसिपी में सहेजें",
+          "ru": "Сохранить в мой рецепт",
+          "th": "บันทึกลงในสูตรของฉัน",
+          "id": "Simpan ke Resep Saya",
+          "ms": "Simpan ke Resipi Saya",
+          "ko": "내 조리법에 저장"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98/?tag="
+      },
+      {
+        "name_ja": "リンク",
+        "amount": "外部タブで開く",
+        "name_translated": {
+          "en": "link",
+          "zh_tw": "關聯",
+          "zh_cn": "关联",
+          "vi": "liên kết",
+          "hi": "जोड़ना",
+          "ru": "связь",
+          "th": "ลิงค์",
+          "id": "link",
+          "ms": "pautan",
+          "ko": "링크"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AA%E3%83%B3%E3%82%AF/?tag="
+      },
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "1",
+        "amount": "を混ぜ合わせる。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/1/?tag="
+      },
+      {
+        "name_ja": "2",
+        "amount": "かぼちゃを加えてサッと混ぜ、ラップをかけて電子レンジ（６００Ｗ）で８分ほど竹串がスッと通るまで加熱する。粗熱が取れたらラップをはずす。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/2/?tag="
+      },
+      {
+        "name_ja": "＊",
+        "amount": "水１カップは、２００ｍｌです。",
+        "name_translated": {
+          "en": "*",
+          "zh_tw": "*",
+          "zh_cn": "*",
+          "vi": "*",
+          "hi": "*",
+          "ru": "*",
+          "th": "*",
+          "id": "*",
+          "ms": "*",
+          "ko": "＊"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%8A/?tag="
+      },
+      {
+        "name_ja": "20分以内",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Within 20 minutes",
+          "zh_tw": "20分鐘內",
+          "zh_cn": "20分钟内",
+          "vi": "Trong vòng 20 phút",
+          "hi": "20 मिनट के अंदर",
+          "ru": "В течение 20 минут",
+          "th": "ภายใน 20 นาที",
+          "id": "Dalam waktu 20 menit",
+          "ms": "Dalam masa 20 minit",
+          "ko": "20분 이내"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=20%E5%88%86%E4%BB%A5%E5%86%85&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/20%E5%88%86%E4%BB%A5%E5%86%85/?tag="
+      },
+      {
+        "name_ja": "野菜たっぷり",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Lots of vegetables",
+          "zh_tw": "很多蔬菜",
+          "zh_cn": "很多蔬菜",
+          "vi": "Rất nhiều rau",
+          "hi": "बहुत सारी सब्जियाँ",
+          "ru": "Много овощей",
+          "th": "ผักมากมาย",
+          "id": "Banyak sayuran",
+          "ms": "Banyak sayur",
+          "ko": "야채 듬뿍"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%87%8E%E8%8F%9C%E3%81%9F%E3%81%A3%E3%81%B7%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "電子レンジだけ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "microwave only",
+          "zh_tw": "僅限微波爐",
+          "zh_cn": "仅限微波炉",
+          "vi": "chỉ lò vi sóng",
+          "hi": "केवल माइक्रोवेव",
+          "ru": "только микроволновая печь",
+          "th": "ไมโครเวฟเท่านั้น",
+          "id": "hanya microwave",
+          "ms": "microwave sahaja",
+          "ko": "전자레인지만"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A0%E3%81%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%A0%E3%81%91/?tag="
+      },
+      {
+        "name_ja": "火を使わない",
+        "amount": "適量",
+        "name_translated": {
+          "en": "don't use fire",
+          "zh_tw": "不要使用火",
+          "zh_cn": "不要使用火",
+          "vi": "không dùng lửa",
+          "hi": "आग का प्रयोग न करें",
+          "ru": "не пользуйся огнем",
+          "th": "อย่าใช้ไฟ",
+          "id": "jangan gunakan api",
+          "ms": "jangan guna api",
+          "ko": "불을 사용하지 않음"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%81%AB%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%81%AB%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84/?tag="
+      },
+      {
+        "name_ja": "かぼちゃ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "pumpkin",
+          "zh_tw": "南瓜",
+          "zh_cn": "南瓜",
+          "vi": "bí ngô",
+          "hi": "कद्दू",
+          "ru": "тыква",
+          "th": "ฟักทอง",
+          "id": "labu kuning",
+          "ms": "labu",
+          "ko": "호박"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%8B%E3%81%BC%E3%81%A1%E3%82%83&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%8B%E3%81%BC%E3%81%A1%E3%82%83/?tag="
+      },
+      {
+        "name_ja": "副菜もう一品",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Another side dish",
+          "zh_tw": "另一道配菜",
+          "zh_cn": "另一道配菜",
+          "vi": "Một món ăn phụ khác",
+          "hi": "एक और साइड डिश",
+          "ru": "Еще один гарнир",
+          "th": "เครื่องเคียงอีกครับ",
+          "id": "Lauk lainnya",
+          "ms": "Satu lagi lauk",
+          "ko": "부채 또 하나"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%89%AF%E8%8F%9C%E3%82%82%E3%81%86%E4%B8%80%E5%93%81&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%89%AF%E8%8F%9C%E3%82%82%E3%81%86%E4%B8%80%E5%93%81/?tag="
+      },
+      {
+        "name_ja": "和風",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Japanese style",
+          "zh_tw": "日式風格",
+          "zh_cn": "日式风格",
+          "vi": "phong cách Nhật Bản",
+          "hi": "जापानी शैली में",
+          "ru": "Японский стиль",
+          "th": "สไตล์ญี่ปุ่น",
+          "id": "gaya Jepang",
+          "ms": "gaya Jepun",
+          "ko": "일본식"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%92%8C%E9%A2%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%92%8C%E9%A2%A8/?tag="
+      },
+      {
+        "name_ja": "ほんだし®",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Hondashi®",
+          "zh_tw": "Hondashi®",
+          "zh_cn": "Hondashi®",
+          "vi": "Hondashi®",
+          "hi": "होंडाशी®",
+          "ru": "Хондаши®",
+          "th": "ฮอนดาชิ®",
+          "id": "Hondashi®",
+          "ms": "Hondashi®",
+          "ko": "혼다시®"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BB%E3%82%93%E3%81%A0%E3%81%97%C2%AE&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BB%E3%82%93%E3%81%A0%E3%81%97%C2%AE/?tag="
+      },
+      {
+        "name_ja": "作り置き",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Pre-made",
+          "zh_tw": "預製的",
+          "zh_cn": "预制的",
+          "vi": "làm sẵn",
+          "hi": "पूर्व निर्मित",
+          "ru": "Готовые",
+          "th": "ทำไว้ล่วงหน้า",
+          "id": "Sudah jadi",
+          "ms": "pra-dibuat",
+          "ko": "만들기 두어"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E4%BD%9C%E3%82%8A%E7%BD%AE%E3%81%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E4%BD%9C%E3%82%8A%E7%BD%AE%E3%81%8D/?tag="
+      }
+    ],
+    "steps_ja": [
+      "かぼちゃはワタと種をスプーンで取り除いて２ｃｍ幅、３ｃｍ長さに切る。耐熱皿に「ほんだし」、Ａを混ぜ合わせる。",
+      "かぼちゃを加えてサッと混ぜ、ラップをかけて電子レンジ（６００Ｗ）で８分ほど竹串がスッと通るまで加熱する。粗熱が取れたらラップをはずす。",
+      "＊水１カップは、２００ｍｌです。"
+    ],
+    "image_url": "https://images.weserv.nl/?url=https://images.microcms-assets.io/assets/3834bb6c71eb4fdd912121537b20e72d/5f50bdc4620744428a5700bb3f4de354/recipe_main_image_706067.jpg?fm=webp&q=60&fit=min&w=600&output=jpg",
+    "title": {
+      "en": "Microwave boiled pumpkin",
+      "zh_tw": "微波爐煮南瓜",
+      "zh_cn": "微波炉煮南瓜",
+      "vi": "Bí ngô luộc bằng lò vi sóng",
+      "hi": "उबले कद्दू को माइक्रोवेव करें",
+      "ru": "Тыква, отварная в микроволновке",
+      "th": "ฟักทองต้มด้วยไมโครเวฟ",
+      "id": "Labu rebus dalam microwave",
+      "ms": "Labu rebus dalam gelombang mikro",
+      "ko": "호박 레인지 조림"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Remove the pulp and seeds from the pumpkin with a spoon and cut into 2cm wide and 3cm long pieces. Mix ``Hondashi'' and A in a heat-resistant dish.",
+        "Add the pumpkin, mix well, cover with plastic wrap, and heat in the microwave (600W) for about 8 minutes until a bamboo skewer comes out clean. Once it has cooled down, remove the plastic wrap.",
+        "*1 cup of water is 200ml."
+      ],
+      "zh_tw": [
+        "用湯匙將南瓜去除果肉和籽，切成2公分寬、3公分長的塊狀。將“Hondashi”和 A 在耐熱盤中混合。",
+        "加入南瓜，拌勻，蓋上保鮮膜，用微波爐（600W）加熱約8分鐘，直到竹籤出來時乾淨為止。冷卻後，取下保鮮膜。",
+        "*1杯水為200毫升。"
+      ],
+      "zh_cn": [
+        "用勺子将南瓜去掉果肉和籽，切成2厘米宽、3厘米长的块。将“Hondashi”和 A 在耐热盘中混合。",
+        "加入南瓜，拌匀，盖上保鲜膜，用微波炉（600W）加热约8分钟，直到竹签出来时干净为止。冷却后，取下保鲜膜。",
+        "*1杯水为200毫升。"
+      ],
+      "vi": [
+        "Dùng thìa loại bỏ cùi và hạt khỏi quả bí rồi cắt thành miếng rộng 2 cm và dài 3 cm. Trộn `` Hondashi '' và A trong đĩa chịu nhiệt.",
+        "Thêm bí ngô vào, trộn đều, bọc lại bằng màng bọc thực phẩm và đun nóng trong lò vi sóng (600W) trong khoảng 8 phút cho đến khi xiên tre sạch sẽ. Sau khi nguội, tháo màng bọc thực phẩm.",
+        "*1 cốc nước là 200ml."
+      ],
+      "hi": [
+        "कद्दू का गूदा और बीज चम्मच से निकाल कर 2 सेमी चौड़े और 3 सेमी लंबे टुकड़ों में काट लीजिए. ``होंडाशी'' और ए को गर्मी प्रतिरोधी डिश में मिलाएं।",
+        "कद्दू डालें, अच्छी तरह मिलाएँ, प्लास्टिक रैप से ढँक दें, और माइक्रोवेव (600W) में लगभग 8 मिनट तक गर्म करें जब तक कि बांस की सीख साफ न निकल जाए। एक बार जब यह ठंडा हो जाए, तो प्लास्टिक रैप को हटा दें।",
+        "*1 कप पानी 200ml है."
+      ],
+      "ru": [
+        "Ложкой удалите из тыквы мякоть и семена и нарежьте ее на кусочки шириной 2 см и длиной 3 см. Смешайте «Хондаши» и А в жаропрочной посуде.",
+        "Добавьте тыкву, хорошо перемешайте, накройте полиэтиленовой пленкой и нагревайте в микроволновой печи (600 Вт) примерно 8 минут, пока бамбуковая шпажка не выйдет чистой. Как только он остынет, снимите полиэтиленовую пленку.",
+        "*1 стакан воды — 200 мл."
+      ],
+      "th": [
+        "ใช้ช้อนเอาเนื้อและเมล็ดออกจากฟักทอง แล้วหั่นเป็นชิ้นกว้าง 2 ซม. ยาว 3 ซม. ผสม ``ฮอนดาชิ'' และ A ลงในจานทนความร้อน",
+        "ใส่ฟักทอง ผสมให้เข้ากัน แล้วห่อด้วยพลาสติก แล้วนำไปให้ความร้อนในไมโครเวฟ (600W) ประมาณ 8 นาที จนไม้ไผ่เสียบไม้ออกมาสะอาด เมื่อเย็นลงแล้ว ให้นำแรปพลาสติกออก",
+        "*น้ำ 1 ถ้วยมีปริมาณ 200 มล."
+      ],
+      "id": [
+        "Keluarkan daging buah dan biji dari labu dengan sendok dan potong menjadi potongan dengan lebar 2 cm dan panjang 3 cm. Campurkan ``Hondashi'' dan A dalam wadah tahan panas.",
+        "Tambahkan labu kuning, aduk rata, tutup dengan plastik wrap, lalu panaskan dalam microwave (600W) selama kurang lebih 8 menit hingga tusuk bambu keluar bersih. Setelah dingin, lepaskan bungkus plastiknya.",
+        "*1 gelas air sama dengan 200ml."
+      ],
+      "ms": [
+        "Keluarkan pulpa dan biji dari labu dengan sudu dan potong kepada kepingan 2cm lebar dan 3cm panjang. Campurkan ``Hondashi'' dan A dalam pinggan tahan panas.",
+        "Masukkan labu, gaul rata, tutup dengan bungkus plastik, dan panaskan dalam ketuhar gelombang mikro (600W) selama kira-kira 8 minit sehingga lidi buluh keluar bersih. Setelah ia sejuk, keluarkan bungkus plastik.",
+        "*1 cawan air ialah 200ml."
+      ],
+      "ko": [
+        "호박은 면화와 씨앗을 숟가락으로 제거하고 2cm 폭, 3cm 길이로 자른다. 내열 접시에 「혼다시」, A를 섞는다.",
+        "호박을 넣고 살짝 섞어 랩을 걸고 전자레인지(600W)로 8분 정도 대나무꼬치가 쑥 통과할 때까지 가열한다. 조열이 취해지면 랩을 떼어낸다.",
+        "* 물 1컵은 200ml입니다."
+      ]
+    }
+  },
+  {
+    "id": "ccf5913a",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=702509",
+    "source_site": "Mizkan",
+    "title_ja": "「かおりの蔵」でさっぱり！ゆずそば",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "そば　（乾）",
+        "amount": "２人前（２００ｇ）",
+        "name_translated": {
+          "en": "Soba (dry)",
+          "zh_tw": "蕎麥麵（乾）",
+          "zh_cn": "荞麦面（干）",
+          "vi": "Soba (khô)",
+          "hi": "सोबा (सूखा)",
+          "ru": "Соба (сухая)",
+          "th": "โซบะ (แห้ง)",
+          "id": "Soba (kering)",
+          "ms": "Soba (kering)",
+          "ko": "소바(건)"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9D%E3%81%B0%E3%80%80%EF%BC%88%E4%B9%BE%EF%BC%89&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9D%E3%81%B0%E3%80%80%EF%BC%88%E4%B9%BE%EF%BC%89/?tag="
+      },
+      {
+        "name_ja": "柚子",
+        "amount": "１個",
+        "name_translated": {
+          "en": "citron",
+          "zh_tw": "香櫞",
+          "zh_cn": "香橼",
+          "vi": "cây thanh yên",
+          "hi": "नीबू",
+          "ru": "цитрон",
+          "th": "มะนาว",
+          "id": "limau",
+          "ms": "sitron",
+          "ko": "유자"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9F%9A%E5%AD%90&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9F%9A%E5%AD%90/?tag="
+      },
+      {
+        "name_ja": "ミツカン　かおりの蔵　丸搾りゆず",
+        "amount": "大さじ４",
+        "name_translated": {
+          "en": "Mizkan Kaori no Kura whole squeezed yuzu",
+          "zh_tw": "味滋館香織之藏整顆榨柚子",
+          "zh_cn": "味滋馆香织之藏整粒榨柚子",
+          "vi": "Mizkan Kaori no Kura ép toàn bộ yuzu",
+          "hi": "मिज़कान काओरी नो कुरा पूरा निचोड़ा हुआ युज़ू",
+          "ru": "Мизкан Каори но Кура целиком выжатый юзу",
+          "th": "Mizkan Kaori no Kura บีบยูสุทั้งตัว",
+          "id": "Mizkan Kaori no Kura meremas yuzu utuh",
+          "ms": "Mizkan Kaori no Kura meramas yuzu",
+          "ko": "미츠칸 카오리의 창고 마루 짜기 유자"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%81%8B%E3%81%8A%E3%82%8A%E3%81%AE%E8%94%B5%E3%80%80%E4%B8%B8%E6%90%BE%E3%82%8A%E3%82%86%E3%81%9A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E3%81%8B%E3%81%8A%E3%82%8A%E3%81%AE%E8%94%B5%E3%80%80%E4%B8%B8%E6%90%BE%E3%82%8A%E3%82%86%E3%81%9A/?tag="
+      },
+      {
+        "name_ja": "ミツカン　追いがつおつゆ２倍",
+        "amount": "大さじ２",
+        "name_translated": {
+          "en": "Mizkan Oigatsu Otsuyu x2",
+          "zh_tw": "味滋館大月大津 x2",
+          "zh_cn": "味滋馆大月大津 x2",
+          "vi": "Mizkan Oigatsu Otsuyu x2",
+          "hi": "मिज़कान ओइगात्सु ओत्सुयु x2",
+          "ru": "Мизкан Ойгацу Оцую x2",
+          "th": "มิซคัง โออิงัตสึ โอทสึยุ x2",
+          "id": "Mizkan Oigatsu Otsuyu x2",
+          "ms": "Mizkan Oigatsu Otsuyu x2",
+          "ko": "미츠칸 쫓는 츠츠유 2 배"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%E3%80%80%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%EF%BC%92%E5%80%8D/?tag="
+      },
+      {
+        "name_ja": "水",
+        "amount": "大さじ２",
+        "name_translated": {
+          "en": "water",
+          "zh_tw": "水",
+          "zh_cn": "水",
+          "vi": "Nước",
+          "hi": "पानी",
+          "ru": "вода",
+          "th": "น้ำ",
+          "id": "air",
+          "ms": "air",
+          "ko": "물"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4/?tag="
+      },
+      {
+        "name_ja": "または",
+        "amount": "適量",
+        "name_translated": {
+          "en": "or",
+          "zh_tw": "或者",
+          "zh_cn": "或者",
+          "vi": "hoặc",
+          "hi": "या",
+          "ru": "или",
+          "th": "หรือ",
+          "id": "atau",
+          "ms": "atau",
+          "ko": "또는"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%BE%E3%81%9F%E3%81%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%BE%E3%81%9F%E3%81%AF/?tag="
+      },
+      {
+        "name_ja": "ミツカン  追いがつおつゆ　ストレート",
+        "amount": "大さじ４",
+        "name_translated": {
+          "en": "Mitsukan Oigatsuotsuyu Straight",
+          "zh_tw": "Mitsukan Oigatsuotsuyu 直",
+          "zh_cn": "Mitsukan Oigatsuotsuyu 直",
+          "vi": "Mitsukan Oigatsuotsuyu Thẳng",
+          "hi": "मित्सुकन ओइगात्सुओत्सुयु सीधे",
+          "ru": "Мицукан Оигацуоцую Прямой",
+          "th": "มิตสึกัง โออิกาสึโอทสึยุ สเตรท",
+          "id": "Mitsukan Oigatsuotsuyu Lurus",
+          "ms": "Mitsukan Oigatsuotsuyu Lurus",
+          "ko": "미츠칸 쫓는 츠오츠유 스트레이트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%20%20%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9F%E3%83%84%E3%82%AB%E3%83%B3%20%20%E8%BF%BD%E3%81%84%E3%81%8C%E3%81%A4%E3%81%8A%E3%81%A4%E3%82%86%E3%80%80%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "「かおりの蔵　丸搾りゆず」と「追いがつおつゆ２倍」、水（または、「追いがつおつゆストレート」）を合わせて＜つゆ＞を作り、冷蔵庫で冷やす。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      },
+      {
+        "name_ja": "３",
+        "amount": "をかける。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%93/?tag="
+      }
+    ],
+    "steps_ja": [
+      "柚子は３ｍｍ厚さの輪切りにする。",
+      "「かおりの蔵　丸搾りゆず」と「追いがつおつゆ２倍」、水（または、「追いがつおつゆストレート」）を合わせて＜つゆ＞を作り、冷蔵庫で冷やす。",
+      "そばはたっぷりのお湯で表示の通りにゆで、冷水でよく洗って水けをきり、器に盛り、１をのせて２をかける。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Refresh yourself at Kaori no Kura! Yuzu soba",
+      "zh_tw": "在 Kaori no Kura 恢復活力！柚子蕎麥麵",
+      "zh_cn": "在 Kaori no Kura 恢复活力！柚子荞麦面",
+      "vi": "Làm mới bản thân tại Kaori no Kura! Yuzu soba",
+      "hi": "काओरी नो कुरा में खुद को तरोताजा करें! युज़ु सोबा",
+      "ru": "Освежитесь в Каори но Кура! Юдзу соба",
+      "th": "รีเฟรชตัวเองที่ Kaori no Kura! ยูสุโซบะ",
+      "id": "Segarkan diri Anda di Kaori no Kura! Yuzu soba",
+      "ms": "Segarkan diri anda di Kaori no Kura! Yuzu soba",
+      "ko": "「카오리의 창고」로 깔끔하게! 유자 소바"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Slice the yuzu into 3mm thick rounds.",
+        "Make ``soup'' by combining ``Kaori no Kura Maru Squeezed Yuzu'', ``Oigatsu Otsuyu 2x'', and water (or ``Oigatsu Otsuyu Straight''), and cool it in the refrigerator.",
+        "Boil the soba noodles in plenty of hot water according to the instructions on the package, wash thoroughly with cold water, drain, and place in a bowl, top with step 1 and add step 2."
+      ],
+      "zh_tw": [
+        "將柚子切成3毫米厚的圓片。",
+        "將“香織藏丸榨柚子”、“老井大津湯2x”和水（或“老井大津湯直飲”）混合製成“湯”，然後放入冰箱冷卻。",
+        "依照包裝上的說明，用大量熱水將蕎麥麵煮沸，用冷水徹底清洗，瀝乾水分，放入碗中，在上面加入步驟 1，然後加入步驟 2。"
+      ],
+      "zh_cn": [
+        "将柚子切成3毫米厚的圆片。",
+        "将“香织藏丸榨柚子”、“老井大津汤2x”和水（或“老井大津汤直饮”）混合制成“汤”，然后放入冰箱冷却。",
+        "按照包装上的说明，用大量热水将荞麦面煮沸，用冷水彻底清洗，沥干水分，放入碗中，在上面加入步骤 1，然后加入步骤 2。"
+      ],
+      "vi": [
+        "Cắt yuzu thành từng khoanh dày 3mm.",
+        "Làm ``súp'' bằng cách kết hợp ``Kaori no Kura Maru Squeezed Yuzu'', ``Oigatsu Otsuyu 2x'' và nước (hoặc ``Oigatsu Otsuyu Straight''), rồi để nguội trong tủ lạnh.",
+        "Luộc mì soba trong nhiều nước nóng theo hướng dẫn trên bao bì, rửa sạch bằng nước lạnh, để ráo nước rồi cho vào tô, đổ bước 1 lên trên và thêm bước 2."
+      ],
+      "hi": [
+        "युज़ु को 3 मिमी मोटे गोल टुकड़ों में काटें।",
+        "``काओरी नो कुरा मारू स्क्वीज़्ड युज़ु'', ``ओइगात्सु ओत्सुयु 2x'', और पानी (या ``ओइगात्सु ओत्सुयु स्ट्रेट'') को मिलाकर ``सूप'' बनाएं, और इसे रेफ्रिजरेटर में ठंडा करें।",
+        "पैकेज पर दिए गए निर्देशों के अनुसार सोबा नूडल्स को खूब गर्म पानी में उबालें, ठंडे पानी से अच्छी तरह धोएं, छान लें और एक कटोरे में रखें, ऊपर से चरण 1 डालें और चरण 2 डालें।"
+      ],
+      "ru": [
+        "Нарежьте юзу кружочками толщиной 3 мм.",
+        "Приготовьте «суп», смешав «Каори но Кура Мару, выжатый юдзу», «Ойгацу Оцую 2x» и воду (или «Ойгацу Оцую прямой») и охладите его в холодильнике.",
+        "Лапшу соба отварите в большом количестве горячей воды согласно инструкции на упаковке, тщательно промойте холодной водой, слейте воду и поместите в миску, сверху добавьте шаг 1 и добавьте шаг 2."
+      ],
+      "th": [
+        "หั่นส้มยูสุเป็นชิ้นหนา 3 มม.",
+        "ทำ ``ซุป'' โดยผสม ``คาโอริ โนะ คุระ มารุ คั้นยูสุ'', ``Oigatsu Otsuyu 2x'' และน้ำ (หรือ ``Oigatsu Otsuyu Straight'') เข้าด้วยกัน แล้วแช่เย็นในตู้เย็น",
+        "ต้มเส้นโซบะในน้ำร้อนปริมาณมากตามคำแนะนำบนบรรจุภัณฑ์ ล้างให้สะอาดด้วยน้ำเย็น สะเด็ดน้ำ และวางในชาม โรยหน้าด้วยขั้นตอนที่ 1 และเพิ่มขั้นตอนที่ 2"
+      ],
+      "id": [
+        "Iris yuzu menjadi bulatan setebal 3mm.",
+        "Buat ``sup'' dengan menggabungkan ``Kaori no Kura Maru Squeezed Yuzu'', ``Oigatsu Otsuyu 2x'', dan air (atau ``Oigatsu Otsuyu Straight''), lalu dinginkan di lemari es.",
+        "Rebus mie soba dengan banyak air panas sesuai petunjuk pada kemasan, cuci bersih dengan air dingin, tiriskan, masukkan ke dalam mangkuk, tambahkan langkah 1 dan tambahkan langkah 2."
+      ],
+      "ms": [
+        "Potong yuzu menjadi bulatan setebal 3mm.",
+        "Buat ``sup'' dengan menggabungkan ``Kaori no Kura Maru Squeezed Yuzu'', ``Oigatsu Otsuyu 2x'', dan air (atau ``Oigatsu Otsuyu Straight''), dan sejukkan di dalam peti sejuk.",
+        "Rebus mee soba dalam banyak air panas mengikut arahan pada bungkusan, basuh dengan teliti dengan air sejuk, toskan, dan masukkan ke dalam mangkuk, atas dengan langkah 1 dan tambah langkah 2."
+      ],
+      "ko": [
+        "유자는 3mm 두께의 윤절로 한다.",
+        "「카오리의 창고 마루 짜기 유자」와 「추구가츠오츠유 2배」, 물(또는, 「추구가츠오츠유 스트레이트」)를 합쳐 <트유>를 만들어, 냉장고에서 식힌다.",
+        "곁은 끓는 물로 표시대로 삶고, 냉수로 잘 씻어 물기를 키우고, 그릇에 담아 1을 얹어 2를 건다."
+      ]
+    }
   }
 ]

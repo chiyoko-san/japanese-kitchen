@@ -383870,5 +383870,694 @@
         "곁은 끓는 물로 표시대로 삶고, 냉수로 잘 씻어 물기를 키우고, 그릇에 담아 1을 얹어 2를 건다."
       ]
     }
+  },
+  {
+    "id": "f37afcc1",
+    "source_url": "https://park.ajinomoto.co.jp/recipe/card/801268/",
+    "source_site": "Ajinomoto",
+    "title_ja": "ホットプレートチーズフォンデュ",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "エネルギー",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "energy",
+          "zh_tw": "活力",
+          "zh_cn": "活力",
+          "vi": "năng lượng",
+          "hi": "ऊर्जा",
+          "ru": "энергия",
+          "th": "พลังงาน",
+          "id": "energi",
+          "ms": "tenaga",
+          "ko": "에너지"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "378",
+        "amount": "kcal",
+        "name_translated": {
+          "en": "378",
+          "zh_tw": "第378章",
+          "zh_cn": "第378章",
+          "vi": "378",
+          "hi": "378",
+          "ru": "378",
+          "th": "378",
+          "id": "378",
+          "ms": "378",
+          "ko": "378"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=378&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/378/?tag="
+      },
+      {
+        "name_ja": "塩分",
+        "amount": "g",
+        "name_translated": {
+          "en": "salt",
+          "zh_tw": "鹽",
+          "zh_cn": "盐",
+          "vi": "muối",
+          "hi": "नमक",
+          "ru": "соль",
+          "th": "เกลือ",
+          "id": "garam",
+          "ms": "garam",
+          "ko": "염분"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%A1%A9%E5%88%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%A1%A9%E5%88%86/?tag="
+      },
+      {
+        "name_ja": "2.5",
+        "amount": "g",
+        "name_translated": {
+          "en": "2.5",
+          "zh_tw": "2.5",
+          "zh_cn": "2.5",
+          "vi": "2,5",
+          "hi": "2.5",
+          "ru": "2,5",
+          "th": "2.5",
+          "id": "2.5",
+          "ms": "2.5",
+          "ko": "2.5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=2.5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/2.5/?tag="
+      },
+      {
+        "name_ja": "たんぱく質",
+        "amount": "g",
+        "name_translated": {
+          "en": "protein",
+          "zh_tw": "蛋白質",
+          "zh_cn": "蛋白质",
+          "vi": "chất đạm",
+          "hi": "प्रोटीन",
+          "ru": "белок",
+          "th": "โปรตีน",
+          "id": "protein",
+          "ms": "protein",
+          "ko": "단백질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%82%93%E3%81%B1%E3%81%8F%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "19.5",
+        "amount": "g",
+        "name_translated": {
+          "en": "19.5",
+          "zh_tw": "19.5",
+          "zh_cn": "19.5",
+          "vi": "19,5",
+          "hi": "19.5",
+          "ru": "19,5",
+          "th": "19.5",
+          "id": "19.5",
+          "ms": "19.5",
+          "ko": "19.5"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=19.5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/19.5/?tag="
+      },
+      {
+        "name_ja": "脂質",
+        "amount": "g",
+        "name_translated": {
+          "en": "lipid",
+          "zh_tw": "脂質",
+          "zh_cn": "脂质",
+          "vi": "chất béo",
+          "hi": "लिपिड",
+          "ru": "липид",
+          "th": "ไขมัน",
+          "id": "lipid",
+          "ms": "lipid",
+          "ko": "지질"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%84%82%E8%B3%AA&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%84%82%E8%B3%AA/?tag="
+      },
+      {
+        "name_ja": "21.7",
+        "amount": "g",
+        "name_translated": {
+          "en": "21.7",
+          "zh_tw": "21.7",
+          "zh_cn": "21.7",
+          "vi": "21.7",
+          "hi": "21.7",
+          "ru": "21,7",
+          "th": "21.7",
+          "id": "21.7",
+          "ms": "21.7",
+          "ko": "21.7"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=21.7&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/21.7/?tag="
+      },
+      {
+        "name_ja": "もっと見る",
+        "amount": "適量",
+        "name_translated": {
+          "en": "See more",
+          "zh_tw": "看更多",
+          "zh_cn": "查看更多",
+          "vi": "Xem thêm",
+          "hi": "और देखें",
+          "ru": "Посмотреть больше",
+          "th": "ดูเพิ่มเติม",
+          "id": "Lihat selengkapnya",
+          "ms": "Lihat lagi",
+          "ko": "더 보기"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%82%E3%81%A3%E3%81%A8%E8%A6%8B%E3%82%8B/?tag="
+      },
+      {
+        "name_ja": "マイレシピにも保存！",
+        "amount": "LINEに保存",
+        "name_translated": {
+          "en": "Save it to my recipes too!",
+          "zh_tw": "也將它保存到我的食譜中！",
+          "zh_cn": "也将它保存到我的食谱中！",
+          "vi": "Lưu nó vào công thức nấu ăn của tôi nữa!",
+          "hi": "इसे मेरे व्यंजनों में भी सहेजें!",
+          "ru": "Сохраняйте и вы в мои рецепты!",
+          "th": "บันทึกลงในสูตรของฉันด้วย!",
+          "id": "Simpan ke resep saya juga!",
+          "ms": "Simpan ke resipi saya juga!",
+          "ko": "마이 레시피에도 저장!"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E3%82%82%E4%BF%9D%E5%AD%98%EF%BC%81/?tag="
+      },
+      {
+        "name_ja": "マイレシピに保存",
+        "amount": "-",
+        "name_translated": {
+          "en": "Save to My Recipe",
+          "zh_tw": "儲存到我的食譜",
+          "zh_cn": "保存到我的食谱",
+          "vi": "Lưu vào Công thức của tôi",
+          "hi": "मेरी रेसिपी में सहेजें",
+          "ru": "Сохранить в мой рецепт",
+          "th": "บันทึกลงในสูตรของฉัน",
+          "id": "Simpan ke Resep Saya",
+          "ms": "Simpan ke Resipi Saya",
+          "ko": "내 조리법에 저장"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9E%E3%82%A4%E3%83%AC%E3%82%B7%E3%83%94%E3%81%AB%E4%BF%9D%E5%AD%98/?tag="
+      },
+      {
+        "name_ja": "リンク",
+        "amount": "外部タブで開く",
+        "name_translated": {
+          "en": "link",
+          "zh_tw": "關聯",
+          "zh_cn": "关联",
+          "vi": "liên kết",
+          "hi": "जोड़ना",
+          "ru": "связь",
+          "th": "ลิงค์",
+          "id": "link",
+          "ms": "pautan",
+          "ko": "링크"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%AA%E3%83%B3%E3%82%AF&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%AA%E3%83%B3%E3%82%AF/?tag="
+      },
+      {
+        "name_ja": "材料",
+        "amount": "適量",
+        "name_translated": {
+          "en": "material",
+          "zh_tw": "材料",
+          "zh_cn": "材料",
+          "vi": "vật liệu",
+          "hi": "सामग्री",
+          "ru": "материал",
+          "th": "วัสดุ",
+          "id": "bahan",
+          "ms": "bahan",
+          "ko": "소재"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%9D%90%E6%96%99&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%9D%90%E6%96%99/?tag="
+      },
+      {
+        "name_ja": "つくり方",
+        "amount": "適量",
+        "name_translated": {
+          "en": "How to make",
+          "zh_tw": "如何製作",
+          "zh_cn": "如何制作",
+          "vi": "Làm thế nào để làm",
+          "hi": "कैसे बनाना है",
+          "ru": "Как сделать",
+          "th": "วิธีทำ",
+          "id": "Cara membuat",
+          "ms": "Cara membuat",
+          "ko": "만드는 법"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%A4%E3%81%8F%E3%82%8A%E6%96%B9/?tag="
+      },
+      {
+        "name_ja": "1",
+        "amount": "ソーセージは斜め半分に切る。じゃがいも、にんじんはひと口大に切って、ブロッコリーは小房に分け、別々にゆでる。アボカド、バゲットはひと口大に切り、アボカドにはレモン汁をかける。ミニトマトは半分に切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/1/?tag="
+      },
+      {
+        "name_ja": "2",
+        "amount": "ボウルにチーズ、片栗粉を入れてよく混ぜ合わせる。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=2&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/2/?tag="
+      },
+      {
+        "name_ja": "3",
+        "amount": "を入れ、ホットプレートの中央に置く。低温で加熱し、フツフツしてきたら、（２）を加えて混ぜながら溶かす。",
+        "name_translated": {
+          "en": "3",
+          "zh_tw": "3",
+          "zh_cn": "3",
+          "vi": "3",
+          "hi": "3",
+          "ru": "3",
+          "th": "3",
+          "id": "3",
+          "ms": "3",
+          "ko": "3"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/3/?tag="
+      },
+      {
+        "name_ja": "4",
+        "amount": "ホットプレートに（１）の具材をのせて少し焼き、フォンデュ用の串に好みの具を刺し、（３）をつけて食べる。",
+        "name_translated": {
+          "en": "4",
+          "zh_tw": "4",
+          "zh_cn": "4",
+          "vi": "4",
+          "hi": "4",
+          "ru": "4",
+          "th": "4",
+          "id": "4",
+          "ms": "4",
+          "ko": "4"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/4/?tag="
+      },
+      {
+        "name_ja": "＊",
+        "amount": "熱伝導率のよい鍋がない場合はアルミホイルを器の形にすることで代用いただけます。",
+        "name_translated": {
+          "en": "*",
+          "zh_tw": "*",
+          "zh_cn": "*",
+          "vi": "*",
+          "hi": "*",
+          "ru": "*",
+          "th": "*",
+          "id": "*",
+          "ms": "*",
+          "ko": "＊"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%8A/?tag="
+      },
+      {
+        "name_ja": "20分以内",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Within 20 minutes",
+          "zh_tw": "20分鐘內",
+          "zh_cn": "20分钟内",
+          "vi": "Trong vòng 20 phút",
+          "hi": "20 मिनट के अंदर",
+          "ru": "В течение 20 минут",
+          "th": "ภายใน 20 นาที",
+          "id": "Dalam waktu 20 menit",
+          "ms": "Dalam masa 20 minit",
+          "ko": "20분 이내"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=20%E5%88%86%E4%BB%A5%E5%86%85&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/20%E5%88%86%E4%BB%A5%E5%86%85/?tag="
+      },
+      {
+        "name_ja": "家族で囲む",
+        "amount": "適量",
+        "name_translated": {
+          "en": "surround with family",
+          "zh_tw": "與家人圍繞",
+          "zh_cn": "与家人围绕",
+          "vi": "vây quanh gia đình",
+          "hi": "परिवार से घिरे रहें",
+          "ru": "окружить семьей",
+          "th": "ล้อมรอบไปด้วยครอบครัว",
+          "id": "kelilingi bersama keluarga",
+          "ms": "mengelilingi keluarga",
+          "ko": "가족으로 둘러싸다"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%AE%B6%E6%97%8F%E3%81%A7%E5%9B%B2%E3%82%80&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%AE%B6%E6%97%8F%E3%81%A7%E5%9B%B2%E3%82%80/?tag="
+      },
+      {
+        "name_ja": "ホットプレート",
+        "amount": "適量",
+        "name_translated": {
+          "en": "hot plate",
+          "zh_tw": "熱板",
+          "zh_cn": "热板",
+          "vi": "đĩa nóng",
+          "hi": "होट प्लैट",
+          "ru": "горячая плита",
+          "th": "จานร้อน",
+          "id": "piring panas",
+          "ms": "pinggan panas",
+          "ko": "핫 플레이트"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%9B%E3%83%83%E3%83%88%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%9B%E3%83%83%E3%83%88%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88/?tag="
+      },
+      {
+        "name_ja": "火を使わない",
+        "amount": "適量",
+        "name_translated": {
+          "en": "don't use fire",
+          "zh_tw": "不要使用火",
+          "zh_cn": "不要使用火",
+          "vi": "không dùng lửa",
+          "hi": "आग का प्रयोग न करें",
+          "ru": "не пользуйся огнем",
+          "th": "อย่าใช้ไฟ",
+          "id": "jangan gunakan api",
+          "ms": "jangan guna api",
+          "ko": "불을 사용하지 않음"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%81%AB%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%81%AB%E3%82%92%E4%BD%BF%E3%82%8F%E3%81%AA%E3%81%84/?tag="
+      },
+      {
+        "name_ja": "ソーセージ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "sausage",
+          "zh_tw": "香腸",
+          "zh_cn": "香肠",
+          "vi": "xúc xích",
+          "hi": "सॉसेज",
+          "ru": "колбаса",
+          "th": "ไส้กรอก",
+          "id": "sosis",
+          "ms": "sosej",
+          "ko": "소시지"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%82%BD%E3%83%BC%E3%82%BB%E3%83%BC%E3%82%B8/?tag="
+      },
+      {
+        "name_ja": "牛乳",
+        "amount": "適量",
+        "name_translated": {
+          "en": "milk",
+          "zh_tw": "牛奶",
+          "zh_cn": "牛奶",
+          "vi": "sữa",
+          "hi": "दूध",
+          "ru": "молоко",
+          "th": "น้ำนม",
+          "id": "susu",
+          "ms": "susu",
+          "ko": "우유"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%89%9B%E4%B9%B3&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%89%9B%E4%B9%B3/?tag="
+      },
+      {
+        "name_ja": "ブロッコリー",
+        "amount": "適量",
+        "name_translated": {
+          "en": "broccoli",
+          "zh_tw": "綠色花椰菜",
+          "zh_cn": "西兰花",
+          "vi": "bông cải xanh",
+          "hi": "ब्रोकोली",
+          "ru": "брокколи",
+          "th": "บรอกโคลี",
+          "id": "brokoli",
+          "ms": "brokoli",
+          "ko": "브로콜리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%96%E3%83%AD%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%96%E3%83%AD%E3%83%83%E3%82%B3%E3%83%AA%E3%83%BC/?tag="
+      },
+      {
+        "name_ja": "じゃがいも",
+        "amount": "適量",
+        "name_translated": {
+          "en": "potato",
+          "zh_tw": "馬鈴薯",
+          "zh_cn": "土豆",
+          "vi": "khoai tây",
+          "hi": "आलू",
+          "ru": "картофель",
+          "th": "มันฝรั่ง",
+          "id": "kentang",
+          "ms": "kentang",
+          "ko": "감자"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%98%E3%82%83%E3%81%8C%E3%81%84%E3%82%82/?tag="
+      },
+      {
+        "name_ja": "メイン料理",
+        "amount": "適量",
+        "name_translated": {
+          "en": "main dish",
+          "zh_tw": "主菜",
+          "zh_cn": "主菜",
+          "vi": "món chính",
+          "hi": "मुख्य पकवान",
+          "ru": "основное блюдо",
+          "th": "อาหารจานหลัก",
+          "id": "hidangan utama",
+          "ms": "hidangan utama",
+          "ko": "메인 요리"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%83%A1%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%83%A1%E3%82%A4%E3%83%B3%E6%96%99%E7%90%86/?tag="
+      },
+      {
+        "name_ja": "洋風",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Western style",
+          "zh_tw": "西式風格",
+          "zh_cn": "西式风格",
+          "vi": "phong cách phương Tây",
+          "hi": "पश्चिमी शैली",
+          "ru": "Западный стиль",
+          "th": "สไตล์ตะวันตก",
+          "id": "Gaya Barat",
+          "ms": "gaya barat",
+          "ko": "서양식"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B4%8B%E9%A2%A8&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B4%8B%E9%A2%A8/?tag="
+      },
+      {
+        "name_ja": "味の素KK コンソメ",
+        "amount": "適量",
+        "name_translated": {
+          "en": "Ajinomoto KK Consomme",
+          "zh_tw": "味之素 KK 清湯",
+          "zh_cn": "味之素 KK 清汤",
+          "vi": "Ajinomoto KK Consomme",
+          "hi": "अजीनोमोटो केके कंसोमे",
+          "ru": "Аджиномото К.К. Консоме",
+          "th": "อายิโนะโมะโต๊ะ เคเค คอนซอมม์",
+          "id": "Ajinomoto KK Konsumsi",
+          "ms": "Ajinomoto KK Consomme",
+          "ko": "아지노모토 KK 콩소메"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E5%91%B3%E3%81%AE%E7%B4%A0KK%20%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%A1&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E5%91%B3%E3%81%AE%E7%B4%A0KK%20%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%A1/?tag="
+      }
+    ],
+    "steps_ja": [
+      "ソーセージは斜め半分に切る。じゃがいも、にんじんはひと口大に切って、ブロッコリーは小房に分け、別々にゆでる。アボカド、バゲットはひと口大に切り、アボカドにはレモン汁をかける。ミニトマトは半分に切る。",
+      "ボウルにチーズ、片栗粉を入れてよく混ぜ合わせる。",
+      "小さめの鍋（熱伝導率のよいもの）にＡを入れ、ホットプレートの中央に置く。低温で加熱し、フツフツしてきたら、（２）を加えて混ぜながら溶かす。",
+      "ホットプレートに（１）の具材をのせて少し焼き、フォンデュ用の串に好みの具を刺し、（３）をつけて食べる。",
+      "＊熱伝導率のよい鍋がない場合はアルミホイルを器の形にすることで代用いただけます。"
+    ],
+    "image_url": "https://images.weserv.nl/?url=https://images.microcms-assets.io/assets/3834bb6c71eb4fdd912121537b20e72d/55f0b758535143acb50c8c4cb4f3332c/recipe_main_image_801268.jpg?fm=webp&q=60&fit=min&w=600&output=jpg",
+    "title": {
+      "en": "hot plate cheese fondue",
+      "zh_tw": "熱板起司火鍋",
+      "zh_cn": "热板奶酪火锅",
+      "vi": "nước xốt phô mai đĩa nóng",
+      "hi": "गरम प्लेट पनीर फोंड्यू",
+      "ru": "горячее сырное фондю",
+      "th": "ฟองดูชีสจานร้อน",
+      "id": "fondue keju piring panas",
+      "ms": "fondue keju plat panas",
+      "ko": "핫 플레이트 치즈 퐁듀"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the sausage in half diagonally. Cut the potatoes and carrots into bite-sized pieces, divide the broccoli into florets, and boil them separately. Cut the avocado and baguette into bite-sized pieces, and sprinkle lemon juice on the avocado. Cut cherry tomatoes in half.",
+        "Add cheese and potato starch to a bowl and mix well.",
+        "Put A into a small pot (one with good thermal conductivity) and place it in the center of the hot plate. Heat at a low temperature, and when it starts to simmer, add (2) and stir to dissolve.",
+        "Place the ingredients in (1) on a hot plate, roast a little, then skewer your favorite ingredients onto a fondue skewer, dip in (3), and eat.",
+        "*If you don't have a pot with good heat conductivity, you can use aluminum foil as a substitute."
+      ],
+      "zh_tw": [
+        "將香腸對角切成兩半。將馬鈴薯和胡蘿蔔切成一口大小的塊，將西蘭花分成小朵，分別煮沸。將酪梨和法國麵包切成一口大小的塊，然後在酪梨上撒上檸檬汁。將櫻桃番茄切成兩半。",
+        "將起司和馬鈴薯澱粉放入碗中，攪拌均勻。",
+        "將A放入小鍋（導熱性好的）中，放在電熱板的中央。低溫加熱，待沸騰時加入(2)，攪拌溶解。",
+        "將(1)的材料放在電爐上，稍微烤一下，然後將你喜歡的材料串在火鍋串上，蘸上(3)，然後食用。",
+        "*如果沒有導熱性好的鍋，可以用鋁箔紙代替。"
+      ],
+      "zh_cn": [
+        "将香肠对角切成两半。将土豆和胡萝卜切成一口大小的块，将西兰花分成小朵，分别煮沸。将牛油果和法棍面包切成一口大小的块，然后在牛油果上撒上柠檬汁。将樱桃番茄切成两半。",
+        "将奶酪和土豆淀粉放入碗中，搅拌均匀。",
+        "将A放入小锅（导热性好的）中，放在电热板的中央。低温加热，待沸腾时加入(2)，搅拌溶解。",
+        "将(1)的材料放在电炉上，稍微烤一下，然后将你喜欢的材料串在火锅串上，蘸上(3)，然后食用。",
+        "*如果没有导热性好的锅，可以用铝箔代替。"
+      ],
+      "vi": [
+        "Cắt xúc xích làm đôi theo đường chéo. Cắt khoai tây và cà rốt thành từng miếng vừa ăn, chia bông cải xanh thành từng phần nhỏ rồi luộc riêng. Cắt bơ và bánh mì thành miếng vừa ăn, rưới nước cốt chanh lên bơ. Cắt cà chua bi làm đôi.",
+        "Thêm phô mai và tinh bột khoai tây vào tô và trộn đều.",
+        "Cho A vào một cái nồi nhỏ (nồi có tính dẫn nhiệt tốt) và đặt vào giữa bếp điện. Đun ở nhiệt độ thấp, khi bắt đầu sôi thì cho (2) vào và khuấy đều cho tan.",
+        "Đặt các nguyên liệu ở (1) lên đĩa nóng, nướng một chút, sau đó xiên các nguyên liệu yêu thích của bạn vào xiên nước xốt, nhúng vào (3) và ăn.",
+        "*Nếu không có nồi có khả năng dẫn nhiệt tốt, bạn có thể sử dụng giấy nhôm để thay thế."
+      ],
+      "hi": [
+        "सॉसेज को आधा तिरछा काटें। आलू और गाजर को छोटे-छोटे टुकड़ों में काट लें, ब्रोकोली को फूलों में बांट लें और अलग-अलग उबाल लें। एवोकाडो और बैगूएट को छोटे टुकड़ों में काट लें और एवोकाडो पर नींबू का रस छिड़कें। चेरी टमाटर को आधा काट लें.",
+        "एक कटोरे में पनीर और आलू स्टार्च डालें और अच्छी तरह मिलाएँ।",
+        "ए को एक छोटे बर्तन (अच्छी तापीय चालकता वाला) में रखें और इसे गर्म प्लेट के केंद्र में रखें। कम तापमान पर गरम करें, और जब यह उबलने लगे, तो (2) डालें और घुलने तक हिलाएँ।",
+        "सामग्री को (1) गर्म प्लेट पर रखें, थोड़ा भून लें, फिर अपनी पसंदीदा सामग्री को फोंड्यू स्कूवर पर डालें, (3) में डुबोएं और खाएं।",
+        "*यदि आपके पास अच्छी ताप चालकता वाला बर्तन नहीं है, तो आप विकल्प के रूप में एल्यूमीनियम पन्नी का उपयोग कर सकते हैं।"
+      ],
+      "ru": [
+        "Разрежьте колбасу пополам по диагонали. Картофель и морковь нарежьте небольшими кусочками, брокколи разделите на соцветия и отварите отдельно. Нарежьте авокадо и багет небольшими кусочками и сбрызните авокадо лимонным соком. Помидоры черри разрезать пополам.",
+        "Добавьте в миску сыр и картофельный крахмал и хорошо перемешайте.",
+        "Поместите А в небольшую кастрюлю (с хорошей теплопроводностью) и поместите ее в центр электроплитки. Нагрейте при низкой температуре, а когда он начнет закипать, добавьте (2) и перемешайте, чтобы он растворился.",
+        "Поместите ингредиенты (1) на горячую тарелку, немного поджарьте, затем нанизьте любимые ингредиенты на шампур для фондю, окуните в (3) и ешьте.",
+        "*Если у вас нет кастрюли с хорошей теплопроводностью, в качестве замены можно использовать алюминиевую фольгу."
+      ],
+      "th": [
+        "ตัดไส้กรอกครึ่งแนวทแยง หั่นมันฝรั่งและแครอทเป็นชิ้นขนาดพอดีคำ แบ่งบรอกโคลีออกเป็นดอกเล็กๆ แล้วต้มแยกกัน หั่นอะโวคาโดและบาแกตต์เป็นชิ้นขนาดพอดีคำ แล้วโรยน้ำมะนาวลงบนอะโวคาโด หั่นมะเขือเทศเชอรี่ลงครึ่งหนึ่ง",
+        "เพิ่มชีสและแป้งมันฝรั่งลงในชามและผสมให้เข้ากัน",
+        "ใส่ A ลงในหม้อใบเล็ก (ใบหนึ่งที่มีค่าการนำความร้อนได้ดี) แล้ววางลงตรงกลางจานร้อน ตั้งไฟที่อุณหภูมิต่ำ และเมื่อเริ่มเดือด ให้เติม (2) แล้วคนให้ละลาย",
+        "วางส่วนผสมใน (1) บนจานร้อน ย่างเล็กน้อย จากนั้นเสียบส่วนผสมที่คุณชื่นชอบลงบนฟองดูเสียบไม้ จุ่มใน (3) แล้วรับประทาน",
+        "*หากไม่มีหม้อที่นำความร้อนได้ดี สามารถใช้อลูมิเนียมฟอยล์แทนได้"
+      ],
+      "id": [
+        "Potong sosis menjadi dua secara diagonal. Potong kentang dan wortel menjadi potongan-potongan kecil, bagi brokoli menjadi kuntum, dan rebus secara terpisah. Potong alpukat dan baguette menjadi potongan-potongan kecil, lalu taburkan jus lemon pada alpukat. Potong tomat ceri menjadi dua.",
+        "Tambahkan keju dan tepung kentang ke dalam mangkuk dan aduk rata.",
+        "Masukkan A ke dalam panci kecil (yang memiliki konduktivitas termal yang baik) dan letakkan di tengah piring panas. Panaskan dengan suhu rendah, dan ketika mulai mendidih, tambahkan (2) dan aduk hingga larut.",
+        "Letakkan bahan-bahan (1) di atas hot plate, panggang sebentar, lalu tusuk bahan-bahan favorit Anda ke tusuk sate fondue, celupkan ke dalam (3), dan makan.",
+        "*Jika tidak memiliki panci dengan daya hantar panas yang baik, Anda bisa menggunakan aluminium foil sebagai penggantinya."
+      ],
+      "ms": [
+        "Potong sosej separuh menyerong. Potong kentang dan lobak merah menjadi kepingan bersaiz gigitan, bahagikan brokoli kepada kuntum bunga, dan rebus secara berasingan. Potong alpukat dan baguette menjadi kepingan bersaiz gigitan, dan taburkan jus lemon pada alpukat. Potong tomato ceri separuh.",
+        "Masukkan keju dan kanji kentang ke dalam mangkuk dan gaul rata.",
+        "Masukkan A ke dalam periuk kecil (satu dengan kekonduksian terma yang baik) dan letakkan di tengah-tengah plat panas. Panaskan pada suhu rendah, dan apabila ia mula mendidih, tambah (2) dan kacau hingga larut.",
+        "Letakkan bahan-bahan dalam (1) di atas pinggan panas, panggang sedikit, kemudian lidi bahan kegemaran anda pada lidi fondue, celup dalam (3), dan makan.",
+        "*Jika anda tidak mempunyai periuk dengan kekonduksian haba yang baik, anda boleh menggunakan aluminium foil sebagai pengganti."
+      ],
+      "ko": [
+        "소시지는 대각선 절반으로 자른다. 감자, 당근은 한마디로 자르고, 브로콜리는 소방으로 나누어 따로따로 끓인다. 아보카도, 바게트는 한 입으로 자르고, 아보카도에는 레몬즙을 뿌린다. 미니 토마토는 반으로 자른다.",
+        "그릇에 치즈, 가루 가루를 넣고 잘 섞는다.",
+        "작은 냄비(열전도율이 좋은 것)에 A를 넣고, 핫 플레이트의 중앙에 둔다. 저온에서 가열하고 푹신해지면, (2)를 첨가하여 혼합하면서 녹인다.",
+        "핫 플레이트에 (1)의 재료를 얹어 조금 구워, 퐁듀용의 꼬치에 취향의 도구를 찔러, (3)을 붙여 먹는다.",
+        "＊열전도율이 좋은 냄비가 없는 경우는 알루미늄 호일을 그릇의 형태로 하는 것으로 대용하실 수 있습니다."
+      ]
+    }
   }
 ]

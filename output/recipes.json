@@ -386771,5 +386771,283 @@
         "에 1을 넣고 재료에 불이 지나면 떡을 넣는다."
       ]
     }
+  },
+  {
+    "id": "309cf45d",
+    "source_url": "https://www.mizkan.co.jp/ouchirecipe/recipe/?menu_id=24044",
+    "source_site": "Mizkan",
+    "title_ja": "コクうま牛だし醤油鍋",
+    "description_ja": "",
+    "ingredients": [
+      {
+        "name_ja": "豚バラ肉　薄切り",
+        "amount": "３５０ｇ",
+        "name_translated": {
+          "en": "Thinly sliced ​​pork belly",
+          "zh_tw": "五花肉切成薄片",
+          "zh_cn": "五花肉切成薄片",
+          "vi": "Thịt ba chỉ thái mỏng",
+          "hi": "पतले कटा हुआ सूअर का मांस पेट",
+          "ru": "Тонко нарезанная свиная грудинка",
+          "th": "豚バラ肉　薄切り",
+          "id": "Perut babi diiris tipis",
+          "ms": "Perut babi yang dihiris nipis",
+          "ko": "돼지 장미 고기 얇게 썬다."
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%9A%E3%83%90%E3%83%A9%E8%82%89%E3%80%80%E8%96%84%E5%88%87%E3%82%8A&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%9A%E3%83%90%E3%83%A9%E8%82%89%E3%80%80%E8%96%84%E5%88%87%E3%82%8A/?tag="
+      },
+      {
+        "name_ja": "白菜",
+        "amount": "１／８個（正味２５０ｇ）",
+        "name_translated": {
+          "en": "Chinese cabbage",
+          "zh_tw": "白菜",
+          "zh_cn": "白菜",
+          "vi": "bắp cải Trung Quốc",
+          "hi": "चीनी गोभी",
+          "ru": "Китайская капуста",
+          "th": "ผักกาดขาวปลี",
+          "id": "sawi putih",
+          "ms": "kubis cina",
+          "ko": "배추"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E7%99%BD%E8%8F%9C&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E7%99%BD%E8%8F%9C/?tag="
+      },
+      {
+        "name_ja": "たまねぎ",
+        "amount": "１／２個（正味１００ｇ）",
+        "name_translated": {
+          "en": "onion",
+          "zh_tw": "洋蔥",
+          "zh_cn": "洋葱",
+          "vi": "củ hành",
+          "hi": "प्याज",
+          "ru": "лук",
+          "th": "หัวหอม",
+          "id": "bawang bombai",
+          "ms": "bawang besar",
+          "ko": "양파"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%9F%E3%81%BE%E3%81%AD%E3%81%8E/?tag="
+      },
+      {
+        "name_ja": "にんじん",
+        "amount": "１／３本（正味５０ｇ）",
+        "name_translated": {
+          "en": "carrot",
+          "zh_tw": "紅蘿蔔",
+          "zh_cn": "胡萝卜",
+          "vi": "cà rốt",
+          "hi": "गाजर",
+          "ru": "морковь",
+          "th": "แครอท",
+          "id": "wortel",
+          "ms": "lobak merah",
+          "ko": "당근"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AB%E3%82%93%E3%81%98%E3%82%93&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/?tag="
+      },
+      {
+        "name_ja": "豆腐",
+        "amount": "１／２丁（１５０ｇ）",
+        "name_translated": {
+          "en": "Tofu",
+          "zh_tw": "豆腐",
+          "zh_cn": "豆腐",
+          "vi": "Đậu phụ",
+          "hi": "टोफू",
+          "ru": "Тофу",
+          "th": "เต้าหู้",
+          "id": "Tahu",
+          "ms": "tauhu",
+          "ko": "두부"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E8%B1%86%E8%85%90&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E8%B1%86%E8%85%90/?tag="
+      },
+      {
+        "name_ja": "はるさめ",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "Harusame",
+          "zh_tw": "春雨",
+          "zh_cn": "春雨",
+          "vi": "Harusame",
+          "hi": "हारुसेम",
+          "ru": "Харусаме",
+          "th": "ฮารุซาเมะ",
+          "id": "Harusame",
+          "ms": "Harusame",
+          "ko": "하루사메"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%81%AF%E3%82%8B%E3%81%95%E3%82%81&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%81%AF%E3%82%8B%E3%81%95%E3%82%81/?tag="
+      },
+      {
+        "name_ja": "〆鍋　お肉がウマい　コクうま牛だし醤油鍋つゆ",
+        "amount": "２袋（２００ｇ）",
+        "name_translated": {
+          "en": "Finishing hotpot: Delicious meat, rich beef stock and soy sauce hotpot soup",
+          "zh_tw": "火鍋收尾：肉質鮮美，牛肉高湯濃鬱，醬油火鍋湯底豐富",
+          "zh_cn": "火锅收尾：肉质鲜美，牛肉高汤浓郁，酱油火锅汤底丰富",
+          "vi": "Lẩu hoàn thiện: Thịt ngon, nước luộc bò đậm đà và nước lèo xì dầu",
+          "hi": "फिनिशिंग हॉटपॉट: स्वादिष्ट मांस, समृद्ध बीफ़ स्टॉक और सोया सॉस हॉटपॉट सूप",
+          "ru": "Завершение тушеного мяса: вкусное мясо, насыщенный говяжий бульон и суп-тушеное мясо с соевым соусом.",
+          "th": "ปิดท้ายหม้อไฟ: เนื้ออร่อย น้ำสต๊อกเนื้อเข้มข้น และซุปหม้อไฟซีอิ๊ว",
+          "id": "Hotpot akhir: Daging lezat, kaldu sapi kaya rasa, dan sup hotpot kecap",
+          "ms": "Penyudah hotpot: Daging lazat, stok daging lembu yang kaya dan sup hotpot kicap",
+          "ko": "냄비 고기가 맛있다 고쿠 우마 소이고 간장 냄비 츠유"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E3%80%86%E9%8D%8B%E3%80%80%E3%81%8A%E8%82%89%E3%81%8C%E3%82%A6%E3%83%9E%E3%81%84%E3%80%80%E3%82%B3%E3%82%AF%E3%81%86%E3%81%BE%E7%89%9B%E3%81%A0%E3%81%97%E9%86%A4%E6%B2%B9%E9%8D%8B%E3%81%A4%E3%82%86&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E3%80%86%E9%8D%8B%E3%80%80%E3%81%8A%E8%82%89%E3%81%8C%E3%82%A6%E3%83%9E%E3%81%84%E3%80%80%E3%82%B3%E3%82%AF%E3%81%86%E3%81%BE%E7%89%9B%E3%81%A0%E3%81%97%E9%86%A4%E6%B2%B9%E9%8D%8B%E3%81%A4%E3%82%86/?tag="
+      },
+      {
+        "name_ja": "水",
+        "amount": "６００ｍｌ",
+        "name_translated": {
+          "en": "water",
+          "zh_tw": "水",
+          "zh_cn": "水",
+          "vi": "Nước",
+          "hi": "पानी",
+          "ru": "вода",
+          "th": "น้ำ",
+          "id": "air",
+          "ms": "air",
+          "ko": "물"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%B0%B4&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%B0%B4/?tag="
+      },
+      {
+        "name_ja": "溶き卵",
+        "amount": "適宜",
+        "name_translated": {
+          "en": "beaten egg",
+          "zh_tw": "打好的雞蛋",
+          "zh_cn": "打好的鸡蛋",
+          "vi": "trứng đánh",
+          "hi": "अंडे को तोड़ना",
+          "ru": "взбитое яйцо",
+          "th": "ไข่ตี",
+          "id": "telur kocok",
+          "ms": "telur dipukul",
+          "ko": "녹은 달걀"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%E6%BA%B6%E3%81%8D%E5%8D%B5&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%E6%BA%B6%E3%81%8D%E5%8D%B5/?tag="
+      },
+      {
+        "name_ja": "１",
+        "amount": "にする。豆腐は食べやすい大きさに切る。",
+        "name_translated": {
+          "en": "1",
+          "zh_tw": "1",
+          "zh_cn": "1",
+          "vi": "1",
+          "hi": "1",
+          "ru": "1",
+          "th": "1",
+          "id": "1",
+          "ms": "1",
+          "ko": "1"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%91&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%91/?tag="
+      },
+      {
+        "name_ja": "２",
+        "amount": "とお好みではるさめを入れて火を通す。",
+        "name_translated": {
+          "en": "2",
+          "zh_tw": "2",
+          "zh_cn": "2",
+          "vi": "2",
+          "hi": "2",
+          "ru": "2",
+          "th": "2",
+          "id": "2",
+          "ms": "2",
+          "ko": "2"
+        },
+        "amazon_url": "https://www.amazon.co.jp/s?k=%EF%BC%92&tag=",
+        "rakuten_url": "https://search.rakuten.co.jp/search/mall/%EF%BC%92/?tag="
+      }
+    ],
+    "steps_ja": [
+      "豚肉と白菜は一口大に切る。たまねぎはくし形切りにする。にんじんは短冊切りにする。豆腐は食べやすい大きさに切る。",
+      "鍋に「〆鍋　お肉がウマい　コクうま牛だし醤油鍋つゆ」を入れて水を注ぎ、よく混ぜてから火にかける。煮立ったら、１とお好みではるさめを入れて火を通す。"
+    ],
+    "image_url": "",
+    "title": {
+      "en": "Rich and delicious beef dashi soy sauce pot",
+      "zh_tw": "濃鬱美味的牛肉高湯醬油鍋",
+      "zh_cn": "浓郁美味的牛肉高汤酱油锅",
+      "vi": "Nồi nước tương dashi thịt bò thơm ngon đậm đà",
+      "hi": "समृद्ध और स्वादिष्ट बीफ दशी सोया सॉस पॉट",
+      "ru": "Насыщенный и вкусный горшочек соевого соуса даши из говядины",
+      "th": "หม้อซีอิ๊วดาชิเนื้อเข้มข้นและอร่อย",
+      "id": "Panci kecap dashi daging sapi yang kaya dan lezat",
+      "ms": "Periuk kicap dashi daging lembu yang kaya dan lazat",
+      "ko": "고쿠 우마 쇠고기 간장 냄비"
+    },
+    "description": {
+      "en": "",
+      "zh_tw": "",
+      "zh_cn": "",
+      "vi": "",
+      "hi": "",
+      "ru": "",
+      "th": "",
+      "id": "",
+      "ms": "",
+      "ko": ""
+    },
+    "steps": {
+      "en": [
+        "Cut the pork and Chinese cabbage into bite-sized pieces. Cut the onion into wedges. Cut carrots into strips. Cut tofu into bite-sized pieces.",
+        "Add the ``Full-bodied hotpot with delicious meat, rich and delicious beef stock, and soy sauce hotpot soup'' into a pot, pour in water, mix well, and turn on the heat. When it comes to a boil, add 1 and harusame (according to your preference) and heat through."
+      ],
+      "zh_tw": [
+        "將豬肉和大白菜切成一口大小的塊狀。將洋蔥切成楔形。將胡蘿蔔切成條。將豆腐切成一口大小的塊狀。",
+        "將「肉香濃鬱的火鍋，牛湯濃鬱鮮美，醬油火鍋湯」放入鍋中，倒入水，拌勻，開火。煮沸時，加入 1 和春雨（根據您的喜好）並加熱。"
+      ],
+      "zh_cn": [
+        "将猪肉和大白菜切成一口大小的块。将洋葱切成楔形。将胡萝卜切成条。将豆腐切成一口大小的块。",
+        "将“肉香浓郁的火锅，牛汤浓郁鲜美，酱油火锅汤”放入锅中，倒入水，拌匀，开火。煮沸时，加入 1 和春雨（根据您的喜好）并加热。"
+      ],
+      "vi": [
+        "Cắt thịt lợn và bắp cải thành miếng vừa ăn. Cắt hành tây thành nêm. Cắt cà rốt thành dải. Cắt đậu phụ thành miếng vừa ăn.",
+        "Cho món ''Lẩu đầy đặn thịt thơm ngon, nước cốt bò đậm đà thơm ngon và nước lèo xì dầu'' vào nồi, đổ nước vào, trộn đều rồi bật bếp. Khi sôi, thêm 1 và harusame (tùy theo sở thích của bạn) và đun nóng."
+      ],
+      "hi": [
+        "सूअर का मांस और चीनी पत्तागोभी को छोटे टुकड़ों में काट लें। प्याज को वेजेज में काट लें. गाजर को स्ट्रिप्स में काटें। टोफू को छोटे टुकड़ों में काट लें.",
+        "एक बर्तन में ``स्वादिष्ट मांस, समृद्ध और स्वादिष्ट बीफ स्टॉक और सोया सॉस हॉटपॉट सूप के साथ पूर्ण-बॉडी हॉटपॉट'' डालें, पानी डालें, अच्छी तरह मिलाएं, और गर्मी चालू करें। जब इसमें उबाल आ जाए तो इसमें 1 और हरुसेम (अपनी पसंद के अनुसार) डालें और गर्म करें।"
+      ],
+      "ru": [
+        "Нарежьте свинину и китайскую капусту небольшими кусочками. Лук нарезаем дольками. Морковь нарезаем соломкой. Нарезаем тофу небольшими кусочками.",
+        "Добавьте «Насыщенное тушеное мясо с восхитительным мясом, насыщенным и вкусным говяжьим бульоном и тушеным мясом с соевым соусом» в кастрюлю, влейте воду, хорошо перемешайте и включите огонь. Когда дело дойдет до кипения, добавьте 1 порцию харусаме (по вашему желанию) и прогрейте."
+      ],
+      "th": [
+        "หั่นหมูและผักกาดขาวเป็นชิ้นขนาดพอดีคำ ตัดหัวหอมเป็นเวดจ์ ตัดแครอทเป็นเส้น หั่นเต้าหู้เป็นชิ้นขนาดพอดีคำ",
+        "เพิ่ม ``หม้อไฟเนื้อนุ่ม น้ำสต๊อกเนื้อเข้มข้น และซุปหม้อไฟซีอิ๊ว'' ลงในหม้อ เทน้ำ ผสมให้เข้ากัน แล้วเปิดไฟ เมื่อเดือด ให้เติม 1 และ ฮารุซาเมะ (ตามชอบ) แล้วตั้งไฟให้ร้อน"
+      ],
+      "id": [
+        "Potong daging babi dan sawi putih menjadi potongan-potongan kecil. Potong bawang menjadi irisan. Potong wortel menjadi potongan-potongan. Potong tahu menjadi potongan-potongan kecil.",
+        "Tambahkan ``hotpot isi penuh dengan daging lezat, kaldu sapi kaya dan lezat, serta sup hotpot kecap'' ke dalam panci, tuangkan air, aduk rata, dan nyalakan api. Jika sudah mendidih, tambahkan 1 dan harusame (sesuai selera) dan panaskan."
+      ],
+      "ms": [
+        "Potong daging babi dan kubis Cina menjadi kepingan bersaiz gigitan. Potong bawang menjadi kepingan. Potong lobak merah ke dalam jalur. Potong tauhu kepada kepingan bersaiz gigitan.",
+        "Masukkan ``Periuk panas penuh dengan daging yang lazat, stok daging lembu yang kaya dan lazat, dan sup periuk kicap'' ke dalam periuk, tuangkan air, gaul rata, dan hidupkan api. Apabila ia mendidih, masukkan 1 dan harusame (mengikut pilihan anda) dan panaskan."
+      ],
+      "ko": [
+        "돼지고기와 배추는 한입 크기로 자른다. 양파는 빗 모양으로 자른다. 당근은 스트립 잘라낸다. 두부는 먹기 쉬운 크기로 자른다.",
+        "냄비에 ‘〆냄비’ 고기가 말이다 고쿠 우마규이고 간장 냄비 츠유’를 넣고 물을 붓고 잘 섞은 다음 불에 뿌린다. 끓인다면, 1과 취향에 느슨하게 넣고 불을 통과한다."
+      ]
+    }
   }
 ]
